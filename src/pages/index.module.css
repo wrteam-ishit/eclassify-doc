@@ -343,3 +343,156 @@ html[data-theme="light"] .cardIcon {
   }
 }
 
+
+/* ---- Compact layout: content visible without scrolling ---- */
+.heroBanner {
+  padding: 1.5rem 0 1.25rem;
+}
+
+.logoContainer {
+  margin-bottom: 0.5rem;
+}
+
+.logoContainer img,
+.logo {
+  width: 56px;
+  height: 56px;
+}
+
+.heroBanner h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.heroBanner p {
+  font-size: 1rem;
+  margin: 0 auto 0.5rem;
+  max-width: 640px;
+}
+
+.buttons {
+  margin-top: 0.75rem;
+}
+
+.warningSection {
+  padding: 1rem 0 0;
+}
+
+.features {
+  padding: 1.25rem 0 2rem;
+}
+
+.features :global(.margin-bottom--lg) {
+  margin-bottom: 1rem !important;
+}
+
+.features :global(.margin-top--lg) {
+  margin-top: 0 !important;
+}
+
+.features :global(.card) {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.features :global(.card:hover) {
+  transform: translateY(-3px);
+}
+
+.features :global(.card__header) {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: left;
+  padding: 0.9rem 1rem 0.25rem;
+  border-bottom: none;
+}
+
+.cardIcon {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin: 0;
+}
+
+.cardIcon svg,
+.cardIcon i {
+  width: 18px;
+  height: 18px;
+  font-size: 16px;
+}
+
+.features :global(.card__header h3) {
+  font-size: 1.1rem;
+}
+
+.features :global(.card__body) {
+  padding: 0.25rem 1rem 0.5rem;
+  text-align: left;
+}
+
+.features :global(.card__body p) {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.features :global(.card__footer) {
+  text-align: left;
+  padding: 0.25rem 1rem 0.9rem;
+}
+
+.features :global(.card__footer .button) {
+  padding: 0.2rem 0.9rem;
+  font-size: 0.85rem;
+  box-shadow: none;
+}
+
+/* ---- Tighter hero and notice ---- */
+.logoContainer {
+  display: none;
+}
+
+.heroBanner {
+  padding: 0.9rem 0 1rem;
+}
+
+.heroBanner :global(.container) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem 1rem;
+}
+
+.heroBanner h1 {
+  flex-basis: 100%;
+  font-size: 1.75rem;
+  margin: 0;
+}
+
+.heroBanner p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.heroBanner :global(.button) {
+  padding: 0.35rem 1.1rem;
+  font-size: 0.95rem;
+}
+
+.heroBanner .buttons {
+  margin: 0;
+}
+
+.warningCard {
+  padding: 0.8rem 1.25rem;
+  gap: 1rem;
+}
+
+.features :global(.row) {
+  row-gap: 1rem;
+}
+
+.features :global(.margin-bottom--lg) {
+  margin-bottom: 0 !important;
+}
