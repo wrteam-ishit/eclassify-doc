@@ -6,6 +6,7 @@ sidebar_label: "Your first settings"
 # Your first settings
 
 **You will:** fill in the basics of your marketplace so the Admin Panel, app and website show your own details.
+
 **You need:** to be logged in to your Admin Panel.
 
 You do not have to do everything today. Start with the **basics**. Come back for the rest when you are ready.

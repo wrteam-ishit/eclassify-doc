@@ -1,6 +1,7 @@
 # Requirements
 
 **You will:** check that your hosting and your computer are ready.
+
 **You need:** about 15 minutes, and access to your hosting account (or the support chat of your hosting company).
 
 Doing this check first saves hours later. If something here is not ready, fix it now.

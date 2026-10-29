@@ -6,6 +6,7 @@ sidebar_label: "Turn on scheduled tasks"
 # Turn on scheduled tasks (cron job)
 
 **You will:** tell your server to wake the Admin Panel up every minute so it can do background jobs.
+
 **You need:** your hosting login (the same control panel as before) and your Admin Panel address.
 
 ## What is this and why do I need it?

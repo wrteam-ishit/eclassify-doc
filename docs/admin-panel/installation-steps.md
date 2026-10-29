@@ -6,6 +6,7 @@ sidebar_label: "Run the installer"
 # Run the installer
 
 **You will:** click through the installer's screens to finish installing the Admin Panel.
+
 **You need:** the page from the last step open at your sub-domain, your CodeCanyon **purchase code**, and your **database name, user and password**.
 
 The installer has 7 screens. Do them in order.

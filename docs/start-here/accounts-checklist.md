@@ -1,6 +1,7 @@
 # Accounts checklist
 
 **You will:** make sure you have every account you need, so you are never stopped halfway.
+
 **You need:** an email address you can access, and a safe place to keep logins.
 
 Create or find these now. Most are free. You only need the ones marked for your path.
