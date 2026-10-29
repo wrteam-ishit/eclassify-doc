@@ -7,7 +7,8 @@
     "company_logo",
     "branding_dir",
     "icons_dir",
-    "fonts_dir"
+    "fonts_dir",
+    "android_build_gradle"
   ],
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
@@ -27,5 +28,9 @@
   "str_admob_app_id": "admob_app_id",
   "str_deeplink_scheme": "deep_link_scheme",
   "str_deeplink_host": "deep_link_host",
-  "ios_entitlements": "ios/Runner/Runner.entitlements"
+  "ios_entitlements": "ios/Runner/Runner.entitlements",
+  "android_app_dir": "android/app",
+  "android_key_properties": "android/key.properties",
+  "android_build_gradle": "android/app/build.gradle",
+  "ios_workspace": "ios/Runner.xcworkspace"
 }

@@ -339,3 +339,8 @@ New order: install Flutter and Java, set package name, connect to Admin Panel (`
 - **Verify:** Method B Android App Links: does the manifest intent filter also use `deep_link_host`? The page currently only says to set it for custom scheme.
 - Deep links: page now says a **website is required** and warns never to use the Admin Panel address or generate links from it (security). `shareDomain` row says the same. Open earlier question ("shareDomain with no website") is answered: shared links need the website.
 - Colour page filled from `theme_colors.dart` (8 light, 8 dark colours, with swatches via new `<Swatch>` component). The "what it does" text is inferred from the names; **check against the annotated screenshot** once it exists (which colour drives which widget). Theme file path still marked to verify.
+
+### Stage 6 (Publish) rewritten
+Split into Android build, iPhone build (new `build-ios`), and publish. Added: pre-build checklists, Play **app bundle** (`flutter build appbundle`) as the primary Android output (old page only built an APK), release **SHA1/SHA256 to Firebase** (and Play App Signing SHA), keystore backup warning, iPhone Organizer upload steps.
+- **Verify:** (1) `flutter build appbundle` is the right Play Store output for this project; (2) `android/app/build.gradle` vs `.gradle.kts` and that `release` already uses `signingConfigs.release`; (3) `android/key.properties` exists in the shipped project; (4) `flutter build ios --release` before opening Xcode is needed; (5) "privacy policy can be written in Admin Panel static pages" and how to get a public link; (6) old `releaseAPK.png` removed (placeholder used).
+- Old Android section had a truncated `buildTypes` code block (missing braces) and two copy-paste warnings; replaced.

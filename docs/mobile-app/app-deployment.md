@@ -1,60 +1,73 @@
 ---
-sidebar_position: 17
+sidebar_position: 22
+title: "Publish your app on the stores"
+sidebar_label: "Publish on the stores"
 ---
 
-# App Deployment
+# Publish your app on the stores
 
-This guide provides an overview of deploying your app to different platforms. For detailed step-by-step instructions, please refer to our comprehensive deployment guide.
+**You will:** put your app on Google Play and the Apple App Store.
 
-## Platform-Specific Deployment
+**You need:** your built app from the last two pages, and a store account for each store you use.
 
-### Google Play Store Deployment
+Publishing steps (creating the listing, uploading, submitting for review) are the same for every app we make, so the full, screen-by-screen steps are in one shared guide: <ExtLink k="deployment">Deployment guide</ExtLink>. This page tells you what to prepare and what to watch for.
 
-To deploy your app to the Google Play Store, you'll need to:
-1. Create a Google Play Developer account
-2. Prepare your app for release
-3. Create a new app listing
-4. Upload your release APK or App Bundle
-5. Complete the store listing
-6. Submit for review
+## Step 1. Get your store accounts
 
-### App Store Deployment
+| Store | Account | Uses |
+|-------|---------|------|
+| **Google Play** | Google Play Developer account | Your Android app bundle (`.aab`) |
+| **Apple App Store** | Apple Developer account | Your iPhone build from Xcode |
 
-To deploy your app to the Apple App Store, you'll need to:
-1. Have an Apple Developer account
-2. Prepare your app for release
-3. Create a new app in App Store Connect
-4. Upload your build
-5. Complete the app information
-6. Submit for review
+## Step 2. Prepare what both stores ask for
 
-## Comprehensive Guide
+Have all of this ready before you start. Missing items are the most common reason for delays.
 
-For detailed step-by-step instructions on deploying your app to either platform, please refer to our [Comprehensive Deployment Guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/deployment).
+- **Privacy policy** (a web page address). You can write yours in the Admin Panel's static pages.
+- **App icon** in the sizes the store asks for
+- **Screenshots** of your app
+- **App description** and **keywords**
+- **Support web address** or email
+- Any marketing pictures
 
-## Important Notes
+## Step 3. Follow the shared guide
 
-- Ensure your app meets all platform-specific requirements before submission
-- Keep your signing keys and certificates secure
-- Test your release build thoroughly before submission
-- Be prepared for the review process, which can take several days
-- Have all required assets ready (screenshots, descriptions, privacy policy, etc.)
+Open the <ExtLink k="deployment">Deployment guide</ExtLink> and follow the section for each store:
 
-## Common Requirements
+1. Create a new app listing.
+2. Upload your build.
+3. Complete the store listing.
+4. Submit for review.
 
-Both platforms require:
-- Privacy Policy
-- App Icon in various sizes
-- Screenshots
-- App Description
-- Keywords
-- Support URL
-- Marketing materials
+## Step 4. Wait for review
+
+- Review can take **several days**.
+- If your app is **rejected**, read the reason carefully. It is usually something you can fix and resubmit.
+- Test your release build on a real phone before you submit.
+
+:::tip Use the same names everywhere
+The package name, app name and logo you set up earlier must match what you enter in the store.
+:::
+
+## Check it worked
+
+Your app shows as **Live** on Google Play and **Ready for Sale** in App Store Connect.
+
+## After you publish
+
+- **Phone sign-in or Google sign-in not working on Android?** Add the Play App Signing SHA keys to Firebase (see [Build your Android app](./generate-release-version.md), Step 3).
+- **iPhone plans** need [in-app purchase](./in-app-purchase-setup.md) set up before they work.
+- To release new versions later, see [Updating later](../admin-panel-config/admin-system-update.md).
 
 ## Troubleshooting
 
-If you encounter issues during deployment:
-1. Check platform-specific guidelines
-2. Verify all required assets are provided
-3. Ensure your app meets all technical requirements
-4. Review the rejection reasons carefully if your app is rejected
+If you have trouble:
+
+1. Re-read the store's own guidelines.
+2. Make sure every required item in Step 2 is provided.
+3. Make sure your app meets the store's technical requirements.
+4. If rejected, read the reasons carefully before you change anything.
+
+## Next
+
+Your app is live. Next is the optional website: [stage 7](../web-setup/how-to-setup.mdx), or [optional extras](../admin-panel-config/twilio-setup.md).

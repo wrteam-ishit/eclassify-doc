@@ -84,6 +84,7 @@ const sidebars = {
       label: "6. Publish the Mobile App",
       items: [
         "mobile-app/generate-release-version",
+        "mobile-app/build-ios",
         "mobile-app/app-deployment",
       ],
     },
