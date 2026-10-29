@@ -60,13 +60,17 @@ Go to **APIs and Services**, then **Credentials**, then **Create credentials**, 
 |-----|--------------------|----------------------|-------------|
 | **Server key** | Finding locations | Geocoding, Geolocation and Places | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
 | **Web key** | Showing maps in the Admin Panel and website | Maps JavaScript API | Your **website addresses** (the Admin Panel and the website) |
-| **Android key** | Maps in the Android app | Maps SDK for Android | Your app's **package name** and **SHA1** |
-| **iOS key** | Maps in the iPhone app | Maps SDK for iOS | Your app's **bundle ID** |
+| **Android key** | Maps and locations in the Android app | Maps SDK for Android, **Geocoding API**, **Geolocation API** | Leave unrestricted at first (see the note below) |
+| **iOS key** | Maps and locations in the iPhone app | Maps SDK for iOS, **Geocoding API**, **Geolocation API** | Leave unrestricted at first (see the note below) |
 
 <Shot id="maps-keys-03-create-key" alt="Google Cloud Credentials page showing a new API key with restriction options" desc="Google Cloud, Credentials, Edit API key screen. Show 'API restrictions' with selected APIs and 'Application restrictions' set to Websites or IP addresses. Blur the key value." size="1200x800" />
 
 :::tip Why so many keys?
 Restricting each key to one job and one place means a stolen key is useless to anyone else. If a key is not restricted and you have billing on, someone could run up charges on your account.
+:::
+
+:::caution Test before you restrict the app keys
+The app needs **Geocoding** and **Geolocation** as well as the maps. If a key leaves them out, the app can show errors such as `REQUEST_DENIED`, or it cannot turn a position into an address. Restricting the app keys by package name, SHA1 or bundle ID can also block some of the app's requests. Get the app working first, then add restrictions one at a time and test after each.
 :::
 
 :::note Firebase may have already made your Android and iOS keys
