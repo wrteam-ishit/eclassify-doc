@@ -1,122 +1,34 @@
 // @ts-check
 
+// One linear guide. Read top to bottom; Next/Previous buttons follow this order.
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
-  startHere: [
-    "start-here/overview",
-    "start-here/install-roadmap",
-    "start-here/requirements",
-    "start-here/accounts-checklist",
-    "start-here/glossary",
-  ],
-
-  admin: [
+  guide: [
     {
       type: "category",
-      label: "Install",
-      collapsed: false,
-      items: ["admin-panel/prerequisite", "admin-panel/installation-steps"],
+      label: "1. Before you start",
+      items: [
+        "start-here/overview",
+        "start-here/install-roadmap",
+        "start-here/requirements",
+        "start-here/accounts-checklist",
+      ],
     },
     {
       type: "category",
-      label: "Settings",
+      label: "2. Install the Admin Panel",
       items: [
+        "admin-panel/prerequisite",
+        "admin-panel/installation-steps",
         "admin-panel-config/general-settings",
-        "admin-panel-config/webhook-configuration",
-      ],
-    },
-    {
-      type: "category",
-      label: "Keep it running",
-      items: [
         "admin-panel-config/cron-job-setup",
-        "admin-panel-config/admin-system-update",
-        "admin-panel-config/addon-plugins",
-      ],
-    },
-  ],
-
-  mobile: [
-    {
-      type: "category",
-      label: "Prepare",
-      collapsed: false,
-      items: ["mobile-app/setup-jdk", "mobile-app/run-app"],
-    },
-    {
-      type: "category",
-      label: "Configure",
-      items: [
-        "mobile-app/app-config",
-        "mobile-app/change-package-name",
-        "mobile-app/change-app-version",
-        "mobile-app/change-app-name",
       ],
     },
     {
       type: "category",
-      label: "Branding and language",
-      items: [
-        "mobile-app/change-app-logo",
-        "mobile-app/change-splash-image",
-        "mobile-app/asset-image",
-        "mobile-app/change-app-theme",
-        "mobile-app/change-font",
-        "mobile-app/add-language",
-        "mobile-app/change-default-language",
-      ],
-    },
-    {
-      type: "category",
-      label: "Release",
-      items: [
-        "mobile-app/generate-release-version",
-        "mobile-app/app-deployment",
-        "mobile-app/how-to-update",
-      ],
-    },
-  ],
-
-  web: [
-    {
-      type: "category",
-      label: "Prepare",
-      collapsed: false,
-      items: [
-        "web-setup/install-video",
-        "web-setup/how-to-setup",
-        "web-setup/set-domain-url",
-      ],
-    },
-    {
-      type: "category",
-      label: "Configure",
-      items: [
-        "web-setup/change-app-name",
-        "web-setup/change-fonts",
-        "web-setup/web-settings",
-        "web-setup/setup-sitemap",
-      ],
-    },
-    {
-      type: "category",
-      label: "Run and deploy",
-      items: [
-        "web-setup/run-app",
-        "web-setup/deploy-to-server",
-        "web-setup/update-site",
-      ],
-    },
-  ],
-
-  integrations: [
-    "integrations/index",
-    {
-      type: "category",
-      label: "Firebase",
+      label: "3. Connect Firebase",
       items: [
         "mobile-app/integrate-firebase",
-        "web-setup/integrate-firebase",
         "mobile-app/firebase-otp",
         "mobile-app/email-password-signin",
         "mobile-app/google-signin",
@@ -126,42 +38,93 @@ const sidebars = {
     },
     {
       type: "category",
-      label: "Google Maps",
+      label: "4. Connect Google Maps",
+      items: ["admin-panel-config/google-maps-setup"],
+    },
+    {
+      type: "category",
+      label: "5. Set up the Mobile App",
       items: [
-        "admin-panel-config/google-maps-setup",
+        "mobile-app/setup-jdk",
+        "mobile-app/app-config",
+        "mobile-app/change-package-name",
+        "mobile-app/change-app-name",
+        "mobile-app/change-app-version",
+        "mobile-app/change-app-logo",
+        "mobile-app/change-splash-image",
+        "mobile-app/asset-image",
+        "mobile-app/change-app-theme",
+        "mobile-app/change-font",
+        "mobile-app/add-language",
+        "mobile-app/change-default-language",
         "mobile-app/google-map",
-        "web-setup/get-place-api-key",
+        "mobile-app/deep-link",
+        "mobile-app/admob-settings",
+        "mobile-app/in-app-purchase-setup",
+        "mobile-app/run-app",
       ],
     },
     {
       type: "category",
-      label: "SMS and AI",
+      label: "6. Publish the Mobile App",
+      items: [
+        "mobile-app/generate-release-version",
+        "mobile-app/app-deployment",
+      ],
+    },
+    {
+      type: "category",
+      label: "7. Set up the Website (optional)",
+      items: [
+        "web-setup/install-video",
+        "web-setup/how-to-setup",
+        "web-setup/set-domain-url",
+        "web-setup/integrate-firebase",
+        "web-setup/get-place-api-key",
+        "web-setup/change-app-name",
+        "web-setup/change-fonts",
+        "web-setup/web-settings",
+        "web-setup/setup-sitemap",
+        "web-setup/add-adsense",
+        "web-setup/run-app",
+        "web-setup/deploy-to-server",
+      ],
+    },
+    {
+      type: "category",
+      label: "8. Optional extras",
       items: [
         "admin-panel-config/twilio-setup",
         "admin-panel-config/gemini-ai-setup",
+        "admin-panel-config/webhook-configuration",
+        "admin-panel-config/addon-plugins",
       ],
     },
     {
       type: "category",
-      label: "Ads and payments",
+      label: "9. Updating later",
       items: [
-        "mobile-app/admob-settings",
-        "web-setup/add-adsense",
-        "mobile-app/in-app-purchase-setup",
+        "admin-panel-config/admin-system-update",
+        "mobile-app/how-to-update",
+        "web-setup/update-site",
       ],
     },
-    "mobile-app/deep-link",
+    {
+      type: "category",
+      label: "Help and reference",
+      items: [
+        "faqs/index",
+        "reference/troubleshooting",
+        "start-here/glossary",
+        "reference/versions",
+        "change-log",
+        "features",
+        "support/index",
+        "contact/index",
+        "rating/index",
+      ],
+    },
   ],
-
-  reference: [
-    "reference/versions",
-    "change-log",
-    "features",
-    "faqs/index",
-    "reference/troubleshooting",
-  ],
-
-  support: ["support/index", "contact/index", "rating/index"],
 };
 
 export default sidebars;

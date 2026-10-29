@@ -83,13 +83,7 @@ const config = {
           src: "images/logo/favicon.png",
         },
         items: [
-          { type: "docSidebar", sidebarId: "startHere", position: "left", label: "Start Here" },
-          { type: "docSidebar", sidebarId: "admin", position: "left", label: "Admin Panel" },
-          { type: "docSidebar", sidebarId: "mobile", position: "left", label: "Mobile App" },
-          { type: "docSidebar", sidebarId: "web", position: "left", label: "Web App" },
-          { type: "docSidebar", sidebarId: "integrations", position: "left", label: "Integrations" },
-          { type: "docSidebar", sidebarId: "reference", position: "left", label: "Reference" },
-          { type: "docSidebar", sidebarId: "support", position: "left", label: "Support" },
+          { type: "docSidebar", sidebarId: "guide", position: "left", label: "Guide" },
           {
             type: "search",
             position: "right",
