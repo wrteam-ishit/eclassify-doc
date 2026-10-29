@@ -1,8 +1,14 @@
 ---
 sidebar_position: 8
+title: "Add-on plugins (optional)"
+sidebar_label: "Add-ons (optional)"
 ---
 
-# Add On Plugins
+# Add-on plugins (optional)
+
+**You will:** buy and install an extra feature for eClassify.
+
+**You need:** the add-on's purchase code and zip file, and your Admin Panel login.
 
 eClassify supports optional Add On Plugins, sold separately on [WRTeam Marketplace](https://marketplace.wrteam.in/), that extend the app with extra features. Plugins are installed and managed from the admin panel's **Plugin Manager**.
 

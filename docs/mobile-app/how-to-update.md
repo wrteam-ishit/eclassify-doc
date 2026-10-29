@@ -1,10 +1,20 @@
 ---
-sidebar_position: 26
+sidebar_position: 23
+title: "Update the Mobile App"
+sidebar_label: "Update the Mobile App"
 ---
 
-# How to Update the Mobile App
+# Update the Mobile App
 
-Staying up to date with the latest version ensures you have the newest features, performance improvements, and bug fixes. This guide explains the two primary methods for updating your project.
+**You will:** bring your app project up to the newest version of eClassify.
+
+**You need:** the new eClassify download, your app project, and a backup.
+
+:::tip Update the Admin Panel first
+Update your [Admin Panel](../admin-panel-config/admin-system-update.md) before the app.
+:::
+
+Staying up to date gives you the newest features, speed improvements and fixes. There are two ways to update. Choose one.
 
 :::important Backup First
 Always create a complete backup of your current project directory before starting the update process. This ensures you can revert to a working state if anything goes wrong during the update.
@@ -61,3 +71,11 @@ After updating the files:
 1.  **Clean Build**: Run `flutter clean` to remove old build artifacts.
 2.  **Update Dependencies**: Run `flutter pub get` to ensure all packages are up to date.
 3.  **Test Thoroughly**: Test all core features, especially those mentioned in the latest release notes.
+
+## Check it worked
+
+The app runs, and the new features from the release notes work.
+
+## Next
+
+To put the new version on the stores, build it again: [Build your Android app](./generate-release-version.md). Remember to **raise the version number** first ([App version](./change-app-version.md)).

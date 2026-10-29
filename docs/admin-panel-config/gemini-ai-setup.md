@@ -1,10 +1,18 @@
 ---
 sidebar_position: 5
+title: "Write ads with AI using Gemini (optional)"
+sidebar_label: "AI: Gemini (optional)"
 ---
 
-# Gemini AI Setup
+# Write ads with AI using Gemini (optional)
 
-Enable Gemini-powered AI content generation in the eClassify Admin Panel. This guide covers both a quick **development setup** (free API key) and a **production setup** (restricted key with billing enabled).
+**You will:** let your users generate ad descriptions and meta details with Google Gemini.
+
+**You need:** a Google account and your Admin Panel login.
+
+:::info Optional
+Skip this if you do not want AI features. Choose **Option A** to try it out for free, or **Option B** for a live marketplace.
+:::
 
 ## What These Settings Control
 
@@ -100,3 +108,11 @@ Cached AI content speeds up repeated requests. To force regeneration, click **Cl
 | Per User Description Limit | Daily cap on description generations per user |
 | Per User Meta Details Limit | Daily cap on meta-detail generations per user |
 | Clear AI Cache | Deletes cached AI responses; next request regenerates |
+
+## Check it worked
+
+Open the app or website and start a new ad. The AI option generates a description.
+
+## Next
+
+[Add-on plugins](./addon-plugins.md).

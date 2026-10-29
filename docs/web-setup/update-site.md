@@ -1,74 +1,85 @@
 ---
 sidebar_position: 13
+title: "Update the website"
+sidebar_label: "Update the website"
 ---
 
-# Update the Site
+# Update the website
 
-## 1. Prepare Configuration Files
+**You will:** move your website to a newer version of eClassify without losing your settings.
 
-:::important
-Before uploading, ensure that the following configuration files are correctly updated with your production credentials:
+**You need:** the new website files, SSH access to your server, and the notes from when you first set it up.
 
-1.  **`.env` File**: Verify that all environment variables are correctly configured for your live server.
-2.  **`firebase-messaging-sw.js`**: Double-check that your Firebase configuration object in `public/firebase-messaging-sw.js` matches your project settings to ensure push notifications function correctly.
+:::tip Update the Admin Panel first
+Update your [Admin Panel](../admin-panel-config/admin-system-update.md) before the website.
 :::
 
-## 2. Backup Current Code on Server
+## Step 1. Back up what is on the server
 
-Before removing or overwriting anything, create a backup of the current code on your server to avoid any data loss.
+Before you delete or overwrite anything, make a full copy of your current website folder, for example by downloading it to your computer or copying it to another folder on the server.
 
-## 3. Upload Latest Code
+You will copy your settings from this backup in Step 4.
 
-Delete the existing code from the server (after backing up) and upload the latest version with your updated configuration files.
+## Step 2. Note your port
 
-## 4. Access the Server
+Your website runs on a numbered **port**. You need the same one again.
 
-Once the files are uploaded, connect to your server via SSH to perform the terminal-based setup.
+1. In your backup, open `@@paths.web_package_json@@` and find the number after `NODE_PORT=` in the `start` line.
 
-## 5. Check Running Port
+   Or, on the server, run:
 
-```bash
-pm2 logs
-```
+   ```bash
+   pm2 logs
+   ```
 
-Run the PM2 logs command to check the port on which your website is currently running. Look for the `NODE_PORT` value displayed in the output.
+   and look for the `NODE_PORT` value.
 
-![Web running port](/images/web/web_running_port.png)
+   ![Web running port](/images/web/web_running_port.png)
 
-## 6. Update Port in Latest Code
+2. Write the number down.
 
-Open the `package.json` file in your latest code on the server and update the `NODE_PORT` value to match the server's running port. Also, update the `.htaccess` file with the same port.
+## Step 3. Upload the new version
+
+Delete the old website files on the server (you have a backup) and upload the new ones, using File Manager or FileZilla.
+
+## Step 4. Bring your settings across
+
+Open the **new** files and copy your values from the backup. Do **not** just overwrite the new files with the old ones, because the new version may have new settings.
+
+| File | What to do |
+|------|------------|
+| `@@paths.web_env@@` | Copy your values (addresses, Firebase keys, title, default country) into the **new** file. Leave any new lines as they are. |
+| `@@paths.web_sw@@` | Copy your Firebase values into the new file. |
+| `@@paths.web_package_json@@` | In the `start` line, set `NODE_PORT=` to your port. |
+| `@@paths.web_htaccess@@` | Set the port in the three lines with `127.0.0.1`. Change only the number. |
 
 ![Package port](/images/web/package_port.png)
 
 ![htaccess port](/images/web/htaccess_port.png)
 
-## 7. Install Dependencies
+## Step 5. Install and build
+
+Connect with SSH, go to the website folder and run:
 
 ```bash
-npm i
-```
-
-Navigate to the web code directory in the terminal and run npm i command to install all dependencies from the package.json file, ensuring the application functions properly.
-
-## 8. Build the Project
-
-```bash
+npm install
 npm run build
 ```
 
-Execute the `npm run build` command to generate the necessary files for deployment. This step compiles the project and optimizes it for production.
+## Step 6. Restart the website
 
-## 9. Restart PM2 Process
+Run `pm2 ls` to find your website's number, then restart it. Replace `0` with your number:
 
 ```bash
-pm2 restart id
+pm2 restart 0
 ```
-
-Restart the PM2 process by running the `pm2 restart` command followed by the process ID or name. This ensures the new version of the code is loaded.
 
 ![restart pm2 process](/images/web/restart_pm2_process.png)
 
-## 10. Verify the Deployment
+## Check it worked
 
-Check if the website is running properly by accessing it in a browser. If there are any issues, review the PM2 logs for errors.
+Open your website in a browser. It loads and shows the new version. If something is wrong, run `pm2 logs` and read the last lines.
+
+## Next
+
+Your website is up to date.

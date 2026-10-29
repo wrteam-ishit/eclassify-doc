@@ -1,10 +1,20 @@
 ---
 sidebar_position: 2
+title: "Take payments with a payment gateway (optional)"
+sidebar_label: "Payment gateways (optional)"
 ---
 
-# Payment Gateway Setup & Webhook Configuration
+# Take payments with a payment gateway (optional)
 
-This guide walks you through connecting each payment gateway to your eClassify store. All settings below are entered in your eClassify admin panel under **Settings → Payment Gateways**.
+**You will:** connect the payment gateways your customers will pay with.
+
+**You need:** an account with each gateway you want, and your Admin Panel login.
+
+:::info Optional
+You only need this if you charge for plans or featured ads. Set up only the gateways you will use.
+:::
+
+All settings below are entered in your eClassify Admin Panel under **Settings → Payment Gateways**.
 
 ## How This Works
 
@@ -214,3 +224,6 @@ The **Webhook URL** field is automatically filled in by eClassify with your stor
 Once you've entered a gateway's details and switched its Status to **Enabled**, save the settings page. Do a single small test payment before going fully live, so you can confirm the gateway is really working end-to-end — including that the webhook is reaching your store correctly.
 :::
 
+## Next
+
+Optional: [AI content with Gemini](./gemini-ai-setup.md), or [add-on plugins](./addon-plugins.md).

@@ -1,30 +1,56 @@
 ---
 sidebar_position: 6
+title: "Update the Admin Panel"
+sidebar_label: "Update the Admin Panel"
 ---
 
-# Admin System Update
+# Update the Admin Panel
 
-Update your eClassify Admin Panel from one version to the next using the built-in **System Update** tool. Follow the steps below in order.
+**You will:** move your Admin Panel to a newer version of eClassify, safely.
 
-## Steps
+**You need:** the new eClassify download, your purchase code, your Admin Panel login, and about 30 minutes.
 
-1. **Take a backup** of your current version code and database.
-2. **Download the latest code** from CodeCanyon.
-3. **Extract the code**, then extract the admin code and head to the `update` folder inside the admin code.
-4. In your **Admin Panel → System Update**:
-   1. Add your **Purchase Code**.
-   2. Upload the update zip for the version you want to update to. For example, if your current version is `2.10.0`, upload the `Update-2.10.0-to-2.10.1.zip` file.
-   3. Click **Save** and wait for the update to complete.
-
-## Important Note
-
-Starting from version `2.13.1`, the CodeCanyon package includes the update scripts for the **last 3 versions** only.
-
-You must update your admin system **version by version**, sequentially. For example, if you are currently on `2.10.0`, update to `2.10.1` first, then to `2.11.0`, and so on, until you reach the latest version.
-
-:::tip Recommended
-After every version update, verify that the system is working properly. Then take a fresh backup of the current version before proceeding to the next version update.
+:::tip Update the Admin Panel first
+The Mobile App and the website get their data from the Admin Panel. Update the Admin Panel first, then the [app](../mobile-app/how-to-update.md) and the [website](../web-setup/update-site.md).
 :::
+
+:::info Updating to version 3.0.0?
+There are **extra steps** to do before the normal update. They are further down this page, in [Version-specific instructions](#version-specific-pre-update-instructions).
+:::
+
+## Step 1. Take a backup
+
+Before anything else, save a copy of **your current code** and **your database**. If something goes wrong you can go back to it.
+
+## Step 2. Get the new version
+
+1. Download the latest eClassify package (from CodeCanyon or from our official marketplace).
+2. Unzip it, then unzip the **admin code** inside it.
+3. Open the `update` folder inside the admin code. It holds the update files.
+
+## Step 3. Run the update
+
+1. Log in to your Admin Panel and open **System Update**.
+2. Enter your **purchase code**.
+3. Upload the update zip for the version **you are moving to**. For example, if you are on `2.10.0`, upload `Update-2.10.0-to-2.10.1.zip`.
+4. Click **Save** and wait for the update to finish.
+
+<Shot id="admin-update-01-system-update" alt="Admin Panel System Update screen with purchase code and zip upload" desc="Admin Panel, System Update screen with the purchase code box, the file upload and the Save button. Blur the purchase code." size="1200x700" />
+
+## Update one version at a time
+
+:::important Do not skip versions
+Since version `2.13.1`, the download includes update files for the **last 3 versions** only. You must update **one version at a time**, in order. If you are on `2.10.0`, go to `2.10.1` first, then `2.11.0`, and so on until you reach the latest.
+:::
+
+After **each** update:
+
+1. Check that everything works.
+2. Take a **fresh backup** before the next update.
+
+## Check it worked
+
+The System Update screen shows the new version, and your marketplace works as before.
 
 ---
 
