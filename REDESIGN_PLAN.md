@@ -327,3 +327,10 @@ New order: install Flutter and Java, set package name, connect to Admin Panel (`
   7. Where exactly the Android app label lives in the manifest and the iOS "Display Name" field, per the old screenshots.
   8. App-icon steps rely on the shared Flutter guide (`links.json: app-icon`).
 - 14 old screenshots reused. The two old `DocBanner` instances for installation help now sit above the heading on `setup-jdk` too.
+
+### Stage 5 follow-ups
+- App file locations now live in `src/data/paths.json`; docs use `@@paths.xxx@@`. Confirmed: `app_config` (`lib/app/config/app_config.dart`), Firebase files. Others are the old locations, listed in `_verify` (build prints a warning) and "will change".
+- All stage 5 screenshots replaced by `<Shot>` placeholders (new ones coming). Stage 3 Firebase pages and stage 6 still carry old app screenshots.
+- `asset-image`: the removed `menu` folder row is gone; image to be refreshed.
+- `change-app-theme`: Draft. Needs `theme_colors.dart` (or the colour names and what each changes) to fill the colour table.
+- Language pages moved from the app stage to stage 8 (Optional extras) because they are Admin Panel settings used by app and website. Files still live under `mobile-app/`; move to `admin-panel-config/` with redirects at the end.

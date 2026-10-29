@@ -6,9 +6,11 @@ sidebar_label: "Add a language"
 
 # Add a language
 
-**You will:** add another language to your app.
+**You will:** add another language to your marketplace.
 
 **You need:** your Admin Panel login.
+
+Languages are managed in the **Admin Panel**. The Mobile App and the website both use the languages you add here.
 
 ## Steps
 
@@ -16,13 +18,13 @@ sidebar_label: "Add a language"
 
    ![Add Language 1](/images/app/addLanguage1.png)
 
-2. Open the language files you downloaded or created, and translate all the text, as in the picture.
+2. Open the language files for your new language and translate the text in them, as in the picture.
 
    ![Add Language 2](/images/app/addLanguage2.png)
 
 ## Check it worked
 
-Your language appears in the language list inside the app.
+Your language appears in the language list in the app and on the website.
 
 ## Next
 

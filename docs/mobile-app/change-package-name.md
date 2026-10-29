@@ -46,7 +46,7 @@ dart run change_app_package_name:main com.yourcompany.yourmarketplace
 2. Select **Runner**, then **Targets**, then **General**, then **Identity**.
 3. Type your name into **Bundle Identifier**.
 
-![Change iOS Package Name](/images/app/changePackageName1.png)
+<Shot id="app-package-01-xcode-bundle" alt="Xcode showing the Bundle Identifier field" desc="Xcode, Runner target, General tab, Identity section, with the Bundle Identifier field highlighted." size="1200x700" />
 
 ## Check it worked
 

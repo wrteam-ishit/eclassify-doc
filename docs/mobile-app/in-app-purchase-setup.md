@@ -42,7 +42,7 @@ You will need it in the next step, and it must match **exactly**.
 1. In the Admin Panel open **Subscription Plans**.
 2. Add or edit a plan and type the **iOS Product ID** exactly as it is in App Store Connect.
 
-![In-App Purchase Setup](/images/app/inAppPurchase.png)
+<Shot id="app-iap-01-admin-plan" alt="Admin Panel subscription plan with the iOS Product ID field" desc="Admin Panel, Subscription Plans, add or edit plan with the iOS Product ID field highlighted." size="1200x700" />
 
 More detail: <ExtLink k="in-app-purchase">in-app purchase guide</ExtLink>.
 

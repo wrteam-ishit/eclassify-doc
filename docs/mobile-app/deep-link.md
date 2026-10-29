@@ -33,25 +33,25 @@ A custom scheme is a short word, such as `eclassify://`, that opens your app.
 
 Go to **Settings**, then **Deep Link Scheme**, and type your scheme name, for example `eclassify`. Do **not** include `http` or `https`.
 
-![Admin Panel Deep Link Scheme](/images/app/deeplink1.png)
+<Shot id="app-deeplink-01-admin" alt="Admin Panel Deep Link Scheme setting" desc="Admin Panel, Settings, Deep Link Scheme field with an example scheme such as eclassify." size="1200x700" />
 
 ### 2. iPhone
 
 In Xcode go to **Info**, then **URL Types**, and add a URL Scheme that matches the one in the Admin Panel.
 
-![iOS URL Types](/images/app/deeplink2.png)
+<Shot id="app-deeplink-02-xcode-url-types" alt="Xcode URL Types" desc="Xcode, Runner, Info tab, URL Types with a URL Scheme added." size="1200x700" />
 
 ### 3. Android
 
 In `AndroidManifest.xml`, update your scheme and host in the intent filter.
 
-![Android Manifest Intent Filter](/images/app/deeplink3.png)
+<Shot id="app-deeplink-03-manifest" alt="AndroidManifest.xml intent filter" desc="The Android manifest intent filter with the scheme and host lines highlighted." size="1200x700" />
 
 ### 4. Set your website in the app
 
-In `lib/app_config.dart`, set your website address as `shareDomain`.
+In `@@paths.app_config@@`, set your website address as `shareDomain`.
 
-![Flutter App Settings Host](/images/app/deeplink4.png)
+<Shot id="app-deeplink-04-app-config" alt="app_config file with shareDomain" desc="The app config file with the shareDomain line highlighted." size="1200x700" />
 
 ## Method B: direct https links
 
@@ -75,7 +75,7 @@ The file must be on the **root** of your domain and open over https. Open the ad
 
 1. In Xcode go to **Runner**, then **Signing & Capabilities**, then **Associated Domains**. Add `applinks:yourdomain.com`.
 
-   ![iOS Associated Domains](/images/app/deeplink5.png)
+   <Shot id="app-deeplink-05-xcode-associated-domains" alt="Xcode Associated Domains" desc="Xcode, Runner, Signing and Capabilities, Associated Domains with applinks:yourdomain.com added." size="1200x700" />
 
 2. Create a file named `apple-app-site-association` and upload it to **one** of these places:
    - `https://yourdomain.com/.well-known/apple-app-site-association`

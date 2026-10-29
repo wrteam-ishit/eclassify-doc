@@ -29,11 +29,11 @@ A version is written `A.B.C+X`, for example `1.0.0+1`.
    flutter pub get
    ```
 
-![Android Version Change](/images/app/android_version_change.png)
+<Shot id="app-version-01-pubspec" alt="pubspec.yaml with the version line highlighted" desc="pubspec.yaml open with the version: 1.0.0+1 line highlighted and the parts before and after the + labelled." size="1200x700" />
 
 The same line sets the iPhone version. On an iPhone, `A.B.C` is the *short version* and `X` is the *build number*.
 
-![iOS Version Change](/images/app/ios_version_change.png)
+<Shot id="app-version-02-pubspec-ios" alt="pubspec.yaml version line labelled for iPhone" desc="Same pubspec.yaml version line, labelled to show which part is the iPhone short version and which is the build number." size="1200x700" />
 
 ### Extra step for iPhone (Mac only)
 
@@ -42,7 +42,7 @@ The same line sets the iPhone version. On an iPhone, `A.B.C` is the *short versi
 3. Search for `FLUTTER_BUILD_NAME` and `FLUTTER_BUILD_NUMBER`.
 4. Set them to match the version you chose.
 
-![iOS Build Settings](/images/app/change_version_ios1.png)
+<Shot id="app-version-03-xcode-build-settings" alt="Xcode Build Settings with FLUTTER_BUILD_NAME and FLUTTER_BUILD_NUMBER" desc="Xcode, Runner, Build Settings, search box containing FLUTTER_BUILD, with both settings visible." size="1200x700" />
 
 ## Check it worked
 

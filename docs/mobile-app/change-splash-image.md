@@ -12,13 +12,13 @@ sidebar_label: "Splash screen"
 
 ## Steps
 
-1. In the project, open the folder `assets/icons/branding`.
+1. In the project, open the folder `@@paths.branding_dir@@`.
 2. Replace the existing image with yours. **Give your file the same name** as the one you replace.
 
-![Splash Screen](/images/app/splash_screen.png)
+<Shot id="app-splash-01-folder" alt="Project folder showing the splash screen image" desc="The branding folder open in the editor with the splash image file highlighted." size="1200x700" />
 
 :::note Image type
-We recommend **SVG**. You can use `.png`, `.jpg` or `.jpeg` instead, but then you must also adjust `lib/ui/screens/splash_screen.dart`.
+We recommend **SVG**. You can use `.png`, `.jpg` or `.jpeg` instead, but then you must also adjust `@@paths.splash_screen@@`.
 :::
 
 ## Check it worked

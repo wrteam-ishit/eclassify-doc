@@ -6,11 +6,11 @@ sidebar_label: "Default language"
 
 # Change the default language
 
-**You will:** choose which language the app uses first.
+**You will:** choose which language your marketplace starts in.
 
 **You need:** your Admin Panel login.
 
-By default the app starts in **English**.
+By default the marketplace starts in **English**. This is an **Admin Panel** setting, so it applies to the Mobile App and the website together.
 
 ## Steps
 
@@ -22,8 +22,8 @@ By default the app starts in **English**.
 
 ## Check it worked
 
-Open the app. It starts in your language.
+Open the app or the website. It starts in your language.
 
 ## Next
 
-Your app is set up. Optional extras follow, such as [Google Maps keys](./google-map.md). When you are ready to publish, go to [stage 6](./generate-release-version.md).
+More optional extras: [Twilio SMS codes](../admin-panel-config/twilio-setup.md).

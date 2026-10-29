@@ -16,25 +16,25 @@ Skip this page if your Map Provider is the default (OpenStreetMap). The app need
 
 ## Android
 
-1. Open the file `android/app/src/main/AndroidManifest.xml`.
+1. Open the file `@@paths.android_manifest@@`.
 2. Find the `<application ...>` tag. Inside it, **before** the `<activity ...>` tag, paste this line. Replace `YOUR_API_KEY_HERE` with your **Android key**.
 
 ```xml
 <meta-data android:name="com.google.android.geo.API_KEY" android:value="YOUR_API_KEY_HERE" />
 ```
 
-![AndroidManifest.xml with the key added](/images/app/mapAPI7.png)
+<Shot id="app-maps-01-manifest" alt="AndroidManifest.xml with the Google Maps key line" desc="The Android manifest with the Google Maps meta-data line inside the application tag, key blurred." size="1200x700" />
 
 ## iPhone
 
-1. Open the file `ios/Runner/AppDelegate.swift`.
+1. Open the file `@@paths.app_delegate@@`.
 2. Paste this line where the picture shows. Replace `YOUR_API_KEY_HERE` with your **iOS key**.
 
 ```swift
 GMSServices.provideAPIKey("YOUR_API_KEY_HERE")
 ```
 
-![AppDelegate.swift with the key added](/images/app/mapAPI8.png)
+<Shot id="app-maps-02-app-delegate" alt="AppDelegate.swift with the Google Maps key line" desc="AppDelegate.swift with the GMSServices.provideAPIKey line, key blurred." size="1200x700" />
 
 :::caution Keep the quotes
 Only replace the text `YOUR_API_KEY_HERE`. Leave the quote marks around the iOS key.

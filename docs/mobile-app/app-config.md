@@ -14,7 +14,7 @@ All of the app's main settings are in one file, so you edit just one place.
 
 ## Step 1. Open the file
 
-In Android Studio open `lib/app_config.dart`. It looks like this:
+In Android Studio open `@@paths.app_config@@`. It looks like this:
 
 ```dart
 class AppConfig {
@@ -47,7 +47,7 @@ class AppConfig {
 | `defaultLatitude`, `defaultLongitude` | Where the map opens if the user has not chosen a location. Set both to `0.0` to use the defaults from your Admin Panel instead. | `25.07`, `55.22` |
 | `defaultCountryCode` | Two-letter country code. Find yours on [countrycode.org](https://countrycode.org/). | `'US'` |
 | `defaultPhoneCode` | Country calling code **without** the `+`. Used for phone numbers. | `'1'` |
-| `showCompanyLogo` | `true` shows your company logo at the bottom of the splash screen. If `true`, replace `assets/svg/Logo/company_logo.svg` with your logo. | `true` |
+| `showCompanyLogo` | `true` shows your company logo at the bottom of the splash screen. If `true`, replace `@@paths.company_logo@@` with your logo. | `true` |
 
 A custom default location:
 

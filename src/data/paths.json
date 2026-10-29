@@ -1,0 +1,17 @@
+{
+  "_comment": "Locations of files inside the app project. Edit here only. In docs write @@paths.app_config@@ (works in prose, inline code and code blocks).",
+  "_verify": ["theme_colors", "app_theme", "splash_screen", "company_logo", "branding_dir", "icons_dir", "fonts_dir", "android_manifest", "app_delegate", "info_plist"],
+  "app_config": "lib/app/config/app_config.dart",
+  "google_services_json": "android/app/google-services.json",
+  "google_service_info_plist": "ios/Runner/GoogleService-Info.plist",
+  "theme_colors": "lib/ui/theme/theme_colors.dart",
+  "app_theme": "lib/app/app_theme.dart",
+  "splash_screen": "lib/ui/screens/splash_screen.dart",
+  "company_logo": "assets/svg/Logo/company_logo.svg",
+  "branding_dir": "assets/icons/branding",
+  "icons_dir": "assets/icons",
+  "fonts_dir": "assets/fonts",
+  "android_manifest": "android/app/src/main/AndroidManifest.xml",
+  "app_delegate": "ios/Runner/AppDelegate.swift",
+  "info_plist": "ios/Runner/Info.plist"
+}

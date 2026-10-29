@@ -12,17 +12,17 @@ sidebar_label: "Font"
 
 ## Steps
 
-1. Copy your `.ttf` font files into the `assets/fonts` folder.
+1. Copy your `.ttf` font files into the `@@paths.fonts_dir@@` folder.
 
-   ![Change Font](/images/app/changeFont.png)
+   <Shot id="app-font-01-folder" alt="Fonts folder with font files" desc="The fonts folder in the editor with two .ttf font files added." size="1200x700" />
 
 2. Open `pubspec.yaml` and add your font, as in the picture.
 
-   ![Change Font 1](/images/app/changeFont1.png)
+   <Shot id="app-font-02-pubspec" alt="pubspec.yaml fonts section" desc="pubspec.yaml with the fonts section showing the custom font family and file paths." size="1200x700" />
 
-3. Open `lib/app/app_theme.dart` and change `fontFamily` to your font's name.
+3. Open `@@paths.app_theme@@` and change `fontFamily` to your font's name.
 
-   ![Font Change Theme](/images/app/fontChangeTheme.png)
+   <Shot id="app-font-03-theme" alt="app_theme file with fontFamily highlighted" desc="The theme file open with the fontFamily line highlighted." size="1200x700" />
 
 4. In the **Terminal** run:
 
@@ -36,4 +36,4 @@ Run the app. The text uses your font.
 
 ## Next
 
-[Add a language](./add-language.md).
+Your app now looks like yours. Next come the optional features, starting with [Google Maps keys](./google-map.md). Or, when you are ready to publish, go to [stage 6](./generate-release-version.md).

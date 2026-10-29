@@ -65,8 +65,6 @@ const sidebars = {
             "mobile-app/asset-image",
             "mobile-app/change-app-theme",
             "mobile-app/change-font",
-            "mobile-app/add-language",
-            "mobile-app/change-default-language",
           ],
         },
         {
@@ -111,6 +109,8 @@ const sidebars = {
       type: "category",
       label: "8. Optional extras",
       items: [
+        "mobile-app/add-language",
+        "mobile-app/change-default-language",
         "admin-panel-config/twilio-setup",
         "admin-panel-config/gemini-ai-setup",
         "admin-panel-config/webhook-configuration",

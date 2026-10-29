@@ -14,6 +14,10 @@ const versions = require("./src/data/versions.json");
 if (versions._verify && versions._verify.length) {
   console.warn(`[versions] still to verify: ${versions._verify.join(", ")}`);
 }
+const paths = require("./src/data/paths.json");
+if (paths._verify && paths._verify.length) {
+  console.warn(`[paths] still to verify: ${paths._verify.join(", ")}`);
+}
 
 const config = {
   title: "eClassify Documentation",

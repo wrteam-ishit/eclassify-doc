@@ -24,24 +24,24 @@ In AdMob, create one **Android app** and one **iOS app**. Note each **App ID**.
 
 ### Android
 
-Open `android/app/src/main/AndroidManifest.xml`. Inside the `<application>` tag, **before** the `<activity>` tag, add this line with your Android App ID:
+Open `@@paths.android_manifest@@`. Inside the `<application>` tag, **before** the `<activity>` tag, add this line with your Android App ID:
 
 ```xml
 <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="YOUR_ADMOB_ANDROID_APP_ID" />
 ```
 
-![Admob 3](/images/app/admob3.png)
+<Shot id="app-admob-03-manifest" alt="AndroidManifest.xml with the AdMob App ID" desc="The Android manifest with the AdMob meta-data line inside the application tag." size="1200x700" />
 
 ### iPhone
 
-Open `ios/Runner/Info.plist` and add this with your iOS App ID:
+Open `@@paths.info_plist@@` and add this with your iOS App ID:
 
 ```xml
 <key>GADApplicationIdentifier</key>
 <string>YOUR_ADMOB_IOS_APP_ID</string>
 ```
 
-![Admob 2](/images/app/admob2.png)
+<Shot id="app-admob-02-info-plist" alt="Info.plist with GADApplicationIdentifier" desc="Info.plist open with the GADApplicationIdentifier key and the App ID value." size="1200x700" />
 
 ## Step 3. Create ad units
 
@@ -51,7 +51,7 @@ In AdMob create **ad units** for the ad types you want: **Banner**, **Interstiti
 
 In the Admin Panel go to **Settings**, then **AdMob Settings**. Paste the Ad Unit IDs and save. You can also turn ads on or off here.
 
-![Admob 1](/images/app/admob1.png)
+<Shot id="app-admob-01-admin" alt="Admin Panel AdMob settings" desc="Admin Panel, Settings, AdMob Settings with ad unit ID fields and the on/off switch." size="1200x700" />
 
 ## Check it worked
 

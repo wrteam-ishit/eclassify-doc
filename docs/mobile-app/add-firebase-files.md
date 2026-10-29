@@ -6,32 +6,33 @@ sidebar_label: "Add your Firebase files"
 
 # Add your Firebase files to the app
 
-:::caution Draft
-The exact folders for these files are being confirmed against the app code. Until then, follow the shared Firebase guide linked below, which covers the standard locations.
-:::
-
 **You will:** place the two files Firebase gave you into your app project.
 
 **You need:** the Android and iPhone configuration files you downloaded in [Create your Firebase project](./integrate-firebase.md).
 
 ## What the files are
 
-| File | For | Name |
-|------|-----|------|
-| Android configuration | Android app | `google-services.json` |
-| iPhone configuration | iPhone app | `GoogleService-Info.plist` |
-
 They tell your app which Firebase project is yours.
 
-## Step 1. Put the files in the project
+| File | For | Put it here |
+|------|-----|-------------|
+| `google-services.json` | Android app | `@@paths.google_services_json@@` |
+| `GoogleService-Info.plist` | iPhone app | `@@paths.google_service_info_plist@@` |
 
-Follow the file placement steps in the <ExtLink k="firebase">shared Firebase guide</ExtLink>.
+## Steps
 
-<Shot id="app-firebase-01-files" alt="Android Studio project tree showing google-services.json inside the android/app folder" desc="Android Studio Project panel with google-services.json highlighted in its folder, and GoogleService-Info.plist in the ios/Runner folder. Blur nothing, filenames only." size="1200x700" />
+1. Copy `google-services.json` into the `android/app` folder of your project, so the full location is `@@paths.google_services_json@@`.
+2. Copy `GoogleService-Info.plist` into the `ios/Runner` folder, so the full location is `@@paths.google_service_info_plist@@`.
+
+<Shot id="app-firebase-01-files" alt="Project folder tree with both Firebase files in place" desc="The project folder tree with google-services.json inside android/app and GoogleService-Info.plist inside ios/Runner, both highlighted." size="1200x700" />
+
+:::caution Replace, do not add a second copy
+If a file with the same name is already there, **replace** it with yours. Two copies, or a file with a different name, will not work.
+:::
 
 ## Check it worked
 
-Both files are in your project, and your Android package name and iPhone bundle ID match what you registered in Firebase.
+Both files are in the folders above, and the **package name** in `google-services.json` and the **bundle ID** in `GoogleService-Info.plist` match what you set in [Set your package name](./change-package-name.md).
 
 ## Next
 

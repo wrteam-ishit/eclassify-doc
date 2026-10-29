@@ -21,7 +21,7 @@ You can skip this page for now and come back after your app is running. Do it no
 
    <Shot id="admin-settings-02-general" alt="General Settings screen of the Admin Panel" desc="Admin Panel, Settings, General Settings screen as it looks in the current version. Fresh screenshot needed; the old one is out of date." size="1200x800" />
 
-2. **Languages.** Add the languages your app and website will support.
+2. **Languages.** Add the languages your app and website will support. See [add a language](../mobile-app/add-language.md) and [default language](../mobile-app/change-default-language.md).
 3. **Categories and subcategories.** Create your main categories, for example Cars, Property, Jobs.
 4. **Custom fields.** Add extra fields for a category, for example Mileage for Cars.
 

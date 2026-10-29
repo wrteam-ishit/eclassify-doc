@@ -12,21 +12,21 @@ sidebar_label: "App name"
 
 ## Android
 
-1. Open `android/app/src/main/AndroidManifest.xml`.
+1. Open `@@paths.android_manifest@@`.
 2. Find the app label and replace the text `eClassify` with your app name, as in the picture.
 
-![Android App Name](/images/app/androidAppName.png)
+<Shot id="app-name-01-android" alt="AndroidManifest.xml with the app name highlighted" desc="The Android manifest file open in the editor with the app label (the app name) highlighted." size="1200x700" />
 
 ## iPhone
 
 1. Open the project in **Xcode**.
 2. Type your app name into the **Display Name** field, as in the picture.
 
-![iOS App Name](/images/app/iosAppName.png)
+<Shot id="app-name-02-ios" alt="Xcode with the Display Name field highlighted" desc="Xcode, Runner target, General tab, Identity section, with the Display Name field highlighted." size="1200x700" />
 
 ## Splash screen name
 
-The name on the splash screen comes from `lib/app_config.dart`. You already set `applicationName` in [Connect to your Admin Panel](./app-config.md).
+The name on the splash screen comes from `@@paths.app_config@@`. You already set `applicationName` in [Connect to your Admin Panel](./app-config.md).
 
 ## Check it worked
 
