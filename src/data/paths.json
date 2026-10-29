@@ -8,8 +8,7 @@
     "branding_dir",
     "icons_dir",
     "fonts_dir",
-    "app_delegate",
-    "info_plist"
+    "app_delegate"
   ],
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
