@@ -25,13 +25,17 @@ In AdMob, create one **Android app** and one **iOS app**. Note each **App ID**.
 ### Android
 
 1. Open `@@paths.android_strings@@`.
-2. Find the entry named `@@paths.str_admob_app_id@@` and replace the value with your Android App ID.
+2. Find the line named `@@paths.str_admob_app_id@@` and replace the value with your Android App ID:
 
-```xml
-<string name="@@paths.str_admob_app_id@@">YOUR_ADMOB_ANDROID_APP_ID</string>
-```
+   ```xml
+   <string name="@@paths.str_admob_app_id@@">YOUR_ADMOB_ANDROID_APP_ID</string>
+   ```
 
-<Shot id="app-admob-03-strings" alt="strings.xml with the AdMob App ID entry" desc="The Android strings.xml file with the AdMob App ID entry highlighted." size="1200x700" />
+:::danger Replace the test ID before you publish
+The file comes with **Google's test App ID** (it starts `ca-app-pub-3940256099942544`). It shows test ads that earn you nothing. Replace it with your own before you publish.
+:::
+
+<Shot id="app-admob-03-strings" alt="strings.xml with the AdMob App ID entry" desc="The Android strings.xml file with the admob_app_id entry highlighted." size="1200x700" />
 
 ### iPhone
 

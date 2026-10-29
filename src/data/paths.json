@@ -9,13 +9,7 @@
     "icons_dir",
     "fonts_dir",
     "app_delegate",
-    "info_plist",
-    "android_strings",
-    "str_app_name",
-    "str_maps_key",
-    "str_admob_app_id",
-    "str_deeplink_scheme",
-    "str_deeplink_host"
+    "info_plist"
   ],
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
@@ -30,9 +24,10 @@
   "app_delegate": "ios/Runner/AppDelegate.swift",
   "info_plist": "ios/Runner/Info.plist",
   "android_strings": "android/app/src/main/res/values/strings.xml",
-  "str_app_name": "(app name entry: name to be confirmed)",
-  "str_maps_key": "(Google Maps key entry: name to be confirmed)",
-  "str_admob_app_id": "(AdMob App ID entry: name to be confirmed)",
-  "str_deeplink_scheme": "(deep link scheme entry: name to be confirmed)",
-  "str_deeplink_host": "(deep link host entry: name to be confirmed)"
+  "str_app_name": "app_name",
+  "str_maps_key": "google_maps_key",
+  "str_admob_app_id": "admob_app_id",
+  "str_deeplink_scheme": "deep_link_scheme",
+  "str_deeplink_host": "deep_link_host",
+  "ios_entitlements": "ios/Runner/Runner.entitlements"
 }

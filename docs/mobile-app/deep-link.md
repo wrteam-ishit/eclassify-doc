@@ -43,12 +43,21 @@ In Xcode go to **Info**, then **URL Types**, and add a URL Scheme that matches t
 
 ### 3. Android
 
-Open `@@paths.android_strings@@` and set these two entries:
+Open `@@paths.android_strings@@` and set these two lines:
 
-- `@@paths.str_deeplink_scheme@@`: your scheme, the same word as in the Admin Panel.
-- `@@paths.str_deeplink_host@@`: your website address, without `https://`.
+```xml
+<string name="@@paths.str_deeplink_scheme@@">eclassify</string>
+<string name="@@paths.str_deeplink_host@@">yourdomain.com</string>
+```
 
-<Shot id="app-deeplink-03-strings" alt="strings.xml with the deep link scheme and host entries" desc="The Android strings.xml file with the deep link scheme and host entries highlighted." size="1200x700" />
+- `@@paths.str_deeplink_scheme@@`: your scheme, the same word as in the Admin Panel. Use **lowercase letters, digits and `+ - .` only**. No underscores or spaces.
+- `@@paths.str_deeplink_host@@`: your website address **without** `https://`.
+
+<Shot id="app-deeplink-03-strings" alt="strings.xml with the deep link scheme and host entries" desc="The Android strings.xml file with the deep_link_scheme and deep_link_host entries highlighted." size="1200x700" />
+
+:::important Everything must match
+Your scheme and website address must be the **same everywhere**. The checklist at the end of this page shows where.
+:::
 
 ### 4. Set your website in the app
 
@@ -106,6 +115,13 @@ Put this in the file. Replace `TEAMID` with your Apple **Team ID** (in your Appl
   }
 }
 ```
+
+## Everything must match
+
+| Setting | Where | Must equal |
+|---------|-------|------------|
+| Scheme | Admin Panel, **Deep Link Scheme** | `@@paths.str_deeplink_scheme@@` in `@@paths.android_strings@@` and the URL Scheme in Xcode (`CFBundleURLSchemes` in `@@paths.info_plist@@`) |
+| Website address | `shareDomain` in `@@paths.app_config@@` (with `https://`) | `@@paths.str_deeplink_host@@` in `@@paths.android_strings@@` (without `https://`) and `applinks:yourdomain.com` in `@@paths.ios_entitlements@@` |
 
 ## Check it worked
 
