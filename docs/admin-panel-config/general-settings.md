@@ -11,16 +11,19 @@ sidebar_label: "Your first settings"
 
 You do not have to do everything today. Start with the **basics**. Come back for the rest when you are ready.
 
-## The basics (do these now)
+## The basics
+
+:::info Recommended, not required
+You can skip this page for now and come back after your app is running. Do it now if you want your own name and logo in the Admin Panel straight away.
+:::
 
 1. **General settings.** Company name, email, contact number, address, currency, logos and links. These show in your app and website.
-2. **Session year.** Set your current session year here.
 
-   ![General Settings](/images/admin/9.png)
+   <Shot id="admin-settings-02-general" alt="General Settings screen of the Admin Panel" desc="Admin Panel, Settings, General Settings screen as it looks in the current version. Fresh screenshot needed; the old one is out of date." size="1200x800" />
 
-3. **Languages.** Add the languages your app and website will support.
-4. **Categories and subcategories.** Create your main categories, for example Cars, Property, Jobs.
-5. **Custom fields.** Add extra fields for a category, for example Mileage for Cars.
+2. **Languages.** Add the languages your app and website will support.
+3. **Categories and subcategories.** Create your main categories, for example Cars, Property, Jobs.
+4. **Custom fields.** Add extra fields for a category, for example Mileage for Cars.
 
 ## Set these up when you are ready
 
@@ -29,7 +32,7 @@ You do not have to do everything today. Start with the **basics**. Come back for
 - **Slider banners and home sections:** the pictures and lists on your home screen.
 - **Staff:** create admin roles and permissions for your team (optional).
 - **Static pages:** Terms, Privacy Policy, About Us.
-- **Authentication:** turn sign-in methods on or off and choose your OTP (SMS code) provider.
+- **Authentication:** turn sign-in methods on or off and choose how phone OTP (SMS codes) is sent: Firebase, Twilio or 2Factor.in.
 - **Seller verification:** the extra details sellers must give.
 - **Country data:** import the country you serve.
 - **Ad report reasons** and **safety tips:** help users stay safe.
@@ -45,7 +48,7 @@ You do not have to do everything today. Start with the **basics**. Come back for
 
 ## Check it worked
 
-Open your Admin Panel dashboard. Your company name and logo should appear where you set them.
+Open your Admin Panel dashboard. If you filled in General settings, your company name and logo should appear where you set them.
 
 ## Next
 

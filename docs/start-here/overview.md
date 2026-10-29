@@ -14,13 +14,13 @@ eClassify comes as three parts that work together:
 
 The Mobile App and the Web App both get their information from the Admin Panel. That is why **the Admin Panel always comes first**.
 
-<Shot id="overview-architecture-01" alt="Diagram showing the Admin Panel in the middle, connected to the Mobile App and the Web App, with Firebase and Google Maps on the side" desc="Simple diagram: Admin Panel (centre) feeds Mobile App and Web App. Firebase (login and notifications) and Google Maps (location search) shown as outside services. Brand colours, no more than 5 boxes." size="1200x600" />
+<Shot id="overview-architecture-01" alt="Diagram showing the Admin Panel in the middle, connected to the Mobile App and the Web App, with Firebase and Google Maps on the side" desc="Simple diagram: Admin Panel (centre) feeds Mobile App and Web App. Firebase (notifications and sign-in) and Google Maps (maps and location) shown as outside services. Brand colours, no more than 5 boxes." size="1200x600" />
 
 ## What you will do
 
 1. Check that your hosting and computer are ready.
 2. Install the Admin Panel on your server.
-3. Connect two free outside services: Firebase (login and notifications) and Google Maps (location search).
+3. Connect Firebase (notifications and sign-in) and Google Maps (maps and location).
 4. Set up, brand and publish your Mobile App.
 5. Optionally, put your Web App online.
 

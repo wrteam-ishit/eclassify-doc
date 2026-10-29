@@ -62,15 +62,6 @@ You will install these in stage 5. You do not need to do it now.
 | Node.js | Version <Ver k="node" /> |
 | Domain | Your main domain, such as `yourdomain.com`, with SSL |
 
-## Quick check
-
-Which of these is true for you? If a box is not ticked, go back and sort it first.
-
-- [ ] I know whether I have shared hosting or a VPS.
-- [ ] My PHP version is <Ver k="php" /> or higher (or my host confirmed it will be).
-- [ ] I can create a sub-domain for the Admin Panel.
-- [ ] I have the CodeCanyon download of eClassify.
-
 ## Next
 
 Gather the accounts you will need: [accounts checklist](./accounts-checklist.md).

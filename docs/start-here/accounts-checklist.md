@@ -14,10 +14,9 @@ Use a password manager or one private document. You will create logins, keys and
 
 | Account | Why you need it | Where to get it |
 |---------|-----------------|-----------------|
-| **CodeCanyon purchase** and **purchase code** | The installer asks for your purchase code to confirm you own eClassify | <ExtLink k="envato-purchase-code">Where is my purchase code?</ExtLink> |
+| **eClassify purchase** and **purchase code** | The installer asks for your purchase code to confirm you own eClassify. A code from CodeCanyon or from our official marketplace both work. | CodeCanyon: <ExtLink k="envato-purchase-code">where is my purchase code?</ExtLink> Official marketplace: <ExtLink k="wrteam-marketplace">marketplace.wrteam.in</ExtLink> |
 | **Domain name** and **hosting** | Your Admin Panel lives here | Your hosting company. Shared hosting is enough for Admin and App. |
-| **Google account** | Used for Firebase and Google Cloud (Google Maps) | [accounts.google.com](https://accounts.google.com) |
-| **Google Cloud billing** | Google Maps location search will not work without it. You add a billing method; Google sets its own prices and free allowance. | Set up in stage 4 |
+| **Google account** | Used for Firebase and for your Google Maps keys | [accounts.google.com](https://accounts.google.com) |
 
 ## For the Mobile App
 
@@ -33,21 +32,15 @@ Use a password manager or one private document. You will create logins, keys and
 | **A VPS server** | Hosts the website |
 | **Root or sudo access (SSH)** | To install and run the website |
 
-## Only if you use these extras
+## Optional, only if you use these
 
 | Account | For |
 |---------|-----|
-| Twilio | SMS login codes |
-| Google AdMob | Ads inside the app |
-| Google AdSense | Ads on the website |
-| Gemini (Google AI) | AI features in the Admin Panel |
-
-## Check yourself
-
-- [ ] I have my CodeCanyon purchase code.
-- [ ] I have a domain and hosting.
-- [ ] I have a Google account.
-- [ ] I know where I will keep my logins safe.
+| **Google Cloud billing** | Google's **Places API**, which gives more accurate location search. Optional but recommended. Showing maps does not need billing. You add a payment method; Google sets its own prices and free allowance. |
+| **Phone OTP provider** | SMS login codes. Pick **one**: Firebase (no extra account), **Twilio** or **2Factor.in**. |
+| **Google AdMob** | Ads inside the app |
+| **Google AdSense** | Ads on the website |
+| **Gemini (Google AI)** | AI features in the Admin Panel |
 
 ## Next
 

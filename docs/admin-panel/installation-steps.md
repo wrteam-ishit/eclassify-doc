@@ -7,7 +7,7 @@ sidebar_label: "Run the installer"
 
 **You will:** click through the installer's screens to finish installing the Admin Panel.
 
-**You need:** the page from the last step open at your sub-domain, your CodeCanyon **purchase code**, and your **database name, user and password**.
+**You need:** the page from the last step open at your sub-domain, your **purchase code** (from CodeCanyon or our official marketplace), and your **database name, user and password**.
 
 The installer has 7 screens. Do them in order.
 
@@ -40,11 +40,11 @@ The installer must be able to write to some folders. The list should be green.
 
 ## Screen 4. Purchase code
 
-Paste your CodeCanyon **purchase code**. This confirms you bought eClassify.
+Paste your **purchase code**. This confirms you bought eClassify. A code from CodeCanyon or from our official marketplace both work.
 
 ![Purchase Code Validation](/images/admin/4.png)
 
-Do not know where to find it? See <ExtLink k="envato-purchase-code">where is my purchase code</ExtLink>.
+Bought on CodeCanyon and not sure where your code is? See <ExtLink k="envato-purchase-code">where is my purchase code</ExtLink>. Bought on our official marketplace? Your code is with your order on <ExtLink k="wrteam-marketplace">marketplace.wrteam.in</ExtLink>.
 
 ## Screen 5. Database details
 

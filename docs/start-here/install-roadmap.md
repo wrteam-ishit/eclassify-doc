@@ -6,12 +6,12 @@ This is the whole journey. Come back to this page any time to see where you are.
 |---|-------|--------------|---------|
 | 1 | **Before you start** | You know what you need and have it ready | Yes |
 | 2 | **Install the Admin Panel** | Your control centre is live on your own domain | Yes |
-| 3 | **Connect Firebase** | Login by phone, Google and Apple, plus notifications | Yes, for the app |
-| 4 | **Connect Google Maps** | Location search and maps | Yes |
+| 3 | **Connect Firebase** | Notifications, plus sign-in with Google, Apple, email or phone | Yes, for the app |
+| 4 | **Connect Google Maps** | Maps in your app. Optionally, more accurate location search with Google Places. | Yes |
 | 5 | **Set up the Mobile App** | Your app, with your name, logo and colours | Yes, for the app |
 | 6 | **Publish the Mobile App** | Your app on Google Play and the App Store | Yes, for the app |
 | 7 | **Set up the Website** | Your public website | Optional. Needs a VPS server. |
-| 8 | **Optional extras** | SMS codes, AI features, payment webhooks, add-ons | Optional |
+| 8 | **Optional extras** | Other phone OTP providers (Twilio, 2Factor.in), AI features, payment webhooks, add-ons | Optional |
 | 9 | **Updating later** | How to move to a new version safely | When a new version comes |
 
 ## Which path are you on?

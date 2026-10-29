@@ -272,3 +272,7 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - Admin settings **grouping** on "Your first settings" ("do now" vs "when ready") is my suggestion; the items come from the old `features.md` checklist.
 - Cron: the `curl` / `wget` / `php artisan schedule:run` commands and the `/run-scheduler` URL are unchanged from the old page. The old page contained an internal hosting path and dev domain; both are removed.
 - Screenshots: stage 1 has 1 placeholder; stage 2 has 11. Existing installer screenshots (`/images/admin/1-9.png`) are reused.
+- Official marketplace purchase code: wording says it is "with your order on marketplace.wrteam.in". Confirm where buyers actually find it.
+- Google billing is now described as needed **only** for the optional Places API. Stage 4 pages (still old text) say billing is mandatory and must be rewritten to match.
+- Phone OTP: Firebase, Twilio and 2Factor.in. There is **no 2Factor.in page** yet; needs product details. Existing Twilio and Firebase OTP pages must be framed as "pick one".
+- `InstallHelp` bar replaces the large install banner on the upload page. Other pages (`setup-jdk`, `how-to-setup`) still use the old big `DocBanner`. The install-service link is a personal WhatsApp number and now lives in `links.json` (`install-service`).
