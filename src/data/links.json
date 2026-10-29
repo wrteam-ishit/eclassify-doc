@@ -1,0 +1,15 @@
+{
+  "_comment": "Links to the shared Flutter common doc and other external pages. Edit here only. Use <ExtLink k=\"firebase\">text</ExtLink>.",
+  "flutter-basic-setup": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/basicsetup",
+  "firebase": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase",
+  "firebase-sha-keys": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase#-add-sha1--sha256-keys-in-firebase",
+  "firebase-ios-auth": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase/#-for-ios-authentication-setup",
+  "firebase-billing": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase-billing",
+  "notifications": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/notifications",
+  "package-name": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/packagename",
+  "app-icon": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/appicon",
+  "in-app-purchase": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/iap",
+  "deployment": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/deployment",
+  "admob": "https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/advertisement/google-admob",
+  "envato-purchase-code": "https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-"
+}

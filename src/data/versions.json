@@ -1,0 +1,14 @@
+{
+  "_comment": "Single source of truth for every version shown in the docs. Edit here only. In prose use <Ver k=\"php\" />; in code blocks and inline code use @@php@@.",
+  "_verify": ["jdk", "node", "web_ram"],
+  "product": "3.2.0",
+  "updated": "28 October 2026",
+  "php": "8.3",
+  "flutter": "3.47.5",
+  "jdk": "22",
+  "node": "20",
+  "kotlin": "2.3.21",
+  "agp": "8.11.1",
+  "gradle": "9.5.1",
+  "web_ram": "3-4 GB"
+}

@@ -9,6 +9,12 @@ import { themes as prismThemes } from "prism-react-renderer";
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 /** @type {import('@docusaurus/types').Config} */
+const siteBaseUrl = process.env.BASE_URL || '/eclassify-doc/';
+const versions = require("./src/data/versions.json");
+if (versions._verify && versions._verify.length) {
+  console.warn(`[versions] still to verify: ${versions._verify.join(", ")}`);
+}
+
 const config = {
   title: "eClassify Documentation",
   tagline: "Documentation for eClassify Admin Panel, Mobile App, and Web",
@@ -16,7 +22,7 @@ const config = {
 
   // Set the production url of your site here
   url: process.env.SITE_URL || 'https://wrteam-in.github.io', // Your GitHub Pages URL
-  baseUrl: process.env.BASE_URL || '/eclassify-doc/', // The repository name, preceded by a slash
+  baseUrl: siteBaseUrl, // The repository name, preceded by a slash
   noIndex: process.env.NO_INDEX === 'true', // keep preview builds out of search engines
   organizationName: 'WRTeam-in', // Your GitHub username
   projectName: 'eclassify-doc', // Your repository name
@@ -43,6 +49,7 @@ const config = {
       ({
         docs: {
           sidebarPath: "./sidebars.js",
+          remarkPlugins: [require("./plugins/remark-version-tokens.js")],
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           // editUrl:
@@ -64,7 +71,7 @@ const config = {
       announcementBar: {
         id: "admin_major_update_notice",
         content:
-          '⚠️ <strong>Admin Major Update Notice:</strong> Please follow the <a href="/eclassify-doc/docs/admin-panel-config/admin-system-update/">Pre-Update Instructions</a> carefully before updating your Admin Panel.',
+          `⚠️ <strong>Admin Major Update Notice:</strong> Please follow the <a href="${siteBaseUrl}docs/admin-panel-config/admin-system-update/">Pre-Update Instructions</a> carefully before updating your Admin Panel.`,
         backgroundColor: "#e6a700",
         textColor: "#000000",
         isCloseable: true,
@@ -107,6 +114,11 @@ const config = {
         respectPrefersColorScheme: true,
       },
     }),
+
+  customFields: {
+    // true on production builds to hide screenshot placeholders
+    hideShotPlaceholders: process.env.HIDE_SHOT_PLACEHOLDERS === 'true',
+  },
 
   // Add Font Awesome for icons
   stylesheets: [
