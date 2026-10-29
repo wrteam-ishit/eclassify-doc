@@ -12,27 +12,29 @@ function HomepageHeader() {
   return (
     <header className={clsx("hero hero--primary", styles.heroBanner)}>
       <div className="container">
-        <img
-          src={logo}
-          alt="eClassify Logo"
-          width="64"
-          height="64"
-          className={styles.logo}
-        />
-        <div className={styles.heroText}>
-          <h1 className="hero__title">{siteConfig.title}</h1>
-          <p className="hero__subtitle">{siteConfig.tagline}</p>
-          <div className={styles.heroActions}>
-            <Link
-              className="button button--secondary button--lg"
-              to="/docs/start-here/overview"
-            >
-              Get Started
-            </Link>
-            <span className={styles.version}>
-              v{versions.product} &middot; updated {versions.updated}
-            </span>
+        <div className={styles.heroBrand}>
+          <img
+            src={logo}
+            alt="eClassify Logo"
+            width="64"
+            height="64"
+            className={styles.logo}
+          />
+          <div className={styles.heroText}>
+            <h1 className="hero__title">{siteConfig.title}</h1>
+            <p className="hero__subtitle">{siteConfig.tagline}</p>
           </div>
+        </div>
+        <div className={styles.heroCta}>
+          <Link
+            className="button button--secondary button--lg"
+            to="/docs/start-here/overview"
+          >
+            Get Started
+          </Link>
+          <span className={styles.version}>
+            v{versions.product} &middot; updated {versions.updated}
+          </span>
         </div>
       </div>
     </header>
