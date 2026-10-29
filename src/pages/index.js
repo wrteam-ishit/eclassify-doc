@@ -15,31 +15,41 @@ function HomepageHeader() {
         <img
           src={logo}
           alt="eClassify Logo"
-          width="72"
-          height="72"
+          width="64"
+          height="64"
           className={styles.logo}
         />
         <div className={styles.heroText}>
           <h1 className="hero__title">{siteConfig.title}</h1>
-          <p className="hero__subtitle">
-            Welcome! You are about to launch your own online marketplace. This
-            guide walks you from purchase to a live Admin Panel, mobile apps
-            and website, step by step.
-          </p>
-          <div className={styles.heroActions}>
-            <Link
-              className="button button--secondary button--lg"
-              to="/docs/start-here/overview"
-            >
-              Get Started
-            </Link>
-            <span className={styles.version}>
-              v{versions.product} &middot; updated {versions.updated}
-            </span>
-          </div>
+          <p className="hero__subtitle">{siteConfig.tagline}</p>
+          <span className={styles.version}>
+            v{versions.product} &middot; updated {versions.updated}
+          </span>
         </div>
       </div>
     </header>
+  );
+}
+
+function Welcome() {
+  return (
+    <section className={styles.welcomeSection}>
+      <div className="container">
+        <div className={styles.welcome}>
+          <p>
+            <strong>Welcome!</strong> You are about to launch your own online
+            marketplace. This guide walks you from purchase to a live Admin
+            Panel, mobile apps and website, step by step.
+          </p>
+          <Link
+            className="button button--primary button--lg"
+            to="/docs/start-here/overview"
+          >
+            Get Started
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -157,6 +167,7 @@ export default function Home() {
     <Layout title={siteConfig.title} description={siteConfig.tagline}>
       <HomepageHeader />
       <main>
+        <Welcome />
         <AdminUpdateNotice />
         <HomepageCards />
       </main>
