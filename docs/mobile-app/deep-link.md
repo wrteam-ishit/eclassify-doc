@@ -14,6 +14,14 @@ sidebar_label: "Deep links (optional)"
 Skip this if you do not need shared links to open the app. Your marketplace works without it.
 :::
 
+:::danger You need a website for this
+Deep links **do not work without your website**. Both methods build the shared link on your **website address**, and Method B needs two files hosted on it. If you are not building the website (stage 7), skip this page.
+:::
+
+:::caution Never use your Admin Panel address for shared links
+Do not set your **Admin Panel** address as the website for shared links, and do not generate the links from the Admin Panel. Shared links are public, so they would show your Admin Panel address to everyone and invite attacks on it. Always use your **website** address.
+:::
+
 ## Choose a method
 
 | | **Method A: custom scheme** | **Method B: direct https links** |
