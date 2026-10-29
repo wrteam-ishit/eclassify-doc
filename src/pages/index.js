@@ -12,29 +12,31 @@ function HomepageHeader() {
   return (
     <header className={clsx("hero hero--primary", styles.heroBanner)}>
       <div className="container">
-        <div className={styles.heroBrand}>
-          <img
-            src={logo}
-            alt="eClassify Logo"
-            width="64"
-            height="64"
-            className={styles.logo}
-          />
-          <div className={styles.heroText}>
-            <h1 className="hero__title">{siteConfig.title}</h1>
-            <p className="hero__subtitle">{siteConfig.tagline}</p>
+        <img
+          src={logo}
+          alt="eClassify Logo"
+          width="72"
+          height="72"
+          className={styles.logo}
+        />
+        <div className={styles.heroText}>
+          <h1 className="hero__title">{siteConfig.title}</h1>
+          <p className="hero__subtitle">
+            Welcome! You are about to launch your own online marketplace. This
+            guide walks you from purchase to a live Admin Panel, mobile apps
+            and website, step by step.
+          </p>
+          <div className={styles.heroActions}>
+            <Link
+              className="button button--secondary button--lg"
+              to="/docs/start-here/overview"
+            >
+              Get Started
+            </Link>
+            <span className={styles.version}>
+              v{versions.product} &middot; updated {versions.updated}
+            </span>
           </div>
-        </div>
-        <div className={styles.heroCta}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/start-here/overview"
-          >
-            Get Started
-          </Link>
-          <span className={styles.version}>
-            v{versions.product} &middot; updated {versions.updated}
-          </span>
         </div>
       </div>
     </header>
