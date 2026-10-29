@@ -312,3 +312,18 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - **Verified in admin code (product owner):** the server calls `place/autocomplete` and `maps/api/geocode/json?place_id=...`. The app sends the chosen place id to the server, which geocodes it. No Geolocation endpoint was found, so **Geolocation API is removed** from the docs. Needed on the server/places key: **Places API (Legacy)** and **Geocoding API**; Maps SDK for Android/iOS on the app keys; Maps JavaScript API on the web key.
 - **Open question:** who calls `place/autocomplete`: the server (proxy) or the app/browser directly with the Places API Key? If the app or browser call it directly, that key **cannot** be restricted by server IP, and the docs' "restrict by server IP" advice would break search. Check, then adjust the key table.
 - Geocoding by `place_id` is a Geocoding API feature; the docs now list Geocoding explicitly as required (it was already).
+- **Resolved:** the server calls `place/autocomplete` (proxy), so the Places/Geocoding key can be restricted by server IP as documented.
+
+### Stage 5 (Mobile App) rewritten
+New order: install Flutter and Java, set package name, connect to Admin Panel (`app_config.dart`), add Firebase files (**new page, Draft**), run the app, then "Make it yours" (name, version, logo, splash, images, colours, font, languages) and "Optional features" (Google Maps keys, deep links, AdMob, iPhone in-app purchase). Release moved to stage 6.
+- **Fixed from old docs:** invalid JSON in the Universal Links example (components must be `{ "/": "/ad-details/*" }` objects); `pod init` removed from the run-page commands (it creates a new Podfile) and `sudo` removed from the DerivedData delete; `podfile.lock` corrected to `Podfile.lock`; real dev domain `eclassify.wrteam.me` replaced by placeholders in app config.
+- **Verify against the app code / product:**
+  1. Where `google-services.json` and `GoogleService-Info.plist` go, and whether the app uses FlutterFire (`firebase_options.dart`). Page `add-firebase-files` is a Draft until confirmed.
+  2. Whether the app runs at all without the Firebase files (run page assumes you add them first).
+  3. `shareDomain`: what to enter if the buyer has **no website**.
+  4. Android Studio and Xcode requirements (still unverified), and "flutter doctor" instructions.
+  5. In-app purchase: old docs say create the product as **Consumable** for subscription plans; confirm.
+  6. AdMob: the old text had `{{...}}` placeholders in the code samples; replaced with plain placeholders.
+  7. Where exactly the Android app label lives in the manifest and the iOS "Display Name" field, per the old screenshots.
+  8. App-icon steps rely on the shared Flutter guide (`links.json: app-icon`).
+- 14 old screenshots reused. The two old `DocBanner` instances for installation help now sit above the heading on `setup-jdk` too.

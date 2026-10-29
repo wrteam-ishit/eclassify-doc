@@ -1,13 +1,29 @@
 ---
-sidebar_position: 22
+sidebar_position: 13
+title: "Add a language"
+sidebar_label: "Add a language"
 ---
 
-# How to add languages
+# Add a language
 
-1. Go to your admin panel Settings -> Languages. Add your language data and save it.
+**You will:** add another language to your app.
+
+**You need:** your Admin Panel login.
+
+## Steps
+
+1. In the Admin Panel go to **Settings**, then **Languages**. Add your language and save it.
 
    ![Add Language 1](/images/app/addLanguage1.png)
 
-2. Edit all json files as below image.
+2. Open the language files you downloaded or created, and translate all the text, as in the picture.
 
-   ![Add Language 1](/images/app/addLanguage2.png)
+   ![Add Language 2](/images/app/addLanguage2.png)
+
+## Check it worked
+
+Your language appears in the language list inside the app.
+
+## Next
+
+[Change the default language](./change-default-language.md).

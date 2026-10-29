@@ -1,74 +1,64 @@
 ---
-sidebar_position: 15
+sidebar_position: 19
+title: "Sell plans on iPhone: in-app purchase"
+sidebar_label: "iPhone in-app purchase"
 ---
 
-# In-App Purchase Setup
+# Sell plans on iPhone: in-app purchase
 
-## Overview
+**You will:** set up Apple's in-app purchase, so customers can buy your plans in the iPhone app.
 
-This guide explains how to set up in-app purchases for iOS subscription plans in your app. Note that this implementation is specific to iOS as Apple requires the use of in-app purchases for subscription plans.
+**You need:** an **Apple Developer account**, your app in App Store Connect, and your Admin Panel login.
 
-## Why In-App Purchase for iOS?
+:::info Only for iPhone, and only if you sell plans
+Apple requires digital plans and subscriptions in iPhone apps to use Apple's own payment system. You cannot use another payment gateway for them in the iPhone app. On Android you can use your other payment gateways.
+:::
 
-Apple's App Store guidelines require that all digital content and subscription services must use Apple's in-app purchase system. This means:
-- You cannot use third-party payment gateways for subscription plans
-- All subscription transactions must go through Apple's payment system
-- This ensures security and consistency in the App Store ecosystem
+## Step 1. Accept Apple's paid apps agreement
 
-## Setup Process
+:::important Do this first
+In-app purchases do not work until this is done. It can take a few days for Apple to approve.
+:::
 
-### 1. Create In-App Purchase in App Store Connect
+1. Log in to your [Apple Developer account](https://developer.apple.com).
+2. Go to **Agreements, Tax, and Banking**.
+3. Accept the **Paid Applications Agreement**.
+4. Complete the banking and tax information.
+5. Wait for Apple's approval.
 
-1. Log in to [App Store Connect](https://appstoreconnect.apple.com)
-2. Navigate to your app
-3. Go to Features > In-App Purchases
-4. Click the "+" button to add a new in-app purchase
-5. Select "Consumable" as the type
-6. Fill in the required details:
-   - Reference Name
-   - Product ID (this is crucial - you'll need this in the admin panel)
-   - Pricing
+## Step 2. Create the purchase in App Store Connect
 
-### 2. Configure in Admin Panel
+1. Log in to [App Store Connect](https://appstoreconnect.apple.com) and open your app.
+2. Go to **Features**, then **In-App Purchases**, and click **+**.
+3. Choose **Consumable** as the type.
+4. Fill in the **Reference Name**, the **Product ID** and the **Pricing**.
 
-1. Log in to your admin panel
-2. Navigate to Subscription Plans section
-3. When adding or editing a subscription plan:
-   - Enter the iOS Product ID exactly as created in App Store Connect
-   - This ID must match precisely with the one in App Store Connect
+:::caution Write the Product ID down
+You will need it in the next step, and it must match **exactly**.
+:::
+
+## Step 3. Add the Product ID to the Admin Panel
+
+1. In the Admin Panel open **Subscription Plans**.
+2. Add or edit a plan and type the **iOS Product ID** exactly as it is in App Store Connect.
 
 ![In-App Purchase Setup](/images/app/inAppPurchase.png)
 
-## Important Notes
+More detail: <ExtLink k="in-app-purchase">in-app purchase guide</ExtLink>.
 
-- The iOS Product ID in your admin panel must exactly match the Product ID created in App Store Connect
-- For Android, you can use other payment gateways as Apple's restrictions don't apply
-- Make sure to test the in-app purchase implementation using sandbox accounts before going live
-:::important
-Don't forget to enable paid app agreements in your Apple Developer account. Without this, in-app purchases will not work. To enable:
-  1. Log in to [Apple Developer Account](https://developer.apple.com)
-  2. Go to Agreements, Tax, and Banking
-  3. Accept the Paid Applications Agreement
-  4. Complete the banking and tax information
-  5. Wait for Apple's approval (this may take a few days)
-:::
+## Step 4. Test before going live
 
-## Additional Resources
+1. In App Store Connect create a **sandbox tester** account.
+2. Buy a plan in the app with that account.
+3. Check that the plan is activated.
 
-For more detailed information about creating and setting up in-app purchases, please refer to our [Comprehensive IAP Guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/iap).
+## If purchases do not work
 
-## Testing
+- The **Product ID** in the Admin Panel must match App Store Connect exactly.
+- The app's **bundle ID** must match the one in App Store Connect.
+- The provisioning profile must include the in-app purchase capability.
+- Check that the **Paid Applications Agreement** is signed and approved.
 
-Before releasing to production:
-1. Create a sandbox tester account in App Store Connect
-2. Test the complete purchase flow
-3. Verify that subscriptions are properly activated
+## Next
 
-## Troubleshooting
-
-Common issues and solutions:
-- If purchases aren't working, verify the Product ID matches exactly
-- Ensure your app's bundle identifier matches the one in App Store Connect
-- Check that your app's provisioning profile includes in-app purchase capability
-- Verify that your Apple Developer account has the necessary agreements signed
-- If in-app purchases are not working, double-check that the Paid Applications Agreement is enabled and approved in your Apple Developer account
+Back to the list of [optional features](./deep-link.md).

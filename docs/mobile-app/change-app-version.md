@@ -1,35 +1,53 @@
 ---
-sidebar_position: 4
+sidebar_position: 7
+title: "Change the app version"
+sidebar_label: "App version"
 ---
 
-# How to change app version
+# Change the app version
 
-1. Go to pubspec.yaml
-2. EX. Update version:A.B.C+X in pubspec.yaml.
-3. For Android:
+**You will:** set the version number of your app. You do this again for every update you publish.
 
-   A.B.C represents the versionName such as 1.0.0.
+**You need:** the app project open in Android Studio.
 
-   X (the number after the +) represents the versionCode such as 1, 2, 3, etc.
+## What a version looks like
 
-4. **Do not forget** to execute flutter packages get, flutter build or flutter run after this step
+A version is written `A.B.C+X`, for example `1.0.0+1`.
 
-   ![Android Version Change](/images/app/android_version_change.png)
+| Part | Meaning | Example |
+|------|---------|---------|
+| `A.B.C` | The version people see | `1.0.0` |
+| `X` (after the `+`) | A build number. It must **go up by 1** with every upload to a store. | `1`, `2`, `3` |
 
-5. For iOS
+## Steps
 
-   A.B.C represents the CFBundleShortVersionString such as 1.0.0.
+1. Open `pubspec.yaml` in the main folder.
+2. Find the line starting `version:` and change it, for example `version: 1.0.0+1`.
+3. Run this in the **Terminal** so the change is picked up:
 
-   X (the number after the +) represents the CFBundleVersion such as 1, 2, 3, etc.
+   ```bash
+   flutter pub get
+   ```
 
-6. **Do not forget** to execute flutter packages get, flutter build or flutter run after this step
+![Android Version Change](/images/app/android_version_change.png)
 
-   ![iOS Version Change](/images/app/ios_version_change.png)
+The same line sets the iPhone version. On an iPhone, `A.B.C` is the *short version* and `X` is the *build number*.
 
-7. Additional iOS Build Settings:
-   - Open your iOS project in Xcode
-   - Go to Runner -> Build Settings
-   - Search for "FLUTTER_BUILD_NAME" and "FLUTTER_BUILD_NUMBER"
-   - Update these values to match your desired version
+![iOS Version Change](/images/app/ios_version_change.png)
 
-   ![iOS Build Settings](/images/app/change_version_ios1.png)
+### Extra step for iPhone (Mac only)
+
+1. Open the iOS project in **Xcode**.
+2. Go to **Runner**, then **Build Settings**.
+3. Search for `FLUTTER_BUILD_NAME` and `FLUTTER_BUILD_NUMBER`.
+4. Set them to match the version you chose.
+
+![iOS Build Settings](/images/app/change_version_ios1.png)
+
+## Check it worked
+
+After running the app, the version in your phone's app info matches.
+
+## Next
+
+[Change the app logo](./change-app-logo.md).

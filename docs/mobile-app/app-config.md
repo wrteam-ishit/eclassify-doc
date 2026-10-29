@@ -1,22 +1,28 @@
 ---
 sidebar_position: 2
+title: "Connect the app to your Admin Panel"
+sidebar_label: "Connect to your Admin Panel"
 ---
 
-# App Configuration
+# Connect the app to your Admin Panel
 
-`AppConfig` contains all core app configuration in one place for easier setup. Update these fields before building the app.
+**You will:** tell the app where your Admin Panel lives and set a few starting values.
 
-## Location in Codebase
-- File path: `lib/app_config.dart`
-- Class name: `AppConfig`
+**You need:** your Admin Panel address from stage 2, for example `https://admin.yourdomain.com`.
+
+All of the app's main settings are in one file, so you edit just one place.
+
+## Step 1. Open the file
+
+In Android Studio open `lib/app_config.dart`. It looks like this:
 
 ```dart
 class AppConfig {
   static const String applicationName = 'eClassify';
 
-  static const String hostUrl = "https://eclassify.wrteam.me";
+  static const String hostUrl = "https://admin.yourdomain.com";
 
-  static const String shareDomain = "https://eclassifyweb.wrteam.me";
+  static const String shareDomain = "https://yourdomain.com";
 
   static LeafLocation defaultLocation = LeafLocation.global();
 
@@ -30,52 +36,41 @@ class AppConfig {
 }
 ```
 
-## Field Reference
+## Step 2. Change the values
 
-`applicationName`
-- Display name shown under the splash logo in splash screen.
+| Setting | What to put | Example |
+|---------|-------------|---------|
+| `applicationName` | Your marketplace name. Shown under the logo on the splash screen. | `'My Marketplace'` |
+| `hostUrl` | Your **Admin Panel address**. The app gets all its data from here. **No slash at the end.** | `"https://admin.yourdomain.com"` |
+| `shareDomain` | Your **website address**, used for links people share. **No slash at the end.** | `"https://yourdomain.com"` |
+| `defaultLocation` | Fallback location when the phone's location is not available. `LeafLocation.global()` means the whole world. | see below |
+| `defaultLatitude`, `defaultLongitude` | Where the map opens if the user has not chosen a location. Set both to `0.0` to use the defaults from your Admin Panel instead. | `25.07`, `55.22` |
+| `defaultCountryCode` | Two-letter country code. Find yours on [countrycode.org](https://countrycode.org/). | `'US'` |
+| `defaultPhoneCode` | Country calling code **without** the `+`. Used for phone numbers. | `'1'` |
+| `showCompanyLogo` | `true` shows your company logo at the bottom of the splash screen. If `true`, replace `assets/svg/Logo/company_logo.svg` with your logo. | `true` |
 
-`hostUrl`
-- Base URL for API requests.
-- Must NOT have a trailing slash.
-- Example: `https://eclassify.wrteam.me`
+A custom default location:
 
-`shareDomain`
-- Website domain used when generating share links.
-- Must NOT have a trailing slash.
-- Example: `https://eclassifyweb.wrteam.me`
-- Align with your [deep link setup](../mobile-app/deep-link.md):
-  - For Custom Scheme (Method A), website hosts the share page and triggers the scheme.
-  - For Direct HTTPS (Method B), this domain must host `assetlinks.json` (Android) and AASA (iOS).
+```dart
+LeafLocation(
+  country: LocalizedString(canonical: 'India'),
+  state: LocalizedString(canonical: 'Gujarat'),
+  city: LocalizedString(canonical: 'Bhuj'),
+)
+```
 
-`defaultLocation`
-- Fallback location when current location is unavailable.
-- `LeafLocation.global()` uses global scope.
-- Custom example:
-  ```
-  LeafLocation(
-    country: LocalizedString(canonical: 'India'),
-    state: LocalizedString(canonical: 'Gujarat'),
-    city: LocalizedString(canonical: 'Bhuj'),
-  )
-  ```
 :::note
-Translations are not supported for default location yet.
+Translations are not supported for the default location yet.
 :::
 
-`defaultLatitude / defaultLongitude`
-- Coordinates shown on the map when user hasn’t selected a location.
-- Set to `0.0` to use Admin Panel defaults dynamically.
-- Use valid lat/long for better initial UX.
+:::info Deep links
+`shareDomain` also decides how shared links open your app. See [Deep links](./deep-link.md) if you want that.
+:::
 
-`defaultCountryCode`
-- Two-letter ISO code (e.g., `IN`, `US`).
-- Find your country code on [countrycode.org](https://countrycode.org/).
+## Check it worked
 
-`defaultPhoneCode`
-- Country calling code without `+` (e.g., `91`, `1`).
-- Used in phone number formatting and validation.
+`hostUrl` is your Admin Panel address with `https://` and no slash at the end. Open that address in a browser: you should see your Admin Panel login.
 
-`showCompanyLogo`
-- Toggles company logo at the bottom of the splash screen.
-- If true, replace `assets/svg/Logo/company_logo.svg` with your brand asset.
+## Next
+
+Add the Firebase files: [Add your Firebase files](./add-firebase-files.md).

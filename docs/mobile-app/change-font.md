@@ -1,17 +1,39 @@
 ---
-sidebar_position: 21
+sidebar_position: 12
+title: "Change the font"
+sidebar_label: "Font"
 ---
 
-# How to change font in app
+# Change the font
 
-1. Go to `assets/fonts` and add .tff files of fonts.
+**You will:** use your own font for all text in the app.
+
+**You need:** your font file(s), in `.ttf` format.
+
+## Steps
+
+1. Copy your `.ttf` font files into the `assets/fonts` folder.
 
    ![Change Font](/images/app/changeFont.png)
 
-2. Go to `pubspecs.yaml` and add your font as shown in image.
+2. Open `pubspec.yaml` and add your font, as in the picture.
 
    ![Change Font 1](/images/app/changeFont1.png)
 
-3. Go to `lib/app/app_theme.dart` file and change fontFamily with your font name as shown in image.
+3. Open `lib/app/app_theme.dart` and change `fontFamily` to your font's name.
 
    ![Font Change Theme](/images/app/fontChangeTheme.png)
+
+4. In the **Terminal** run:
+
+   ```bash
+   flutter pub get
+   ```
+
+## Check it worked
+
+Run the app. The text uses your font.
+
+## Next
+
+[Add a language](./add-language.md).

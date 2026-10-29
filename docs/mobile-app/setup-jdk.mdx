@@ -1,44 +1,93 @@
 ---
 sidebar_position: 1
+title: "Install Flutter and Java"
+sidebar_label: "Install Flutter and Java"
 ---
 
-import DocBanner from "@site/src/components/doc-banner/DocBanner";
+<div className="install-banner-top">
+  <DocBanner />
+</div>
 
-# Flutter and Java JDK Setup Guide
+# Install Flutter and Java
 
-<DocBanner />
-<br />
+**You will:** install the free tools needed to build your app, then open the eClassify app project.
 
-For a complete guide on setting up Flutter and Java JDK, please refer to our official
-documentation: [Flutter & Java JDK Setup Guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/basicsetup)
+**You need:** your computer (Windows, Mac or Linux), an internet connection, and the eClassify download.
 
-## Setup JDK in your system
+Everything on this page happens on **your own computer**, not on your server.
 
-1. If your System already has Java JDK 22 installed then you can skip this step.
+:::info Detailed install guide
+These tools are the same for every Flutter app we make, so there is also a longer shared guide: <ExtLink k="flutter-basic-setup">Flutter and Java setup guide</ExtLink>. This page tells you which **versions** eClassify needs.
+:::
 
-2. Download Java JDK 22 by clicking this link: [JAVA JDK](https://www.oracle.com/java/technologies/downloads/)
+## Step 1. Install Java (JDK <Ver k="jdk" />)
 
-3. Download Java JDK 22 for your version 32 bit or JDK download 64 bit.
+1. Go to the [Java JDK download page](https://www.oracle.com/java/technologies/downloads/).
+2. Download **JDK @@jdk@@** for your computer (choose the 64-bit version on a modern computer).
+3. Install it by opening the downloaded file and following the screens.
+4. On **Windows**, you also need to tell the computer where Java is, by setting an "environment variable". These videos show how:
+   - [Windows 10](https://www.youtube.com/watch?v=zzfHPGyjoWw)
+   - [Windows 11](https://www.youtube.com/watch?v=zAyIqbBAUxQ)
 
-4. Please prefer video tutorials, we recommend this playlist for setting environment variables for Java in Windows 10:
-   [Java Environment Setup in Windows 10](https://www.youtube.com/watch?v=zzfHPGyjoWw)
+## Step 2. Install Flutter (version <Ver k="flutter" />)
 
-5. Please prefer video tutorials, we recommend this playlist for setting environment variables for Java in Windows 11:
-   [Java Environment Setup in Windows 11](https://www.youtube.com/watch?v=zAyIqbBAUxQ)
+1. Go to the [Flutter download page](https://docs.flutter.dev/get-started/install) and download Flutter **@@flutter@@** from the **stable** channel.
+2. Unzip it to a folder you will remember, for example `C:\flutter` or `~/flutter`. Avoid folders with spaces.
+3. Add Flutter to your computer's PATH so it can be found from anywhere:
+   - **Windows:** add the Flutter `bin` folder to your system PATH.
+   - **Mac or Linux:** add this line to your shell's start-up file, using your own folder:
 
-## Setup Flutter SDK
+     ```bash
+     export PATH="$PATH:[PATH_TO_FLUTTER_SDK]/bin"
+     ```
 
-1. Download Flutter SDK version 3.47.5 (stable channel) from the official Flutter website:
-   [Flutter SDK Downloads](https://docs.flutter.dev/get-started/install)
+## Step 3. Install Android Studio
 
-2. After downloading, extract the Flutter SDK to your desired location.
+Android Studio provides the Android tools Flutter needs to build your app. Download it from [developer.android.com/studio](https://developer.android.com/studio) and install it.
 
-3. Add Flutter to your system PATH:
+*Only to publish for iPhone:* you also need a **Mac with Xcode**, installed from the Mac App Store.
 
-   - For Windows: Add the Flutter bin directory to your system's PATH variable
-   - For macOS/Linux: Add export PATH="$PATH:[PATH_TO_FLUTTER_SDK]/bin" to your shell's rc file
+## Step 4. Check everything
 
-4. Run the following command to verify the installation:
+Open a **terminal** (Command Prompt or PowerShell on Windows, Terminal on Mac) and type these one at a time.
+
+```bash
+flutter --version
+```
+
+The Flutter version should be **@@flutter@@**.
+
+```bash
+java -version
+```
+
+The Java version should start with **@@jdk@@**.
+
+```bash
+flutter doctor
+```
+
+This checks your whole setup. Fix anything it marks with a red cross by following its message.
+
+<Shot id="app-setup-01-flutter-doctor" alt="Terminal showing flutter doctor output with green ticks" desc="Terminal window after running 'flutter doctor' with Flutter, Android toolchain and Android Studio all ticked. Blur the user name in paths." size="1200x700" />
+
+## Step 5. Open the eClassify app project
+
+1. Unzip the eClassify download.
+2. Find the **Mobile App** folder inside it.
+3. Open Android Studio, choose **Open**, and select that folder.
+4. Open the **Terminal** tab at the bottom of Android Studio and run:
+
    ```bash
-   flutter --version
+   flutter pub get
    ```
+
+   This downloads the pieces the app is made from. It can take a few minutes.
+
+## Check it worked
+
+`flutter pub get` finishes with no red error text.
+
+## Next
+
+Give your app its own unique name: [set your package name](./change-package-name.md).

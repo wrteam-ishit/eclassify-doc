@@ -1,21 +1,40 @@
 ---
-sidebar_position: 17
+sidebar_position: 10
+title: "Change other images"
+sidebar_label: "Other images"
 ---
 
-# How to change images
+# Change other images
 
-Navigate to the assets folder and replace the image with a new one that has the same filename.
+**You will:** replace any other picture or icon in the app with your own.
+
+**You need:** your new image.
+
+## Steps
+
+1. In the project, open the `assets` folder and find the image you want to replace.
+2. Put your new image in the same folder with the **same file name**.
 
 ![Images Change](/images/app/imagesChange.png)
 
-### Folder Structure Descriptions
+## Which folder has what?
 
-Under `assets/icons`, you will find several subfolders organized by their purpose:
+Inside `assets/icons` the images are grouped by purpose:
 
-- **branding**: Contains app logos, splash screen icons, and primary brand identity assets.
-- **common**: Includes general-purpose icons used across various screens (e.g., search, back, close).
-- **illustrators**: Contains illustrative assets for onboarding screens, empty states, and decorative UI elements.
-- **menu**: specifically for icons used in the bottom navigation bar and sidebar menus.
-- **payment**: Contains icons for different payment methods and gateway provider logos.
-- **profile**: Includes icons related to user accounts, settings, and profile management.
-- **social**: Contains social media platform icons used for authentication and sharing.
+| Folder | What is inside |
+|--------|----------------|
+| `branding` | Logos, splash screen images and main brand images |
+| `common` | General icons used on many screens, such as search, back and close |
+| `illustrators` | Pictures for welcome screens, empty states and decoration |
+| `menu` | Icons in the bottom bar and side menus |
+| `payment` | Payment method and gateway logos |
+| `profile` | Icons for accounts, settings and profile |
+| `social` | Social media icons used for sign-in and sharing |
+
+## Check it worked
+
+Run the app and open the screen with that image. You see your new one.
+
+## Next
+
+[Change the app colours](./change-app-theme.md).

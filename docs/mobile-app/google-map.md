@@ -1,5 +1,5 @@
 ---
-sidebar_position: 12
+sidebar_position: 15
 title: "Add Google Maps keys to the app (optional)"
 sidebar_label: "Google Maps keys (optional)"
 ---

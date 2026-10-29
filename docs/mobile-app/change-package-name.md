@@ -1,37 +1,57 @@
 ---
 sidebar_position: 3
+title: "Set your package name"
+sidebar_label: "Set your package name"
 ---
 
-# How to change package name
+# Set your package name
 
-For detailed information about package name structure and best practices, please refer to our [comprehensive guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/packagename).
+**You will:** give your app its own unique name, so Android and iPhone treat it as yours.
 
-1. Open ide terminal go to your project path and execute command
+**You need:** the app project open in Android Studio, and the package name you chose in [Create your Firebase project](./integrate-firebase.md).
 
-   ```bash
-   flutter pub get
-   ```
+:::caution Use the same name as in Firebase
+The package name here must be **exactly** the name you gave Firebase. If they differ, Firebase will not work with your app.
+:::
 
-2. If you are running this app for ios then run these following commands in terminal.
+A package name looks like `com.yourcompany.yourmarketplace`: lowercase, words separated by dots, no spaces. More about naming: <ExtLink k="package-name">package name guide</ExtLink>.
 
-   ```bash
-   cd ios
-   pod install
-   cd ..
-   ```
+## Step 1. Get the project ready
 
-3. Change package name of android app
-   Execute this command in your terminal
+In the Android Studio **Terminal** run:
 
-   ```bash
-   dart run change_app_package_name:main your_new_package_name
-   ```
-   
-   :::note
-   Replace `your_new_package_name` with your desired package name (e.g., `com.yourcompany.appname`). The package name should follow the reverse domain name notation.
-   :::
+```bash
+flutter pub get
+```
 
-4. Change package name of ios app
-   Open ios folder of this project in xcode. Go Select Runner->Targets->General->Identity and enter new package name in Build Identifier.
+**On a Mac, if you will also build for iPhone**, run these too:
 
-   ![Change iOS Package Name](/images/app/changePackageName1.png)
+```bash
+cd ios
+pod install
+cd ..
+```
+
+## Step 2. Change the Android package name
+
+Run this, replacing `com.yourcompany.yourmarketplace` with your name:
+
+```bash
+dart run change_app_package_name:main com.yourcompany.yourmarketplace
+```
+
+## Step 3. Change the iPhone bundle ID (Mac only)
+
+1. Open the `ios` folder of the project in **Xcode**.
+2. Select **Runner**, then **Targets**, then **General**, then **Identity**.
+3. Type your name into **Bundle Identifier**.
+
+![Change iOS Package Name](/images/app/changePackageName1.png)
+
+## Check it worked
+
+The command in Step 2 finishes without errors. On a Mac, Xcode shows your name under Bundle Identifier.
+
+## Next
+
+Connect the app to your Admin Panel: [App configuration](./app-config.md).

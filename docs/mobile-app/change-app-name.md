@@ -1,20 +1,37 @@
 ---
-sidebar_position: 15
+sidebar_position: 6
+title: "Change the app name"
+sidebar_label: "App name"
 ---
 
-# How to change app name
+# Change the app name
+
+**You will:** set the name that appears under your app's icon on phones.
+
+**You need:** the app project open in Android Studio (and Xcode on a Mac for iPhone).
 
 ## Android
-     - Go to android/app/src/main/AndroidManifest.xml
-     - Change the app name as shown in image. Replace the selected eClassify text with your app name
+
+1. Open `android/app/src/main/AndroidManifest.xml`.
+2. Find the app label and replace the text `eClassify` with your app name, as in the picture.
 
 ![Android App Name](/images/app/androidAppName.png)
 
-## iOS
-     - Open this project in xcode
-     - Enter your app name in display name field as shown in image
+## iPhone
+
+1. Open the project in **Xcode**.
+2. Type your app name into the **Display Name** field, as in the picture.
 
 ![iOS App Name](/images/app/iosAppName.png)
 
-## Splash screen
-     - For Splash screen, change app name in `lib/app_config.dart` file as described in [App Config](app-config.md)
+## Splash screen name
+
+The name on the splash screen comes from `lib/app_config.dart`. You already set `applicationName` in [Connect to your Admin Panel](./app-config.md).
+
+## Check it worked
+
+After you run the app, the icon on the phone shows your name.
+
+## Next
+
+[Change the app version](./change-app-version.md).
