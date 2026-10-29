@@ -37,8 +37,7 @@ Use a password manager or one private document. You will create logins, keys and
 
 | Account | For |
 |---------|-----|
-| **Google Maps keys** | Only if you choose **Google** as your map provider. The default (OpenStreetMap and built-in locations) needs none. |
-| **Google Cloud billing** | Google's **Places API**, for more accurate location search. Optional, and only with the Google provider. Showing Google maps does not need billing. You add a payment method; Google sets its own prices and free allowance. |
+| **Google Maps keys and Google Cloud billing** | Only if you choose **Google** as your map provider. Google also provides the locations (Places API), so billing is required with it. The default (OpenStreetMap and built-in locations) needs neither. |
 | **Phone OTP provider** | SMS login codes. Pick **one**: **Firebase** (uses the Firebase project above, no extra account, but needs Firebase's paid **Blaze** plan), **Twilio** or **2Factor.in**. |
 | **Google AdMob** | Ads inside the app |
 | **Google AdSense** | Ads on the website |

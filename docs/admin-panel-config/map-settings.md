@@ -24,13 +24,17 @@ So you can skip Google completely and go straight to the app.
 | | **Default: OpenStreetMap** | **Google** |
 |---|---|---|
 | Setup | None | Create Google Maps keys |
-| Cost | Free | Showing maps is free. Google's Places API (more accurate location search) needs billing. |
+| Cost | Free | Needs a **Google billing account**. Google sets its own prices and gives a free monthly allowance. |
 | Maps look | OpenStreetMap style | Google Maps style |
-| Finding locations | Uses eClassify's built-in database. If your country, state or city is missing, you add it in the Admin Panel. | Google's Places API gives accurate, up-to-date results (optional, recommended if you choose Google) |
+| Finding locations | Uses eClassify's built-in database. If your country, state or city is missing, you add it in the Admin Panel. | Google's Places API gives accurate, up-to-date results |
 | Best for | Getting started fast, most marketplaces | If you want Google Maps and Google's location data |
 
 :::tip Not sure?
 Start with the default. You can switch to Google later in the same place, without reinstalling anything.
+:::
+
+:::note The two choices do not mix
+**Default** means OpenStreetMap for maps **and** eClassify's built-in database for locations. **Google** means Google Maps **and** Google Places for locations. You pick one or the other, so with Google the Places API is required.
 :::
 
 ## Set your choice

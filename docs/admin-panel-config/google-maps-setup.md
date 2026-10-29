@@ -18,12 +18,15 @@ Do this page **only** if you set **Map Provider** to **Google** on the last page
 
 A **key** is a long secret code that tells Google "this request comes from my eClassify". You will create a few keys and give each to the right place.
 
-## What needs billing?
+## What you need for Google
 
-| You want | Needs a Google billing account? |
-|----------|--------------------------------|
-| Google Maps shown in the app, Admin Panel and website | No |
-| Google **Places** for accurate location search (optional, recommended) | **Yes** |
+When you choose Google, it provides both the maps **and** the locations. So you need:
+
+- Google Maps keys (this page).
+- Google's **Places API** turned on. It is **required**, because it is how locations are found.
+- A **Google billing account**. Places will not work without it.
+
+If that is more than you want to set up, go back and keep the default map. It needs none of this.
 
 ## Step 1. Open Google Cloud
 
@@ -37,17 +40,15 @@ A **key** is a long secret code that tells Google "this request comes from my eC
 1. Open the menu, then **APIs and Services**, then **Library**.
 2. Search for each name below, open it and click **Enable**.
 
-**To show Google Maps, enable these:**
+**Enable all of these:**
 
 - Maps SDK for Android
 - Maps SDK for iOS
 - Maps JavaScript API
 - Geocoding API
 - Geolocation API
-
-**For accurate location search with Google Places, also enable:**
-
 - Places API
+
 
 <Shot id="maps-keys-02-enable-api" alt="Google Cloud API Library page for one Maps API with the Enable button highlighted" desc="Google Cloud API Library page for 'Maps JavaScript API' with the blue Enable button highlighted." size="1200x700" />
 
@@ -57,7 +58,7 @@ Go to **APIs and Services**, then **Credentials**, then **Create credentials**, 
 
 | Key | What it is used for | Allow only these APIs | Restrict by |
 |-----|--------------------|----------------------|-------------|
-| **Server key** | Finding locations | Geocoding, Geolocation and, if used, Places | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
+| **Server key** | Finding locations | Geocoding, Geolocation and Places | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
 | **Web key** | Showing maps in the Admin Panel and website | Maps JavaScript API | Your **website addresses** (the Admin Panel and the website) |
 | **Android key** | Maps in the Android app | Maps SDK for Android | Your app's **package name** and **SHA1** |
 | **iOS key** | Maps in the iPhone app | Maps SDK for iOS | Your app's **bundle ID** |
@@ -76,13 +77,13 @@ If you added your apps in Firebase, look under **Credentials** for keys named li
 
 You can create **one key** with all of the APIs enabled and **no restrictions**, and use it everywhere. It is quicker, but **not safe for a live marketplace**. Switch to the restricted keys before you go live.
 
-## Step 4. Only for Google Places: turn on billing
+## Step 4. Turn on billing
 
 1. In Google Cloud, open **Billing**.
 2. Link a billing account and add a payment method.
 
-:::danger Google Places will not work without billing
-If you use Google Places, location search will not work in the app, Admin Panel or website until billing is on. Google sets its own prices and gives a free monthly allowance. Check Google's current prices before you turn it on.
+:::danger Google will not work without billing
+Without billing, location search will not work in the app, Admin Panel or website until billing is on. Google sets its own prices and gives a free monthly allowance. Check Google's current prices before you turn it on.
 :::
 
 ## Step 5. Add the keys to your Admin Panel
@@ -93,7 +94,7 @@ If you use Google Places, location search will not work in the app, Admin Panel 
    | Field | Paste |
    |-------|-------|
    | **Google Map Key** | Your **Web key** |
-   | **Places API Key** | Your **Server key** (leave empty if you are not using Google Places) |
+   | **Places API Key** | Your **Server key** |
 
    If you used the single quick key, paste the same key in both fields.
 

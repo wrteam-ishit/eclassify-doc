@@ -31,7 +31,7 @@ Your **Web key** is limited to the website addresses you gave it. Make sure your
 
 ## Check it worked
 
-When your website is running, the map and location search load without errors. If search shows no results and you chose Google Places, check that billing is on.
+When your website is running, the map and location search load without errors. If search shows no results, check that billing is on in Google Cloud.
 
 ## Next
 
