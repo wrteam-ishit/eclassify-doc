@@ -1,135 +1,167 @@
 // @ts-check
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
-
-/**
- * Creating a sidebar enables you to:
- - create an ordered group of docs
- - render a sidebar for each doc of that group
- - provide next/previous navigation
-
- The sidebars can be generated from the filesystem, or explicitly defined here.
-
- Create as many sidebars as you want.
- */
-
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
-  // By default, Docusaurus generates a sidebar from the docs folder structure
-  docs: [
-    {
-      type: "doc",
-      id: "intro",
-      label: "Introduction",
-    },
-   
+  startHere: [
+    "start-here/overview",
+    "start-here/install-roadmap",
+    "start-here/requirements",
+    "start-here/accounts-checklist",
+    "start-here/glossary",
+  ],
+
+  admin: [
     {
       type: "category",
-      label: "Setup Admin Panel",
+      label: "Install",
+      collapsed: false,
       items: ["admin-panel/prerequisite", "admin-panel/installation-steps"],
     },
     {
       type: "category",
-      label: "Additional Panel Configuration",
+      label: "Settings",
       items: [
         "admin-panel-config/general-settings",
         "admin-panel-config/webhook-configuration",
-        "admin-panel-config/twilio-setup",
-        "admin-panel-config/cron-job-setup",
-        "admin-panel-config/gemini-ai-setup",
-        "admin-panel-config/google-maps-setup",
-        "admin-panel-config/admin-system-update",
-        "admin-panel-config/addon-plugins",
       ],
     },
     {
       type: "category",
-      label: "Setup Mobile Application",
+      label: "Keep it running",
       items: [
-        "mobile-app/setup-jdk",
+        "admin-panel-config/cron-job-setup",
+        "admin-panel-config/admin-system-update",
+        "admin-panel-config/addon-plugins",
+      ],
+    },
+  ],
+
+  mobile: [
+    {
+      type: "category",
+      label: "Prepare",
+      collapsed: false,
+      items: ["mobile-app/setup-jdk", "mobile-app/run-app"],
+    },
+    {
+      type: "category",
+      label: "Configure",
+      items: [
         "mobile-app/app-config",
         "mobile-app/change-package-name",
         "mobile-app/change-app-version",
-        "mobile-app/change-app-logo",
         "mobile-app/change-app-name",
+      ],
+    },
+    {
+      type: "category",
+      label: "Branding and language",
+      items: [
+        "mobile-app/change-app-logo",
         "mobile-app/change-splash-image",
         "mobile-app/asset-image",
         "mobile-app/change-app-theme",
         "mobile-app/change-font",
         "mobile-app/add-language",
         "mobile-app/change-default-language",
-        "mobile-app/integrate-firebase",
-        {
-          type: "category",
-          label: "Firebase Authentication",
-          items: [
-            "mobile-app/firebase-otp",
-            "mobile-app/email-password-signin",
-            "mobile-app/google-signin",
-            "mobile-app/apple-signin",
-          ],
-        },
-        "mobile-app/notification-fcm",
-        "mobile-app/deep-link",
-        "mobile-app/google-map",  
-        "mobile-app/admob-settings",
-        "mobile-app/in-app-purchase-setup",
-        "mobile-app/run-app",
+      ],
+    },
+    {
+      type: "category",
+      label: "Release",
+      items: [
         "mobile-app/generate-release-version",
         "mobile-app/app-deployment",
         "mobile-app/how-to-update",
       ],
     },
+  ],
+
+  web: [
     {
       type: "category",
-      label: "Setup Web Application",
+      label: "Prepare",
+      collapsed: false,
       items: [
         "web-setup/install-video",
         "web-setup/how-to-setup",
         "web-setup/set-domain-url",
-        "web-setup/integrate-firebase",
+      ],
+    },
+    {
+      type: "category",
+      label: "Configure",
+      items: [
         "web-setup/change-app-name",
         "web-setup/change-fonts",
-        "web-setup/get-place-api-key",
         "web-setup/web-settings",
         "web-setup/setup-sitemap",
-        "web-setup/add-adsense",
+      ],
+    },
+    {
+      type: "category",
+      label: "Run and deploy",
+      items: [
         "web-setup/run-app",
         "web-setup/deploy-to-server",
         "web-setup/update-site",
       ],
     },
-    {
-      type: "doc",
-      id: "change-log",
-      label: "ChangeLog",
-    },
-    {
-      type: "doc",
-      id: "features",
-      label: "Features",
-    },
-    {
-      type: "doc",
-      id: "support/index",
-      label: "Support",
-    },
-    {
-      type: "doc",
-      id: "faqs/index",
-      label: "FAQs",
-    },
-    {
-      type: "doc",
-      id: "rating/index",
-      label: "Rating",
-    },
-    {
-      type: "doc",
-      id: "contact/index",
-      label: "Contact Us",
-    },
   ],
+
+  integrations: [
+    "integrations/index",
+    {
+      type: "category",
+      label: "Firebase",
+      items: [
+        "mobile-app/integrate-firebase",
+        "web-setup/integrate-firebase",
+        "mobile-app/firebase-otp",
+        "mobile-app/email-password-signin",
+        "mobile-app/google-signin",
+        "mobile-app/apple-signin",
+        "mobile-app/notification-fcm",
+      ],
+    },
+    {
+      type: "category",
+      label: "Google Maps",
+      items: [
+        "admin-panel-config/google-maps-setup",
+        "mobile-app/google-map",
+        "web-setup/get-place-api-key",
+      ],
+    },
+    {
+      type: "category",
+      label: "SMS and AI",
+      items: [
+        "admin-panel-config/twilio-setup",
+        "admin-panel-config/gemini-ai-setup",
+      ],
+    },
+    {
+      type: "category",
+      label: "Ads and payments",
+      items: [
+        "mobile-app/admob-settings",
+        "web-setup/add-adsense",
+        "mobile-app/in-app-purchase-setup",
+      ],
+    },
+    "mobile-app/deep-link",
+  ],
+
+  reference: [
+    "reference/versions",
+    "change-log",
+    "features",
+    "faqs/index",
+    "reference/troubleshooting",
+  ],
+
+  support: ["support/index", "contact/index", "rating/index"],
 };
 
 export default sidebars;

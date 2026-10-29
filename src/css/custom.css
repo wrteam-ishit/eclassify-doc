@@ -87,3 +87,8 @@ div.collapsibleContent_i85q {
 [data-theme="dark"] .markdown details:not([open]):hover {
   box-shadow: 0 0 20px rgba(0, 178, 202, 0.30);
 }
+
+.navbar__item,
+.navbar__link {
+  white-space: nowrap;
+}

@@ -5,29 +5,27 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 import styles from "./index.module.css";
 import logo from "../../static/images/logo/favicon.png";
-import DocBanner from "../components/doc-banner/DocBanner";
-function HomepageHeader() {
+import versions from "../data/versions.json";
+
+function Hero() {
   const { siteConfig } = useDocusaurusContext();
   return (
     <header className={clsx("hero hero--primary", styles.heroBanner)}>
       <div className="container">
         <div className={styles.logoContainer}>
-          <img
-            src={logo}
-            alt="eClassify Logo"
-            width="120"
-            height="120"
-            className={styles.logo}
-          />
+          <img src={logo} alt="eClassify Logo" width="96" height="96" className={styles.logo} />
         </div>
         <h1 className="hero__title">{siteConfig.title}</h1>
         <p className="hero__subtitle">{siteConfig.tagline}</p>
+        <p className={styles.badge}>
+          For eClassify v{versions.product} &middot; updated {versions.updated}
+        </p>
         <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro"
-          >
-            Get Started
+          <Link className="button button--secondary button--lg" to="/docs/start-here/install-roadmap">
+            I just bought it. Start here
+          </Link>
+          <Link className="button button--outline button--secondary button--lg" to="/docs/start-here/overview">
+            What is eClassify?
           </Link>
         </div>
       </div>
@@ -35,262 +33,122 @@ function HomepageHeader() {
   );
 }
 
-function HomepageFeatures() {
+function Section({ title, intro, children }) {
   return (
-    <section className={styles.features}>
+    <section className={styles.section}>
       <div className="container">
-        <div className="row">
-          <div className="col col--4">
-            <div className="card margin-bottom--lg">
-              <div className="card__header">
-                <div className={styles.cardIcon}>
-                  {/* Admin icon */}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    width="28"
-                    height="28"
-                    fill="currentColor"
-                  >
-                    <path d="M78.6 5C69.1-2.4 55.6-1.5 47 7L7 47c-8.5 8.5-9.4 22-2.1 31.6l80 104c4.5 5.9 11.6 9.4 19 9.4h54.1l109 109c-14.7 29-10 65.4 14.3 89.6l112 112c12.5 12.5 32.8 12.5 45.3 0l64-64c12.5-12.5 12.5-32.8 0-45.3l-112-112c-24.2-24.2-60.6-29-89.6-14.3l-109-109V104c0-7.5-3.5-14.5-9.4-19L78.6 5zM19.9 396.1C7.2 408.8 0 426.1 0 444.1C0 481.6 30.4 512 67.9 512c18 0 35.3-7.2 48-19.9L233.7 374.3c-7.8-20.9-9-43.6-3.6-65.1l-61.7-61.7L19.9 396.1zM512 144c0-10.5-1.1-20.7-3.2-30.5c-2.4-11.2-16.1-14.1-24.2-6l-63.9 63.9c-3 3-7.1 4.7-11.3 4.7H352c-8.8 0-16-7.2-16-16V102.6c0-4.2 1.7-8.3 4.7-11.3l63.9-63.9c8.1-8.1 5.2-21.8-6-24.2C388.7 1.1 378.5 0 368 0C288.5 0 224 64.5 224 144l0 .8 85.3 85.3c36-9.1 75.8 .5 104 28.7L429 274.5c49-23 83-72.8 83-130.5zM56 432a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z" />
-                  </svg>
-                </div>
-                <h3>Admin Panel</h3>
-              </div>
-              <div className="card__body">
-                <p>
-                  Comprehensive admin panel with powerful features for managing
-                  your eClassify application.
-                </p>
-              </div>
-              <div className="card__footer">
-                <Link
-                  className="button button--outline button--primary"
-                  to="/docs/admin-panel/prerequisite"
-                >
-                  Configure Admin Panel
-                </Link>
-              </div>
-            </div>
-          </div>
-          <div className="col col--4">
-            <div className="card margin-bottom--lg">
-              <div className="card__header">
-                <div className={styles.cardIcon}>
-                  {/* Mobile icon */}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 384 512"
-                    width="28"
-                    height="28"
-                    fill="currentColor"
-                  >
-                    <path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM224 448a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM304 64H80V384H304V64z" />
-                  </svg>
-                </div>
-                <h3>Mobile Application</h3>
-              </div>
-              <div className="card__body">
-                <p>
-                  Build and customize your mobile application with Flutter to
-                  reach users on all devices.
-                </p>
-              </div>
-              <div className="card__footer">
-                <Link
-                  className="button button--outline button--primary"
-                  to="/docs/mobile-app/setup-jdk"
-                >
-                  Setup Mobile App
-                </Link>
-              </div>
-            </div>
-          </div>
-          <div className="col col--4">
-            <div className="card margin-bottom--lg">
-              <div className="card__header">
-                <div className={styles.cardIcon}>
-                  {/* Web icon */}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    width="28"
-                    height="28"
-                    fill="currentColor"
-                  >
-                    <path d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z" />
-                  </svg>
-                </div>
-                <h3>Web Application</h3>
-              </div>
-              <div className="card__body">
-                <p>
-                  Deploy a responsive web application that works seamlessly
-                  across browsers and devices.
-                </p>
-              </div>
-              <div className="card__footer">
-                <Link
-                  className="button button--outline button--primary"
-                  to="/docs/web-setup/how-to-setup"
-                >
-                  Configure Web App
-                </Link>
-              </div>
-            </div>
-          </div>
-          <div className="col col--4">
-            <div className="card margin-bottom--lg margin-top--lg">
-              <div className="card__header">
-                <div className={styles.cardIcon}>
-                  {/* Features icon */}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    width="28"
-                    height="28"
-                    fill="currentColor"
-                  >
-                    <path d="M12 2a1 1 0 0 1 1 1v2.07A7.002 7.002 0 0 1 19.93 11H22a1 1 0 1 1 0 2h-2.07A7.002 7.002 0 0 1 13 19.93V22a1 1 0 1 1-2 0v-2.07A7.002 7.002 0 0 1 4.07 13H2a1 1 0 1 1 0-2h2.07A7.002 7.002 0 0 1 11 4.07V2a1 1 0 0 1 1-1zm0 4a5 5 0 1 0 0 10A5 5 0 0 0 12 6z" />
-                  </svg>
-                </div>
-                <h3>Features</h3>
-              </div>
-              <div className="card__body">
-                <p>
-                  Explore the powerful and flexible features that make eClassify
-                  a complete solution for your needs.
-                </p>
-              </div>
-              <div className="card__footer">
-                <Link
-                  className="button button--outline button--primary"
-                  to="/docs/features"
-                >
-                  View Features
-                </Link>
-              </div>
-            </div>
-          </div>
-          <div className="col col--4">
-            <div className="card margin-bottom--lg margin-top--lg">
-              <div className="card__header">
-                <div className={styles.cardIcon}>
-                  {/* ChangeLog icon */}
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    width="28"
-                    height="28"
-                    fill="currentColor"
-                  >
-                    <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM216 336h24V272H216c-13.3 0-24-10.7-24-24s10.7-24 24-24h48c13.3 0 24 10.7 24 24v88h8c13.3 0 24 10.7 24 24s-10.7 24-24 24H216c-13.3 0-24-10.7-24-24s10.7-24 24-24zm40-208a32 32 0 1 1 0 64 32 32 0 1 1 0-64z" />
-                  </svg>
-                </div>
-                <h3>ChangeLog</h3>
-              </div>
-              <div className="card__body">
-                <p>
-                  Track all updates, improvements, and changes across the
-                  eClassify platform.
-                </p>
-              </div>
-              <div className="card__footer">
-                <Link
-                  className="button button--outline button--primary"
-                  to="/docs/change-log"
-                >
-                  View ChangeLog
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
+        <h2>{title}</h2>
+        {intro ? <p className={styles.intro}>{intro}</p> : null}
+        {children}
       </div>
     </section>
   );
 }
 
-function AdminUpdateNotice() {
+function Tile({ to, title, children }) {
   return (
-    <section className={styles.warningSection}>
-      <div className="container">
-        <div className={styles.warningCard}>
-          <div className={styles.warningCardLeft}>
-            <div className={styles.warningIconBadge}>
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                width="28"
-                height="28"
-                fill="currentColor"
-              >
-                <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z" />
-              </svg>
-            </div>
-            <div className={styles.warningContent}>
-              <div className={styles.warningHeader}>
-                <span className={styles.warningBadge}>Important Notice</span>
-                <h3 className={styles.warningTitle}>
-                  Admin Panel Major Update Required Steps
-                </h3>
-              </div>
-              <p className={styles.warningText}>
-                Before updating your Admin Panel (e.g. <strong>v3.0.0+</strong>),
-                make sure to follow the mandatory pre-update instructions
-                including <strong>PHP 8.3+</strong>, the <strong>EXIF</strong> extension requirement, and manual file
-                replacements.
-              </p>
-            </div>
-          </div>
-          <div className={styles.warningCardRight}>
-            <Link
-              className={styles.warningBtn}
-              to="/docs/admin-panel-config/admin-system-update#version-specific-pre-update-instructions"
-            >
-              Follow Update Guide &rarr;
-            </Link>
-          </div>
-        </div>
-      </div>
-    </section>
+    <Link to={to} className={styles.tile}>
+      <h3>{title}</h3>
+      <p>{children}</p>
+    </Link>
   );
 }
 
-function SupportSection() {
-  return (
-    <section className={styles.support}>
-      <div className="container text--center">
-        <h2>Need Help?</h2>
-        <p>
-          Our support team is ready to assist you with any questions or issues.
-        </p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--primary button--lg margin-right--md"
-            to="/docs/support"
-          >
-            Support
-          </Link>
-          <Link className="button button--secondary button--lg" to="/docs/faqs">
-            FAQs
-          </Link>
-        </div>
-        <DocBanner />
-      </div>
-    </section>
-  );
-}
+const ROADMAP = [
+  ["Check requirements", "/docs/start-here/requirements"],
+  ["Install the Admin Panel", "/docs/admin-panel/prerequisite"],
+  ["Connect Firebase and Maps", "/docs/integrations"],
+  ["Set up the Mobile App", "/docs/mobile-app/setup-jdk"],
+  ["Set up the Web App", "/docs/web-setup/how-to-setup"],
+  ["Go live", "/docs/mobile-app/app-deployment"],
+];
 
 export default function Home() {
-  const { siteConfig } = useDocusaurusContext();
   return (
-    <Layout title={siteConfig.title} description={siteConfig.tagline}>
-      <HomepageHeader />
+    <Layout title="eClassify Documentation" description="Set up, customise and update eClassify: Admin Panel, Mobile App and Web App.">
+      <Hero />
       <main>
-        <AdminUpdateNotice />
-        <HomepageFeatures />
-        <SupportSection />
+        <Section title="Thinking of buying?" intro="What you should know before you decide.">
+          <div className={styles.grid}>
+            <Tile to="/docs/start-here/overview" title="What you get">
+              An Admin Panel, an Android and iOS app, and a website, all working together.
+            </Tile>
+            <Tile to="/docs/start-here/requirements" title="What you need">
+              Admin Panel and App run on normal hosting. The website needs a VPS. See every requirement.
+            </Tile>
+            <Tile to="/docs/faqs#license--usage" title="Licence">
+              What you can modify, and how many domains one purchase covers.
+            </Tile>
+            <Tile to="/docs/support" title="Support">
+              What our support includes and what it does not.
+            </Tile>
+            <Tile to="/docs/admin-panel-config/addon-plugins" title="Add-ons">
+              Optional extras sold separately.
+            </Tile>
+            <Tile to="/docs/features" title="Features">
+              Everything eClassify can do.
+            </Tile>
+          </div>
+        </Section>
+
+        <Section title="Just bought it?" intro="Follow these steps in order. Each one needs the one before it.">
+          <ol className={styles.steps}>
+            {ROADMAP.map(([label, to], i) => (
+              <li key={to}>
+                <Link to={to}>
+                  <span className={styles.stepNo}>{i + 1}</span>
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </Section>
+
+        <Section title="What do you want to do?">
+          <div className={styles.grid}>
+            <Tile to="/docs/mobile-app/app-config" title="Customise my app">
+              Name, logo, colours, fonts, languages.
+            </Tile>
+            <Tile to="/docs/admin-panel-config/admin-system-update" title="Update to a new version">
+              Back up first, then update one version at a time.
+            </Tile>
+            <Tile to="/docs/reference/troubleshooting" title="Something is not working">
+              Find the fix by what you see on screen.
+            </Tile>
+            <Tile to="/docs/integrations" title="Connect a service">
+              Firebase, Google Maps, Twilio, AdMob, Gemini and more.
+            </Tile>
+          </div>
+        </Section>
+
+        <Section title="By product">
+          <div className={styles.grid}>
+            <Tile to="/docs/admin-panel/prerequisite" title="Admin Panel">
+              Install it, set it up, keep it updated.
+            </Tile>
+            <Tile to="/docs/mobile-app/setup-jdk" title="Mobile App">
+              Build, brand and publish the Android and iOS app.
+            </Tile>
+            <Tile to="/docs/web-setup/how-to-setup" title="Web App">
+              Put your website online.
+            </Tile>
+          </div>
+        </Section>
+
+        <Section title="Reference">
+          <div className={styles.grid}>
+            <Tile to="/docs/reference/versions" title="Versions">The exact tool versions to use.</Tile>
+            <Tile to="/docs/change-log" title="Changelog">What changed in each release.</Tile>
+            <Tile to="/docs/faqs" title="FAQs">Quick answers.</Tile>
+            <Tile to="/docs/start-here/glossary" title="Glossary">Plain-language meanings.</Tile>
+          </div>
+        </Section>
+
+        <Section title="Need a person?" intro="Check the FAQ and troubleshooting first. If you are still stuck, contact us.">
+          <div className={styles.buttons}>
+            <Link className="button button--primary button--lg" to="/docs/support">Contact support</Link>
+          </div>
+        </Section>
       </main>
     </Layout>
   );
