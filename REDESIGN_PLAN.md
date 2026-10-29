@@ -285,3 +285,9 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - **Firebase console wording** (Upgrade to Blaze at bottom-left, Authentication > Sign-in method, SMS region policy under Settings, Generate new private key) is from memory of the console; confirm against the live console.
 - Order changed: project, notifications (required), then sign-in methods (optional), phone OTP last.
 - 2Factor.in page does not exist yet ("Page coming soon" on the OTP page).
+
+### Web Firebase (added to stage 3)
+- Existing web page had: add web app, copy config, authorized domain, paste into `.env` and `public/firebase-messaging-sw.js`, web push (VAPID) key. Split into two pages: `web-setup/integrate-firebase` (stage 3, Firebase side) and new `web-setup/firebase-keys` (stage 7, paste into files). Project creation (old steps 1) is covered by the shared guide.
+- **SECURITY: `static/images/web/copyVapidkey.png` shows a Firebase Cloud Messaging legacy server key and sender id** in a public screenshot. No longer used in the docs, but the file is still published on prod and in git history. Recommend: delete/disable that key in the Firebase project it came from, and remove the image. `firebase-integration.png` and `firebase-configuration.png` still show other products' project names (Elite Quiz, erestro). `firebaseCopyCreds.png` shows the dev API URL. Retake these.
+- "Generate key pair" button wording and the exact Web Push certificates path are from memory; confirm in console.
+- `.env` variable names and `public/firebase-messaging-sw.js` taken from the old screenshots (web v2.0.0). Confirm against the current web code.

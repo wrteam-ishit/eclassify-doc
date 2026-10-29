@@ -34,6 +34,7 @@ const sidebars = {
         "mobile-app/google-signin",
         "mobile-app/apple-signin",
         "mobile-app/firebase-otp",
+        "web-setup/integrate-firebase",
       ],
     },
     {
@@ -79,7 +80,7 @@ const sidebars = {
         "web-setup/install-video",
         "web-setup/how-to-setup",
         "web-setup/set-domain-url",
-        "web-setup/integrate-firebase",
+        "web-setup/firebase-keys",
         "web-setup/get-place-api-key",
         "web-setup/change-app-name",
         "web-setup/change-fonts",

@@ -59,4 +59,4 @@ Set up the **URL scheme**. <ExtLink k="firebase-ios-auth">Follow the iOS authent
 
 ## Next
 
-Firebase is done. Next is [stage 4: Google Maps](../admin-panel-config/google-maps-setup.md).
+Building the website too? [Add your website to Firebase](../web-setup/integrate-firebase.md). Otherwise, Firebase is done. Next is [stage 4: Google Maps](../admin-panel-config/google-maps-setup.md).

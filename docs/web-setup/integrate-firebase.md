@@ -1,45 +1,86 @@
 ---
 sidebar_position: 4
+title: "Add your website to Firebase"
+sidebar_label: "Add your website to Firebase"
 ---
 
-# How to Connect Firebase with your Web eClassify
+# Add your website to Firebase (optional)
 
-1. **Create firebase project in your account**
+**You will:** register your website in your Firebase project and collect the values the website needs.
 
-   ![Create Firebase 1](/images/app/createFirebase1.png)
+**You need:** your Firebase project from the first page of this stage, and the web address of your website, for example `yourdomain.com`.
 
-   ![Create Firebase 2](/images/app/createFirebase2.png)
+:::info Only if you are building the website
+Skip this page if you are using only the Admin Panel and the Mobile App. You will use the values you collect here in stage 7, when the website is on your server.
+:::
 
-   ![Create Firebase 3](/images/app/createFirebase3.png)
+Creating the Firebase project itself is already done. This page covers only what the website adds.
 
-   ![Create Firebase 4](/images/app/createFirebase4.png)
+## Step 1. Add a web app to your project
 
-2. **Add web application to your firebase project**
+1. Open the Firebase console and choose your project.
+2. Click the **gear icon** next to **Project Overview**, then **Project settings**.
+3. On the **General** tab scroll to **Your apps** and click **Add app**, then choose the **web** icon (it looks like `</>`).
 
-   ![Add Web](/images/web/addWeb.png)
+   ![Add web app](/images/web/addWeb.png)
 
-3. **Enter the App Name and Click on Register App**
+4. Type a nickname for the app, for example `eClassify Web`, and click **Register app**.
 
-   ![Add Web 2](/images/web/addWeb2.png)
+   ![Register web app](/images/web/addWeb2.png)
 
-4. **Now Copy this Firebase Credentials.**
+5. Click **Continue to console**. You do not need to copy the code Firebase shows on this screen.
 
-   ![Firebase Integration](/images/web/firebase-integration.png)
+## Step 2. Copy your Firebase config
 
-5. **How to configure domain in firebase console**
+1. Still in **Project settings**, scroll to **Your apps** and click your new **web app**.
+2. Under **SDK setup and configuration**, choose **Config**.
+3. You will see seven values. Copy them into a safe note for now.
 
-   ![Firebase Configuration](/images/web/firebase-configuration.png)
+<Shot id="firebase-web-01-config" alt="Firebase project settings showing the web app and its Config box with seven values" desc="Firebase Project settings, General tab, Your apps, web app selected, SDK setup and configuration set to Config. Show the box with apiKey, authDomain, projectId, storageBucket, messagingSenderId, appId, measurementId. Blur all values." size="1200x800" />
 
-6. **And paste this your Credentials in .env and public/firebase-messaging-sw.js File.**
+| Firebase calls it | You will paste it in stage 7 as |
+|-------------------|----------------------------------|
+| `apiKey` | `NEXT_PUBLIC_API_KEY` |
+| `authDomain` | `NEXT_PUBLIC_AUTH_DOMAIN` |
+| `projectId` | `NEXT_PUBLIC_PROJECT_ID` |
+| `storageBucket` | `NEXT_PUBLIC_STORAGE_BUCKET` |
+| `messagingSenderId` | `NEXT_PUBLIC_MESSAGING_SENDER_ID` |
+| `appId` | `NEXT_PUBLIC_APP_ID` |
+| `measurementId` | `NEXT_PUBLIC_MEASUREMENT_ID` |
 
-   ![Firebase Messaging](/images/web/firebase-messaging.png)
+## Step 3. Allow your website's address
 
-   ![Firebase Copy Creds](/images/web/firebaseCopyCreds.png)
+Firebase only allows sign-in (Google, phone) from addresses you approve.
 
-7. **Open firebase account go to project settings -> cloud messaging -> Web configuration and select key and paste in .env file**
+1. In the Firebase console open **Authentication**, then the **Settings** tab.
+2. Open **Authorized domains** and click **Add domain**.
+3. Type your website address **without** `http://`, `https://` or `www.`. For example: `yourdomain.com`.
+4. Click **Add**.
 
-   ![Copy Vapid Key](/images/web/copyVapidkey.png)
+![Authorized domains](/images/web/firebase-configuration.png)
 
-   ![Vapid Key](/images/web/vapidKey.png)
+## Step 4. Copy the web push key
 
-8. **Congratulations. You have successfully connected your Web application to your firebase project. Now you are good to go ahead.**
+This key lets your website send notifications.
+
+1. In **Project settings**, open the **Cloud Messaging** tab.
+2. Scroll to **Web configuration**, then **Web Push certificates**.
+3. Under **Key pair**, copy the long key. If there is none yet, click **Generate key pair** first.
+
+<Shot id="firebase-web-02-vapid" alt="Firebase Cloud Messaging tab with Web Push certificates and the key pair highlighted" desc="Firebase Project settings, Cloud Messaging tab, scrolled to Web configuration, Web Push certificates, with the Key pair row highlighted. Blur the key. Crop out the Server key and Sender ID sections above it." size="1200x700" />
+
+Save it with your other values. You will paste it in stage 7 as `NEXT_PUBLIC_VAPID_KEY`.
+
+:::danger Do not share screenshots of this tab
+The Cloud Messaging tab can show private keys. If you ask for help, crop them out.
+:::
+
+## Check it worked
+
+- **Project settings** lists your web app under **Your apps**.
+- Your website address is in **Authorized domains**.
+- You have a note with seven config values and the web push key.
+
+## Next
+
+Carry on with [Connect Google Maps](../admin-panel-config/google-maps-setup.md). When you reach the website stage, you will [paste these values into your website](./firebase-keys.md).
