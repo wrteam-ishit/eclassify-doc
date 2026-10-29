@@ -46,7 +46,6 @@ If that is more than you want to set up, go back and keep the default map. It ne
 - Maps SDK for iOS
 - Maps JavaScript API
 - Geocoding API
-- Geolocation API
 - Places API (Legacy)
 
 
@@ -62,7 +61,7 @@ Go to **APIs and Services**, then **Credentials**, then **Create credentials**, 
 
 | Key | What it is used for | Allow only these APIs | Restrict by |
 |-----|--------------------|----------------------|-------------|
-| **Server key** | Finding locations | Geocoding, Geolocation and Places API (Legacy) | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
+| **Server key** | Finding locations | Places API (Legacy) and Geocoding API | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
 | **Web key** | Showing maps in the Admin Panel and website | Maps JavaScript API | Your **website addresses** (the Admin Panel and the website) |
 | **Android key** | Showing the map in the Android app | Maps SDK for Android | Your app's **package name** and **SHA1** (add after the app works) |
 | **iOS key** | Showing the map in the iPhone app | Maps SDK for iOS | Your app's **bundle ID** (add after the app works) |
