@@ -1,19 +1,34 @@
 ---
 sidebar_position: 7
+title: "Google Maps on your website"
+sidebar_label: "Google Maps on the website"
 ---
 
-# How to Get Map Place API Key
+# Google Maps on your website
 
-1. Open [cloud console](https://console.cloud.google.com/welcome?project=home-sale-fdfb7) and select your project
+**You will:** make sure your website can use the Google Maps keys you already created.
 
-   ![Cloud Console](/images/web/cloude_console.png)
+**You need:** your keys from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), added to the Admin Panel in [Add the keys to the Admin Panel](../admin-panel-config/map-settings.md).
 
-2. You have to enable this all API and Services `Geocoding API, Places API, Geolocation APIs, Maps JavaScript API` from 'Enable API and Services'.
+## Good news: nothing to paste in the website files
 
-   ![API Services](/images/web/api_services.png)
+The website reads its map settings from your Admin Panel, so you do not put a Google key in any website file.
 
-3. You have get place api key copy and paste to your system settings in admin panel [check here](#web-settings)
+## One thing to check
 
-:::danger MANDATORY
-Make sure you have you have enabled billing account otherwise location search will not work in web.
-:::
+Your **Web key** is limited to the website addresses you gave it. Make sure your website's address is allowed:
+
+1. Open [Google Cloud Console](https://console.cloud.google.com), then **APIs and Services**, then **Credentials**.
+2. Open your **Web key**.
+3. Under **Application restrictions**, check that your website address is in the list, for example `yourdomain.com/*`. Add it if it is not.
+4. Save.
+
+<Shot id="maps-web-01-referrer" alt="Google Cloud API key editor with the website address listed under website restrictions" desc="Google Cloud Credentials, Web key, Application restrictions set to Websites with the user's website URL in the list. Blur the key." size="1200x700" />
+
+## Check it worked
+
+When your website is running, the map and location search load without errors. If search shows no results and you chose Google Places, check that billing is on.
+
+## Next
+
+Set the website's look and settings: [Website settings](./web-settings.md).

@@ -1,68 +1,101 @@
 ---
 sidebar_position: 6
+title: "Get your Google Maps keys"
+sidebar_label: "Get your Google Maps keys"
 ---
 
-# Google Maps Setup
+# Get your Google Maps keys
 
-For location features to work properly in your app, admin panel, and web, you need to set up Google Maps and Places API. Follow these steps:
+**You will:** create the Google Maps keys that let your Admin Panel, app and website show maps and find places.
 
-## Setting up Google Cloud Console
+**You need:** your Google account (the same one you used for Firebase).
 
-1. Open [Google Cloud Console](https://console.cloud.google.com) and select your project.
+## What Google Maps does in eClassify
 
-2. Enable the following APIs from **"Enable API and Services"**:
-   - Geocoding API
-   - Places API
-   - Geolocation API
-   - Maps SDK for Android
-   - Maps SDK for iOS
-   - Maps JavaScript API
+- **Shows maps** in the Admin Panel, the app and the website.
+- **Finds locations** when someone searches for a city or place.
 
-## API Key Options and Restrictions
+A **key** is a long secret code that tells Google "this request comes from my eClassify". You will create a few keys and give each to the right place.
 
-You can use either a restricted two-key setup (recommended) or a single unrestricted key (simpler but less secure):
+## First, choose how locations are found
 
-- **Option A — Restricted (recommended):**
-  - Create **API Key 1** (server key) with these APIs enabled: Places API, Geocoding API, Geolocation API.
-  - Restrict API Key 1 by your server IP address(es) — add both IPv4 and IPv6 (if available).
-  - Create **API Key 2** (web key) with this API enabled: Maps JavaScript API.
-  - Restrict API Key 2 by your website URL (HTTP referrer).
+| | **Free map data** | **Google Places** (recommended) |
+|---|---|---|
+| Location results | From the locations that come with eClassify. It may not include every country, state or city, so you add the missing ones yourself in the Admin Panel. | Accurate and up to date, straight from Google |
+| Google billing needed | No | **Yes**, for Google's Places API only |
+| Best for | Trying things out, or a small area | A real marketplace |
 
-- **Option B — Single key (not recommended for production):**
-  - Create one API key with all APIs enabled: Places API, Geocoding API, Geolocation API, Maps JavaScript API.
-  - Do not apply restrictions.
+Map display needs the keys below in both cases. **Billing is only needed if you choose Google Places.** You can start free and switch later.
 
-## Setting Up Places API
+## Step 1. Open Google Cloud
 
-For the Places API to work (which enables location search functionality):
+1. Go to [console.cloud.google.com](https://console.cloud.google.com) and sign in with your Google account.
+2. At the top, open the project picker and choose **your Firebase project**. Firebase projects also appear here, so you can use the same one.
 
-1. **Enable billing** on your Google Cloud project.
+<Shot id="maps-keys-01-project" alt="Google Cloud Console with the project picker open and the Firebase project selected" desc="Google Cloud Console top bar, project picker dialog with the user's Firebase project highlighted." size="1200x700" />
 
-   :::note
-   This is mandatory for Places API to work.
-   :::
+## Step 2. Turn on the Google services (APIs)
 
-2. Copy your API key(s) from Google Cloud Console.
+1. Open the menu, then **APIs and Services**, then **Library**.
+2. Search for each name below, open it and click **Enable**.
 
-3. Open your admin panel and go to **Settings → Settings -> Map Settings Section**.
+**Always enable these:**
 
-4. Paste the key(s) as per your chosen option and save:
-   - If you used the **restricted setup (Option A)**: use the IP-restricted server key in the **"Places API Key"** field, and the referrer-restricted web key in the **"Google Map Key"** field.
-   - If you used a **single key (Option B)**: use the same key in both the **"Google Map Key"** and the **"Places API Key"** fields.
+- Maps SDK for Android
+- Maps SDK for iOS
+- Maps JavaScript API
+- Geocoding API
+- Geolocation API
 
-:::danger MANDATORY
-Without enabling a billing account, location search will **not** work in the app, admin panel, or web application.
+**Only if you chose Google Places, also enable:**
+
+- Places API
+
+<Shot id="maps-keys-02-enable-api" alt="Google Cloud API Library page for one Maps API with the Enable button highlighted" desc="Google Cloud API Library page for 'Maps JavaScript API' with the blue Enable button highlighted." size="1200x700" />
+
+## Step 3. Create your keys
+
+Go to **APIs and Services**, then **Credentials**, then **Create credentials**, then **API key**. Create the keys in the table. Copy each one into a safe note as you go.
+
+| Key | What it is used for | Allow only these APIs | Restrict by |
+|-----|--------------------|----------------------|-------------|
+| **Server key** | Finding locations | Geocoding, Geolocation and, if used, Places | Your **server's IP address** (add the IPv4 and, if you have one, IPv6 address) |
+| **Web key** | Showing maps in the Admin Panel and website | Maps JavaScript API | Your **website addresses** (the Admin Panel and the website) |
+| **Android key** | Maps in the Android app | Maps SDK for Android | Your app's **package name** and **SHA1** |
+| **iOS key** | Maps in the iPhone app | Maps SDK for iOS | Your app's **bundle ID** |
+
+<Shot id="maps-keys-03-create-key" alt="Google Cloud Credentials page showing a new API key with restriction options" desc="Google Cloud, Credentials, Edit API key screen. Show 'API restrictions' with selected APIs and 'Application restrictions' set to Websites or IP addresses. Blur the key value." size="1200x800" />
+
+:::tip Why so many keys?
+Restricting each key to one job and one place means a stolen key is useless to anyone else. If a key is not restricted and you have billing on, someone could run up charges on your account.
 :::
 
-## Setting Up Google Maps in the Mobile App
+:::note Firebase may have already made your Android and iOS keys
+If you added your apps in Firebase, look under **Credentials** for keys named like "Android key" and "iOS key". You can use those. Add the restrictions from the table.
+:::
 
-For mobile app configuration (Android & iOS), refer to the dedicated guide:
-👉 [Mobile App - Google Map Setup](/docs/mobile-app/google-map)
+### The quick way, for testing only
 
+You can create **one key** with all of the APIs enabled and **no restrictions**, and use it everywhere. It is quicker, but **not safe for a live marketplace**. Switch to the restricted keys before you go live.
 
-## Map Provider Selection (Admin Panel)
+## Step 4. Only for Google Places: turn on billing
 
-In the Admin Panel, go to **Settings → Settings -> Map settings -> Map Provider** to choose between:
+1. In Google Cloud, open **Billing**.
+2. Link a billing account and add a payment method.
 
-- **Free API** — uses local/admin-managed location data bundled with the project. May not include every country/state/city; you must manually add locations in the admin panel.
-- **Place API (Google)** — uses Google Places API for accurate, real-time location results. Requires a valid API key with billing enabled.
+:::danger Google Places will not work without billing
+If you chose Google Places, location search will not work in the app, Admin Panel or website until billing is on. Google sets its own prices and gives a free monthly allowance. Check Google's current prices before you turn it on.
+:::
+
+## Check it worked
+
+You have a note with these keys, and the APIs show as **Enabled** under **APIs and Services**:
+
+- Server key
+- Web key
+- Android key
+- iOS key
+
+## Next
+
+Put the keys into your Admin Panel: [Add the keys to the Admin Panel](./map-settings.md).

@@ -1,71 +1,41 @@
 ---
 sidebar_position: 12
+title: "Add Google Maps keys to the app"
+sidebar_label: "Add Google Maps keys"
 ---
 
-# Google Map Setup
+# Add Google Maps keys to the app
 
-:::note
-**Free API** uses the pre-set location data bundled with the project and Admin Panel. It may not include every country/state/city. You must manually add locations in Admin Panel for complete coverage.  
-**Place API** is Google’s paid API and provides accurate, up-to-date location results.
+**You will:** put your Android and iOS keys into the app so it can show maps.
+
+**You need:** your **Android key** and **iOS key** from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), and your app project open in your code editor.
+
+## Android
+
+1. Open the file `android/app/src/main/AndroidManifest.xml`.
+2. Find the `<application ...>` tag. Inside it, **before** the `<activity ...>` tag, paste this line. Replace `YOUR_API_KEY_HERE` with your **Android key**.
+
+```xml
+<meta-data android:name="com.google.android.geo.API_KEY" android:value="YOUR_API_KEY_HERE" />
+```
+
+![AndroidManifest.xml with the key added](/images/app/mapAPI7.png)
+
+## iPhone
+
+1. Open the file `ios/Runner/AppDelegate.swift`.
+2. Paste this line where the picture shows. Replace `YOUR_API_KEY_HERE` with your **iOS key**.
+
+```swift
+GMSServices.provideAPIKey("YOUR_API_KEY_HERE")
+```
+
+![AppDelegate.swift with the key added](/images/app/mapAPI8.png)
+
+:::caution Keep the quotes
+Only replace the text `YOUR_API_KEY_HERE`. Leave the quote marks around the iOS key.
 :::
 
-1. Go to Admin Panel → Settings → Map Provider:
-   - Free Map API: uses local/admin-managed location data
-   - Paid Map API: uses Google Place API for accurate results
-      - If selecting Paid Map API, add your Place API key
+## Check it worked
 
-2. For enabling billing and obtaining a Place API key, refer to our guide: [Billing & API Keys](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase-billing)
-
-3. Copy place API key from Google Cloud Console and paste it into admin panel settings as shown below:
-
-   ![Map API 9](/images/app/mapAPI9.png)
-
-4. Go to [Google Cloud Platform](https://console.cloud.google.com/).
-
-5. Select your Firebase Project
-
-   ![Map API 2](/images/app/mapAPI2.png)
-
-6. Search for APIs.
-
-   ![Map API 3](/images/app/mapAPI3.png)
-
-7. Click on Enable.
-
-   ![Map API 4](/images/app/mapAPI4.png)
-8. Enable the following APIs (search and enable one by one):
-
-   Required:
-   - Maps SDK for Android
-   - Maps SDK for iOS
-   - Geocoding API
-   - Geolocation API
-
-   Only if using Paid Map API:
-   - Place API (Legacy) (Only required if using Paid Version)
-
-9. Go to Credential Tab. You will find your Android and iOS API keys.
-
-    ![Map API 6](/images/app/mapAPI6.png)
-
-10. You have to setup those above API keys for both Platform.
-
-    ### Android
-
-    Open `android/app/src/main/AndroidManifest.xml` and paste the Google Maps meta data tag into your application tag before the activity tag, placing the API key you copied before to replace `YOUR_API_KEY_HERE`.
-
-      ```xml
-      <meta-data android:name="com.google.android.geo.API_KEY" android:value="YOUR_API_KEY_HERE" />
-      ```
-
-    ![Map API 7](/images/app/mapAPI7.png)
-
-    ### iOS
-
-    Open `ios/Runner/AppDelegate.swift` and paste the following code at shown in image.
-
-      ```swift
-      GMSServices.provideAPIKey("YOUR_API_KEY_HERE")
-      ```
-
-    ![Map API 8](/images/app/mapAPI8.png)
+Both files are saved with your keys in them. You will see maps load when you run the app in [Run the app](./run-app.md).

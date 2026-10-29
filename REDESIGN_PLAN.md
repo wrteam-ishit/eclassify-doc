@@ -215,7 +215,7 @@ A `<Shot>` component so you can supply images later without touching text:
 
 | Phase | Work | Output | Needs from you |
 |-------|------|--------|----------------|
-| 0 | Groundwork (Section 6). **Done on `v2`, uncommitted:** `versions.json`, `<Ver>`, `@@token@@` plugin, `links.json` + `<ExtLink>`, `<Shot>` + `npm run shots`, announcement-bar fix. Redirects plugin and `onBrokenLinks: throw` deferred. | Components, version file, redirects scaffold, CI checks | Confirm version values |
+| 0 | Groundwork (Section 6). **Done on `v2`, uncommitted:** `versions.json`, `<Ver>`, `@@token@@` plugin, `links.json` + `<ExtLink>`, `<Shot>` + `npm run shots`, announcement-bar fix. Redirects plugin deferred. `onBrokenLinks`, `onBrokenMarkdownLinks` and `onBrokenAnchors` are now `throw` (turned on in stage 4 once the last broken anchor was fixed). | Components, version file, redirects scaffold, CI checks | Confirm version values |
 | 1 | IA + home page + navbar/sidebars | New skeleton site with empty pages and placeholders | Approve IA |
 | 2 | Start Here: overview, roadmap, requirements, accounts, glossary | Section 3 page live on the fork | Confirm requirements; answers to Section 8 |
 | 3 | Integrations first (Firebase, Google Maps, others) | One canonical page set; old duplicates become redirects | Screenshots by id; decide external docs (Section 8) |
@@ -291,3 +291,11 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - **SECURITY: `static/images/web/copyVapidkey.png` shows a Firebase Cloud Messaging legacy server key and sender id** in a public screenshot. No longer used in the docs, but the file is still published on prod and in git history. Recommend: delete/disable that key in the Firebase project it came from, and remove the image. `firebase-integration.png` and `firebase-configuration.png` still show other products' project names (Elite Quiz, erestro). `firebaseCopyCreds.png` shows the dev API URL. Retake these.
 - "Generate key pair" button wording and the exact Web Push certificates path are from memory; confirm in console.
 - `.env` variable names and `public/firebase-messaging-sw.js` taken from the old screenshots (web v2.0.0). Confirm against the current web code.
+
+### Stage 4 (Google Maps) open points
+- **Billing claim to verify:** pages say billing is needed **only** for the Places API and not for plain map display (per product owner). Google's own rules for the Maps SDKs should be double-checked.
+- **Key plan** is the old Option A (server key by IP, web key by referrer) plus per-platform mobile keys. Android (package + SHA1) and iOS (bundle ID) restrictions are **my recommendation**, not in the old docs. Confirm the app works with restricted keys.
+- **Admin Panel UI:** old screenshots show "Map Provider" and "Place API Key" on System Settings; old text mentions a "Map settings" section with "Google Map Key" and "Places API Key". New page uses the newer wording with a placeholder screenshot. Confirm exact labels and that "Free API" / "Place API (Google)" are the option names.
+- **Whether the app reads the Map Provider from the Admin Panel** is stated on the new page; confirm.
+- Merged duplicates: old admin, mobile and web Maps pages are now: keys (admin-panel-config/google-maps-setup), Admin Panel (map-settings), app (mobile-app/google-map), website (web-setup/get-place-api-key, short).
+- Old screenshots `mapAPI2-6/9.png` and `set_place_api_key.png` are no longer used (outdated UI). `mapAPI7/8.png` reused.
