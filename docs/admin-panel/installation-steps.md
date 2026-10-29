@@ -81,6 +81,8 @@ You can log in and see the Admin Panel dashboard.
 
 <Shot id="admin-install-09-dashboard" alt="The Admin Panel dashboard after the first login" desc="Admin Panel dashboard right after first login. Blur any personal data." size="1200x700" />
 
+<DocBanner />
+
 ## Next
 
 Set up your first settings: [your first settings](../admin-panel-config/general-settings.md).

@@ -275,4 +275,5 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - Official marketplace purchase code: wording says it is "with your order on marketplace.wrteam.in". Confirm where buyers actually find it.
 - Google billing is now described as needed **only** for the optional Places API. Stage 4 pages (still old text) say billing is mandatory and must be rewritten to match.
 - Phone OTP: Firebase, Twilio and 2Factor.in. There is **no 2Factor.in page** yet; needs product details. Existing Twilio and Firebase OTP pages must be framed as "pick one".
-- `InstallHelp` bar replaces the large install banner on the upload page. Other pages (`setup-jdk`, `how-to-setup`) still use the old big `DocBanner`. The install-service link is a personal WhatsApp number and now lives in `links.json` (`install-service`).
+- Install-service banner: original `DocBanner` UI is kept (strategic placement, drives installs). It now sits at the end of the page, just before "Next", on the upload and installer pages (where readers get stuck), not at the top. Its link is a personal WhatsApp number and lives in `links.json` (`install-service`).
+- Firebase phone OTP needs the paid **Blaze** plan; Firebase project itself is required for notifications and Google/Apple/email sign-in. Stage 3 pages must say this.

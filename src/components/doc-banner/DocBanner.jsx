@@ -1,6 +1,7 @@
 import React from 'react';
 import styles from './DocBanner.module.css';
 import Link from "@docusaurus/Link";
+import links from "@site/src/data/links.json";
 
 const DocBanner = () => {
     return (
@@ -431,7 +432,7 @@ const DocBanner = () => {
 
             <div className={styles.bannerAction}>
                 <Link
-                    href="https://api.whatsapp.com/send?phone=919712445459&text=Hello%20Kishan,%20I%20want%20to%20know%20more%20about%20the%20installation%20service%20for%20eClassify"
+                    href={links["install-service"]}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={styles.btnPrimary}
