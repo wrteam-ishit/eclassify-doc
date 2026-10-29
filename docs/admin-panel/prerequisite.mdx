@@ -1,40 +1,81 @@
 ---
 sidebar_position: 1
+sidebar_label: "Upload the files"
 ---
 
 import DocBanner from "@site/src/components/doc-banner/DocBanner";
 
-# Prerequisite
+# Upload the Admin Panel files
 
 <DocBanner />
 
-## Setup Admin Panel
+**You will:** put the Admin Panel on your server, ready to install.
+**You need:** your hosting login, your domain, and the eClassify download from CodeCanyon.
 
-### Upload Admin Panel code on server
+## Step 1. Create a sub-domain
 
-1. Unzip the code you will see the **Admin Panel** inside the zip.
-2. Upload this folder content on your server in **subdomain** folder.
-3. After uploading visit your domain url. You will see the installation wizard. Follow the instructions.
+The Admin Panel must live on a **sub-domain**, for example `admin.yourdomain.com`. (Your website, if you build one later, uses the main domain.)
 
-## System Requirements
+1. Log in to your hosting control panel (often called **cPanel**).
+2. Find **Domains** or **Subdomains**.
+3. Create a sub-domain such as `admin`. Note the **folder** your hosting creates for it. You will upload files there.
 
-- **PHP Version:** PHP version **8.3 or higher (PHP 8.3+)**.
-- **Required PHP Extensions:**
-  - **`exif`** *(Required for image handling and processing)*
-  - `BCMath`
-  - `Ctype`
-  - `cURL`
-  - `DOM`
-  - `Fileinfo`
-  - `Filter`
-  - `Hash`
-  - `JSON`
-  - `Mbstring`
-  - `OpenSSL`
-  - `PCRE`
-  - `PDO`
-  - `pdo_mysql` / `nd_pdo_mysql`
-  - `Session`
-  - `Tokenizer`
-  - `XML`
+<Shot id="admin-upload-01-create-subdomain" alt="Hosting control panel with the Create Subdomain form filled in with admin and yourdomain.com" desc="cPanel Subdomains screen. Type 'admin' in the subdomain box, show the document root folder it creates. Highlight the Create button." size="1200x700" />
 
+:::info Control panels look different
+Yours may not say cPanel. Look for "Domains", "Subdomains" or "Websites". If you cannot find it, ask your hosting company's chat: "Please create the sub-domain admin.yourdomain.com for me."
+:::
+
+## Step 2. Turn on SSL
+
+Your address must start with `https://`. In your control panel look for **SSL**, **Let's Encrypt** or **Free SSL** and turn it on for your new sub-domain.
+
+<Shot id="admin-upload-02-ssl" alt="Hosting control panel showing SSL turned on for the admin sub-domain" desc="SSL/TLS or Let's Encrypt screen with the admin sub-domain listed as secured. Highlight the green padlock or Installed status." size="1200x700" />
+
+## Step 3. Create a database
+
+The installer will ask for a database. Create an empty one now.
+
+1. In your control panel open **MySQL Databases** (or **Databases**).
+2. Create a database. Write down its **name**.
+3. Create a database **user** with a strong password. Write down the **user name** and **password**.
+4. Add the user to the database and give it **All Privileges**.
+
+<Shot id="admin-upload-03-database" alt="MySQL Databases screen with a new database, a user and All Privileges ticked" desc="cPanel MySQL Databases. Show the database list, the user list and the Add User To Database screen with ALL PRIVILEGES ticked. Blur any real names." size="1200x800" />
+
+:::tip Write these three down now
+Database name, database user and database password. You will need them in the next page.
+:::
+
+## Step 4. Upload the Admin Panel
+
+1. On your computer, **unzip** the eClassify download from CodeCanyon.
+2. Inside, find the folder called **Admin Panel**.
+3. Open the **Admin Panel** folder. Upload everything **inside it** (not the folder itself) into your sub-domain's folder on the server.
+
+You can upload with your control panel's **File Manager**, or with an FTP program such as [FileZilla](https://filezilla-project.org/download.php).
+
+<Shot id="admin-upload-04-file-manager" alt="File Manager showing the admin sub-domain folder after the Admin Panel files are uploaded" desc="cPanel File Manager inside the sub-domain folder, showing the uploaded Admin Panel files (app, public, vendor, index.php and so on). Highlight the Upload button." size="1200x700" />
+
+:::caution Files go inside the folder
+Upload the **contents** of the Admin Panel folder. If you upload the folder itself, your address will need an extra folder name and the installer will not open.
+:::
+
+## Check it worked
+
+Open `https://admin.yourdomain.com` in your browser (use your own sub-domain). You should see the **installation wizard**.
+
+<Shot id="admin-upload-05-wizard-opens" alt="Browser showing the eClassify installation wizard welcome screen" desc="The first installer screen in a browser at the admin sub-domain, with https and the padlock visible in the address bar." size="1200x700" />
+
+**Something else showing?**
+
+| You see | Try this |
+|---------|----------|
+| "Not secure" or a certificate warning | SSL is not on yet. Repeat Step 2, wait a few minutes. |
+| A blank page, or "403 Forbidden" | Files may be in the wrong folder. Check Step 4. |
+| "404 Not Found" or your hosting's default page | The sub-domain points to a different folder than the one you uploaded to. |
+| Still stuck | See the [FAQs](../faqs/index.md) or [contact support](../support/index.md). |
+
+## Next
+
+Run the installer: [installation steps](./installation-steps.md).

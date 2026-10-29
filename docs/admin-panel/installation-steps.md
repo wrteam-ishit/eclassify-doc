@@ -1,46 +1,85 @@
 ---
 sidebar_position: 2
+sidebar_label: "Run the installer"
 ---
 
-# Installation Steps
+# Run the installer
 
-## 1. Installation Screen
+**You will:** click through the installer's screens to finish installing the Admin Panel.
+**You need:** the page from the last step open at your sub-domain, your CodeCanyon **purchase code**, and your **database name, user and password**.
+
+The installer has 7 screens. Do them in order.
+
+## Screen 1. Welcome
+
+Read the welcome message and click the button to continue.
 
 ![Installation Screen](/images/admin/1.png)
 
-## 2. Server Requirements & Extensions
+## Screen 2. Server requirements
 
-If PHP version is lower than the requirement (PHP 8.3+) or any extension is not installed, it will be highlighted in Red. Make sure that your server meets all requirements.
-
-**Important Note:** The **`exif`** extension and **`nd_pdo_mysql`** extension are required.
+The installer checks your server. Every line should have a green tick.
 
 ![Server Requirements](/images/admin/2.png)
 
-## 3. Permission Screen
+- **All green?** Click to continue.
+- **Something red?** Your server is missing something, usually PHP below <Ver k="php" /> or a missing extension. Send the red items to your hosting company and ask them to fix it. Then reload the page.
 
-Make sure these folders have read & write permissions. If not, then assign these folders read & write permissions.
+:::important Two extensions that are required
+`exif` and `pdo_mysql` (some hosts call it `nd_pdo_mysql`) must both be on. If the later database screen says "unknown host", the database extension is the usual reason.
+:::
+
+## Screen 3. Folder permissions
+
+The installer must be able to write to some folders. The list should be green.
 
 ![Permission Screen](/images/admin/3.png)
 
-## 4. Purchase Code Validation
+- **A folder is red?** In your File Manager, right-click that folder, choose **Permissions** (or **Change Permissions**) and make sure **read** and **write** are ticked for the owner. Reload.
 
-Here you'll have to insert the purchase code obtained from CodeCanyon to authenticate your purchase and authorize your server to access the services.
+## Screen 4. Purchase code
 
-To find your Purchase code you can visit this link: [Where is My Purchase code?](https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-)
+Paste your CodeCanyon **purchase code**. This confirms you bought eClassify.
 
 ![Purchase Code Validation](/images/admin/4.png)
 
-## 5. Database Configuration Screen
+Do not know where to find it? See <ExtLink k="envato-purchase-code">where is my purchase code</ExtLink>.
+
+## Screen 5. Database details
+
+Type in the three things you wrote down earlier: the database **name**, **user** and **password**. If a **host** is asked for, use what your hosting company gave you. Many hosts use `localhost`.
 
 ![Database Configuration](/images/admin/5.png)
 
-## 6. Database Connection Status
+## Screen 6. Database connection
+
+The installer tests the connection and shows a result.
 
 ![Database Connection](/images/admin/6.png)
 
-## 7. Final installation Screen
+- **Success:** continue.
+- **Error:** double-check the name, user and password for typos. Make sure the user was added to the database with **All Privileges**. If it says "unknown host", see Screen 2.
 
-If everything is configured successfully then your Admin panel has been installed successfully. You can login as Super Admin using the credentials provided here.
+## Screen 7. Done
+
+If everything worked, the installer shows your **Super Admin login details**.
 
 ![Installation Complete](/images/admin/7.png)
+
+:::tip Save your login now
+Copy the email and password into your password manager before you leave this page.
+:::
+
+Then log in.
+
 ![Admin Login](/images/admin/8.png)
+
+## Check it worked
+
+You can log in and see the Admin Panel dashboard.
+
+<Shot id="admin-install-09-dashboard" alt="The Admin Panel dashboard after the first login" desc="Admin Panel dashboard right after first login. Blur any personal data." size="1200x700" />
+
+## Next
+
+Set up your first settings: [your first settings](../admin-panel-config/general-settings.md).

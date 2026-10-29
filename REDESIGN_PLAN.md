@@ -262,3 +262,13 @@ Support flow (replaces the Teams link):
 3. Form lands in a shared mailbox (`support@wrteam.in`) so it is not tied to one person. Auto-reply sets the 24-48 business hour expectation.
 4. Anything needing live help: the Teams group is created from the request, as you do today.
 Benefit: you receive complete requests instead of "it does not work", and the docs name no individual.
+
+## 10. Content to verify (written from docs, not from the product)
+
+Written in Phase 2 without seeing the product. Confirm before publishing:
+- Database is **MySQL** (inferred from the `pdo_mysql` extension).
+- **Android Studio** "latest stable" and **Xcode** requirement (no version in the old docs).
+- Installer **Screen 1** wording ("welcome, click to continue") and **Screen 5** (whether it asks for a database host).
+- Admin settings **grouping** on "Your first settings" ("do now" vs "when ready") is my suggestion; the items come from the old `features.md` checklist.
+- Cron: the `curl` / `wget` / `php artisan schedule:run` commands and the `/run-scheduler` URL are unchanged from the old page. The old page contained an internal hosting path and dev domain; both are removed.
+- Screenshots: stage 1 has 1 placeholder; stage 2 has 11. Existing installer screenshots (`/images/admin/1-9.png`) are reused.

@@ -1,17 +1,30 @@
-# Install roadmap
+# Your setup roadmap
 
-:::caution Draft
-This page is being rewritten. Links point to the current pages, which will be rewritten later.
-:::
+This is the whole journey. Come back to this page any time to see where you are.
 
-Follow these steps in order. Each step needs the one before it.
+| # | Stage | What you get | Needed? |
+|---|-------|--------------|---------|
+| 1 | **Before you start** | You know what you need and have it ready | Yes |
+| 2 | **Install the Admin Panel** | Your control centre is live on your own domain | Yes |
+| 3 | **Connect Firebase** | Login by phone, Google and Apple, plus notifications | Yes, for the app |
+| 4 | **Connect Google Maps** | Location search and maps | Yes |
+| 5 | **Set up the Mobile App** | Your app, with your name, logo and colours | Yes, for the app |
+| 6 | **Publish the Mobile App** | Your app on Google Play and the App Store | Yes, for the app |
+| 7 | **Set up the Website** | Your public website | Optional. Needs a VPS server. |
+| 8 | **Optional extras** | SMS codes, AI features, payment webhooks, add-ons | Optional |
+| 9 | **Updating later** | How to move to a new version safely | When a new version comes |
 
-1. **Check requirements.** Make sure your server and computer are ready: [Requirements](./requirements.md).
-2. **Install the Admin Panel.** Everything else reads from it: [Admin Panel prerequisites](../admin-panel/prerequisite.mdx), then [installation steps](../admin-panel/installation-steps.md).
-3. **Set up Firebase.** Needed for login by phone or Google, and for notifications: [Firebase](../mobile-app/integrate-firebase.md).
-4. **Set up Google Maps.** Needed for location search: [Google Maps](../admin-panel-config/google-maps-setup.md).
-5. **Set up the Mobile App.** Install Flutter, point the app at your Admin Panel, build it: [Mobile App setup](../mobile-app/setup-jdk.mdx), then [App configuration](../mobile-app/app-config.md).
-6. **Set up the Web App** (optional, needs a VPS): [Web App setup](../web-setup/how-to-setup.mdx).
-7. **Go live.** Publish the app and deploy the website: [Publish the app](../mobile-app/app-deployment.md), [Deploy the web app](../web-setup/deploy-to-server.md).
+## Which path are you on?
 
-Steps 5 and 6 can be done in any order, or only one of them if you need only the app or only the website.
+- **App and Admin Panel only:** do stages 1 to 6. Normal shared hosting is enough.
+- **Website too:** do stages 1 to 7. The website needs a VPS server.
+
+## Good to know
+
+- **Do the stages in order.** Each one uses what the one before it created. For example, the app needs the web address of your Admin Panel.
+- **Take your time.** Nothing here is hard, but skipping a step is the most common reason things do not work.
+- **Write things down.** You will create several logins and keys. Keep them in one safe place. The [accounts checklist](./accounts-checklist.md) helps.
+
+## Start now
+
+The first step is to [check the requirements](./requirements.md).

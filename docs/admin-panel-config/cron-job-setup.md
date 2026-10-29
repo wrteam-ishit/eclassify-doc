@@ -1,81 +1,75 @@
 ---
 sidebar_position: 4
+sidebar_label: "Turn on scheduled tasks"
 ---
 
-# Cron Job Setup
+# Turn on scheduled tasks (cron job)
 
-This guide explains how to set up cron jobs on your server to automate scheduled tasks for your eClassify application.
+**You will:** tell your server to wake the Admin Panel up every minute so it can do background jobs.
+**You need:** your hosting login (the same control panel as before) and your Admin Panel address.
 
-## Steps to Add Cron Job
+## What is this and why do I need it?
 
-### 1. Access Your Server
-Access your server via SSH or through your Server Panel's Cron Jobs section.
+Some jobs must run on their own, like sending queued emails. A **cron job** is a timer on your server. We set it to ping your Admin Panel **every minute**. Without it those jobs never run.
 
-### 2. Add Cron Job Command
+## Step 1. Find Cron Jobs
 
-Choose one of the following methods based on your server configuration:
+In your hosting control panel look for **Cron Jobs**.
 
-> Schedule frequency: set the cron to run every minute using `* * * * *`.
+<Shot id="admin-cron-01-find" alt="Hosting control panel with the Cron Jobs icon highlighted" desc="cPanel home screen with the Cron Jobs icon highlighted in the Advanced section." size="1200x600" />
 
-#### Method 1: Using CURL (If CURL is installed)
+## Step 2. Set it to run every minute
+
+In the schedule choose **Every minute** (or **Once per minute**). If it asks for the five boxes yourself, type `* * * * *`.
+
+<Shot id="admin-cron-02-schedule" alt="Cron Jobs form with the schedule set to once per minute" desc="cPanel Add New Cron Job form with Common Settings set to 'Once Per Minute (* * * * *)'. Highlight that field." size="1200x700" />
+
+## Step 3. Paste the command
+
+Copy the command below into the **Command** box. **Change the address** to your own Admin Panel address.
+
 ```bash
-curl -s "https://eclassify.wrteam.me/run-scheduler" > /dev/null 2>&1
+curl -s "https://admin.yourdomain.com/run-scheduler" > /dev/null 2>&1
 ```
 
-#### Method 2: Using WGET (If CURL is not installed)
-```bash
-wget -q "https://eclassify.wrteam.me/run-scheduler" > /dev/null 2>&1
-```
+Click **Add New Cron Job**.
 
-#### Method 3: Using PHP Command (If URL scheduler is not working)
-```bash
-cd /home/u863526903/domains/thewrteam.in/public_html/dev-eclassify && php artisan schedule:run
-```
-
-## Important Notes
-
-:::warning Important Configuration Notes
-- **Check URL**: Make sure "https://eclassify.wrteam.me" is correct and replace it with your actual domain
-- **Project Path**: Replace "/home/u863526903/domains/thewrteam.in/public_html/dev-eclassify" with your actual project path if needed
-- **Server Configuration**: You may need to adjust the cron job command based on your server configuration
+:::caution Use your own address
+`admin.yourdomain.com` is an example. Replace it with the sub-domain you created.
 :::
 
-## Understanding the Cron Job
+<Shot id="admin-cron-03-command" alt="Cron Jobs form with the command pasted in" desc="Command field filled with the curl command using a placeholder domain. Highlight the Add New Cron Job button." size="1200x700" />
 
-### Cron Schedule Format
-- `* * * * *` is a wildcard pattern representing:
-  - **Minute** (0-59)
-  - **Hour** (0-23) 
-  - **Day of Month** (1-31)
-  - **Month** (1-12)
-  - **Day of Week** (0-7, where 0 and 7 = Sunday)
+### If that does not work
 
-### Command Explanations
+Try these in order. Use only one.
 
-- **curl/wget**: Command-line tools for transferring data with URLs
-- **`> /dev/null 2>&1`**: Redirects output to /dev/null (discards it) and shows errors in the terminal
-- **Purpose**: This cron job runs every minute to process email queues and other scheduled tasks
+**Option 2: `wget`** (if your server does not have `curl`):
 
-### Method Selection Guide
+```bash
+wget -q "https://admin.yourdomain.com/run-scheduler" > /dev/null 2>&1
+```
 
-1. **URL-based methods** (curl/wget): Use these if your server supports external HTTP requests
-2. **PHP command method**: Use this as a fallback if URL-based scheduler fails, as it directly runs the Laravel scheduler
+**Option 3: run it from inside your server** (if the web address method does not work). Replace the path with the real folder where you uploaded the Admin Panel:
 
-## Troubleshooting
+```bash
+cd /path/to/your/admin-folder && php artisan schedule:run
+```
 
-If you encounter issues:
+Not sure of the path? Ask your hosting company: "What is the full folder path of admin.yourdomain.com?"
 
-1. Verify your domain URL is correct and accessible
-2. Check if curl or wget is installed on your server
-3. Ensure the project path is correct for PHP command method
-4. Verify that your server allows cron jobs
-5. Check server logs for any error messages
+## Check it worked
 
-## Verification
+Wait a few minutes, then check that background jobs run, for example that queued emails go out and no new errors appear in your server's error log.
 
-After setting up the cron job, monitor your application to ensure:
-- Email queues are being processed
-- Scheduled tasks are running as expected
-- No error logs are generated
+## If something is wrong
 
-The cron job will automatically handle background processes and keep your application running smoothly.
+1. Check the address in the command is exactly your Admin Panel's, with `https://`.
+2. Ask your host whether `curl` or `wget` is available.
+3. For Option 3, check the folder path.
+4. Make sure your hosting plan allows cron jobs.
+5. Look at your server's error log for messages.
+
+## Next
+
+Your Admin Panel is installed. Next: [connect Firebase](../mobile-app/integrate-firebase.md) for login and notifications.
