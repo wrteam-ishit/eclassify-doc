@@ -242,7 +242,7 @@ Success test for Phase 9: a person with no developer background installs the adm
 | 3 | Languages | English only. |
 | 4 | JDK 22, Node 20, web RAM | Keep as is. Marked `verify` in `versions.json` (a `_verify` list). The build prints a warning listing them until cleared. Not shown to readers. |
 | 5 | Support | **Keep as is for now.** Revisit later; the proposal in Section 9 is parked, not scheduled. |
-| 6 | Home page | ~~Buyer hub~~ **Superseded.** Readers are always new, so home is one "Start the guide" button and a 3-line summary. |
+| 6 | Home page | **Original home restored** (hero, update notice, cards). Cards: Admin Panel, Mobile App, Web App, FAQs, Support, Rate Us. Features card to come after the features rebuild. "Get Started" opens the linear guide. |
 | 7 | Navigation | **Superseded Section 2.1.** No header tabs. One linear sidebar (`guide`), numbered stages 1 to 9 plus Help, read top to bottom with Next/Previous. Page content is rewritten to be hand-held in later phases. |
 
 ## 9. Home page as buyer hub, and support flow
