@@ -1,11 +1,30 @@
 ---
 sidebar_position: 7
+title: "Sign in with email and password"
+sidebar_label: "Sign in: email and password"
 ---
 
-# Authenticate with Firebase Using Email/Password Sign-In
+# Sign in with email and password
 
-1. Open your firebase console.
-2. Go to Sign-in method in Authentication.
-3. Go to Email/Password. Enable the Save it.
+**You will:** switch on email and password sign-in in Firebase.
 
-   ![Email Password Auth](/images/app/emailPasswordAuth.png)
+**You need:** your Firebase project.
+
+Turn on only the sign-in methods you want your customers to use. This page, and the next three, are each one method. Do the ones you want and skip the rest.
+
+## Steps
+
+1. Open the Firebase console and choose your project.
+2. In the left menu open **Authentication**, then the **Sign-in method** tab.
+3. Click **Email/Password**.
+4. Switch **Enable** on and click **Save**.
+
+![Email Password Auth](/images/app/emailPasswordAuth.png)
+
+## Check it worked
+
+**Email/Password** shows as **Enabled** in the Sign-in method list.
+
+## Next
+
+[Sign in with Google](./google-signin.md), or skip ahead to [Apple](./apple-signin.md) or [phone number](./firebase-otp.md).

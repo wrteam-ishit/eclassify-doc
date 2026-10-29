@@ -1,27 +1,62 @@
 ---
 sidebar_position: 6
+title: "Sign in with phone number (OTP)"
+sidebar_label: "Sign in: phone number (OTP)"
 ---
 
-# How to Enable Firebase Phone Authentication(OTP)
+# Sign in with phone number (OTP)
 
-1. Open your firebase console.
-2. Go to Authentication and open Sign-in method.
-3. Enable Phone Sign-in method and save.
+**You will:** let customers sign in with a code sent by SMS, using Firebase.
+
+**You need:** your Firebase project, and Firebase's paid **Blaze** plan.
+
+## Choose one OTP provider
+
+There are three ways to send the SMS code. Use **one**.
+
+| Provider | Needs | Where |
+|----------|-------|-------|
+| **Firebase** | Your Firebase project and the **Blaze** plan | This page |
+| **Twilio** | A Twilio account | [Twilio setup](../admin-panel-config/twilio-setup.md) |
+| **2Factor.in** | A 2Factor.in account | Page coming soon |
+
+If you will use Twilio or 2Factor.in, you can skip this page.
+
+## Step 1. Switch to the Blaze plan
+
+Firebase's free plan (**Spark**) cannot send phone codes. **Blaze** is pay-as-you-go: you add a payment method, and Google charges only for usage above its free allowance.
+
+1. In the Firebase console, find the plan name (it says **Spark**) at the bottom of the left menu.
+2. Click **Upgrade** and choose **Blaze**.
+3. Add your payment method and confirm.
+
+<Shot id="firebase-otp-01-blaze" alt="Firebase console upgrade screen with the Blaze plan selected" desc="Firebase console plan upgrade dialog with Blaze highlighted. Blur payment details." size="1200x700" />
+
+## Step 2. Turn on phone sign-in
+
+1. Open **Authentication**, then the **Sign-in method** tab.
+2. Click **Phone**, switch **Enable** on and click **Save**.
 
    ![Phone Auth](/images/app/phone1.png)
-   
-4. Add your supported countries in "Allow" list in SMS Region Policy.\
+
+3. Open **Settings** in Authentication, then **SMS region policy**. Under **Allow**, add every country your customers are in.
 
    ![SMS Region Policy](/images/app/phone2.png)
 
-## Android
+## Step 3. Android and iPhone extras
 
-:::important
-For adding SHA1 and SHA256 keys in Firebase, please refer to our [comprehensive guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase#-add-sha1--sha256-keys-in-firebase). This step is crucial for enabling phone authentication in your Android app.
+:::important Android
+Add your **SHA1** and **SHA256** keys in Firebase. <ExtLink k="firebase-sha-keys">Follow the SHA keys steps</ExtLink>. Phone sign-in will not work on Android without them.
 :::
 
-## iOS:
-
-:::important
-For iOS authentication setup and URL scheme configuration, please refer to our [comprehensive guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase/#-for-ios-authentication-setup). This step is crucial for enabling phone authentication in your iOS app.
+:::important iPhone
+Set up the **URL scheme**. <ExtLink k="firebase-ios-auth">Follow the iOS authentication steps</ExtLink>.
 :::
+
+## Check it worked
+
+**Phone** shows as **Enabled**, and your countries are listed under SMS region policy. You can test a real code once your app is running (stage 5).
+
+## Next
+
+Firebase is done. Next is [stage 4: Google Maps](../admin-panel-config/google-maps-setup.md).

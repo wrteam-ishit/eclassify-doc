@@ -1,23 +1,40 @@
 ---
 sidebar_position: 8
+title: "Sign in with Google"
+sidebar_label: "Sign in: Google"
 ---
 
-# Authenticate with Firebase Using Google Sign-In
+# Sign in with Google
 
-1. Open your firebase console.
-2. Go to Sign-in method in Authentication.
-3. Go to the Google. Enable the Save it.
+**You will:** switch on "Sign in with Google" in Firebase.
 
-   ![Google Sign In](/images/app/googleSignIn.png)
+**You need:** your Firebase project.
 
-## Android
+## Steps
 
-:::important
-Don't forget to add SHA1 and SHA256 keys in Firebase. For adding SHA1 and SHA256 keys in Firebase, please refer to our [comprehensive guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase#-add-sha1--sha256-keys-in-firebase). This step is crucial for enabling Google Sign-In in your Android app.
+1. Open the Firebase console and choose your project.
+2. Open **Authentication**, then the **Sign-in method** tab.
+3. Click **Google**.
+4. Switch **Enable** on, choose a support email, and click **Save**.
+
+![Google Sign In](/images/app/googleSignIn.png)
+
+## Android: add your SHA keys
+
+:::important Do not skip this
+Google sign-in will not work on Android until your **SHA1** and **SHA256** keys are added in Firebase. <ExtLink k="firebase-sha-keys">Follow the SHA keys steps</ExtLink>. If you already did this for notifications, you are done.
 :::
 
-## iOS:
+## iPhone: URL scheme
 
-:::important
-For iOS authentication setup and URL scheme configuration, please refer to our [comprehensive guide](https://marketplace.wrteam.in/docs/flutter-common-doc/GeneralSettings/firebase/#-for-ios-authentication-setup). This step is crucial for enabling Google Sign-In in your iOS app.
+:::important Do not skip this
+Google sign-in on iPhone needs a **URL scheme** set up. <ExtLink k="firebase-ios-auth">Follow the iOS authentication steps</ExtLink>.
 :::
+
+## Check it worked
+
+**Google** shows as **Enabled** in the Sign-in method list. You can test the full sign-in once your app is running (stage 5).
+
+## Next
+
+[Sign in with Apple](./apple-signin.md), or skip to [phone number](./firebase-otp.md).

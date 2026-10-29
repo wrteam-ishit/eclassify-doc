@@ -29,11 +29,11 @@ const sidebars = {
       label: "3. Connect Firebase",
       items: [
         "mobile-app/integrate-firebase",
-        "mobile-app/firebase-otp",
+        "mobile-app/notification-fcm",
         "mobile-app/email-password-signin",
         "mobile-app/google-signin",
         "mobile-app/apple-signin",
-        "mobile-app/notification-fcm",
+        "mobile-app/firebase-otp",
       ],
     },
     {

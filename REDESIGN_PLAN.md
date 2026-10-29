@@ -277,3 +277,11 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - Phone OTP: Firebase, Twilio and 2Factor.in. There is **no 2Factor.in page** yet; needs product details. Existing Twilio and Firebase OTP pages must be framed as "pick one".
 - Install-service banner: original `DocBanner` UI is kept (strategic placement, drives installs). It now sits at the end of the page, just before "Next", on the upload and installer pages (where readers get stuck), not at the top. Its link is a personal WhatsApp number and lives in `links.json` (`install-service`).
 - Firebase phone OTP needs the paid **Blaze** plan; Firebase project itself is required for notifications and Google/Apple/email sign-in. Stage 3 pages must say this.
+
+### Stage 3 (Firebase) open points
+- **Admin Panel auth toggles:** features list "Enable/Disable Authentication Settings" and "Select OTP Services Provider" in the Admin Panel. Stage 3 pages only cover the Firebase side. Need the Admin Panel steps (where to switch each sign-in method on, where to pick the OTP provider).
+- **Config file locations:** the new project page defers to the shared Flutter guide for where `google-services.json` and the iOS plist go. Confirm the app uses the standard locations or FlutterFire, then state them.
+- **Package name timing:** Firebase needs the package name before stage 5 sets it in the app. Page tells buyers to choose it first. Consider moving "change package name" earlier.
+- **Firebase console wording** (Upgrade to Blaze at bottom-left, Authentication > Sign-in method, SMS region policy under Settings, Generate new private key) is from memory of the console; confirm against the live console.
+- Order changed: project, notifications (required), then sign-in methods (optional), phone OTP last.
+- 2Factor.in page does not exist yet ("Page coming soon" on the OTP page).
