@@ -40,4 +40,4 @@ Skip this page if you are not publishing an iPhone app.
 
 ## Next
 
-[Sign in with phone number](./firebase-otp.md), or if you are not using Firebase for that, move on to [stage 4: Google Maps](../admin-panel-config/google-maps-setup.md).
+[Sign in with phone number](./firebase-otp.md), or if you are not using Firebase for that, move on to [stage 4: choose your map provider](../admin-panel-config/map-settings.md).

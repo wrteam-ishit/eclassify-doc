@@ -83,4 +83,4 @@ The Cloud Messaging tab can show private keys. If you ask for help, crop them ou
 
 ## Next
 
-Carry on with [Connect Google Maps](../admin-panel-config/google-maps-setup.md). When you reach the website stage, you will [paste these values into your website](./firebase-keys.md).
+Carry on with [stage 4: choose your map provider](../admin-panel-config/map-settings.md). When you reach the website stage, you will [paste these values into your website](./firebase-keys.md).

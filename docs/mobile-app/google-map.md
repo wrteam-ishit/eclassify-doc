@@ -1,14 +1,18 @@
 ---
 sidebar_position: 12
-title: "Add Google Maps keys to the app"
-sidebar_label: "Add Google Maps keys"
+title: "Add Google Maps keys to the app (optional)"
+sidebar_label: "Google Maps keys (optional)"
 ---
 
-# Add Google Maps keys to the app
+# Add Google Maps keys to the app (optional)
 
-**You will:** put your Android and iOS keys into the app so it can show maps.
+**You will:** put your Android and iOS keys into the app so it can show Google Maps.
 
 **You need:** your **Android key** and **iOS key** from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), and your app project open in your code editor.
+
+:::info Only if you chose Google
+Skip this page if your Map Provider is the default (OpenStreetMap). The app needs no key then.
+:::
 
 ## Android
 

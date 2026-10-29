@@ -1,43 +1,51 @@
 ---
-sidebar_position: 7
-title: "Add the keys to the Admin Panel"
-sidebar_label: "Add keys to the Admin Panel"
+sidebar_position: 6
+title: "Choose your map provider"
+sidebar_label: "Choose your map provider"
 ---
 
-# Add the keys to the Admin Panel
+# Choose your map provider
 
-**You will:** tell your Admin Panel which keys to use and how to find locations.
+**You will:** decide how maps and locations work in your marketplace. For most people this takes a minute and needs no setup.
 
-**You need:** the keys from the last page, and your Admin Panel login.
+**You need:** your Admin Panel login.
 
-## Steps
+## Good news: it works out of the box
+
+eClassify does **not** need Google to show maps. By default it uses:
+
+- **OpenStreetMap** to show maps. It is free and needs no key or account.
+- **Its own built-in location database** (countries, states and cities) to find places.
+
+So you can skip Google completely and go straight to the app.
+
+## Which should I choose?
+
+| | **Default: OpenStreetMap** | **Google** |
+|---|---|---|
+| Setup | None | Create Google Maps keys |
+| Cost | Free | Showing maps is free. Google's Places API (more accurate location search) needs billing. |
+| Maps look | OpenStreetMap style | Google Maps style |
+| Finding locations | Uses eClassify's built-in database. If your country, state or city is missing, you add it in the Admin Panel. | Google's Places API gives accurate, up-to-date results (optional, recommended if you choose Google) |
+| Best for | Getting started fast, most marketplaces | If you want Google Maps and Google's location data |
+
+:::tip Not sure?
+Start with the default. You can switch to Google later in the same place, without reinstalling anything.
+:::
+
+## Set your choice
 
 1. Log in to your Admin Panel.
 2. Go to **Settings**, then find the **Map settings** section.
-3. Paste your keys:
+3. Under **Map Provider**, choose your option and click **Save**.
 
-   | Field | Paste |
-   |-------|-------|
-   | **Google Map Key** | Your **Web key** |
-   | **Places API Key** | Your **Server key** |
-
-   If you used the single quick key, paste the same key in both fields.
-
-4. Under **Map Provider**, choose how locations are found:
-   - **Free API:** uses the locations that come with eClassify. You add missing countries, states and cities yourself.
-   - **Place API (Google):** uses Google Places for accurate results. Needs billing (see the last page).
-5. Click **Save**.
-
-<Shot id="maps-admin-01-map-settings" alt="Admin Panel Map settings section with the Google Map Key, Places API Key and Map Provider fields" desc="Current Admin Panel Settings page, Map settings section, showing Google Map Key, Places API Key and Map Provider. Blur real key values." size="1200x800" />
-
-:::info The app uses these settings too
-The Mobile App also reads the map provider from here. The Android and iOS keys do not go in the Admin Panel. They go in the app, in stage 5.
-:::
+<Shot id="maps-admin-01-map-settings" alt="Admin Panel Map settings section with the Map Provider dropdown" desc="Current Admin Panel Settings page, Map settings section, showing the Map Provider dropdown with both options visible. Blur any key values." size="1200x800" />
 
 ## Check it worked
 
-The fields show your saved values after you reload the page. You will test real location search once your app is running (stage 5).
+The Map Provider field shows your choice after you reload the page.
 
 ## Next
 
-Stage 5 sets up your Mobile App. Start with [Flutter and Java setup](../mobile-app/setup-jdk.mdx).
+- **Staying with the default?** You are done with this stage. Go to [stage 5: set up the Mobile App](../mobile-app/setup-jdk.mdx).
+- **Choosing Google?** Continue to [get your Google Maps keys](./google-maps-setup.md).

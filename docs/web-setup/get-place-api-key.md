@@ -1,14 +1,18 @@
 ---
 sidebar_position: 7
-title: "Google Maps on your website"
-sidebar_label: "Google Maps on the website"
+title: "Google Maps on your website (optional)"
+sidebar_label: "Google Maps (optional)"
 ---
 
-# Google Maps on your website
+# Google Maps on your website (optional)
 
 **You will:** make sure your website can use the Google Maps keys you already created.
 
-**You need:** your keys from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), added to the Admin Panel in [Add the keys to the Admin Panel](../admin-panel-config/map-settings.md).
+**You need:** your keys from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), already added to the Admin Panel.
+
+:::info Only if you chose Google
+Skip this page if your Map Provider is the default (OpenStreetMap). Your website then needs nothing extra.
+:::
 
 ## Good news: nothing to paste in the website files
 

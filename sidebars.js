@@ -39,10 +39,10 @@ const sidebars = {
     },
     {
       type: "category",
-      label: "4. Connect Google Maps",
+      label: "4. Choose your map (Google optional)",
       items: [
-        "admin-panel-config/google-maps-setup",
         "admin-panel-config/map-settings",
+        "admin-panel-config/google-maps-setup",
       ],
     },
     {

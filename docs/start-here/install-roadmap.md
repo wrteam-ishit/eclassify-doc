@@ -7,7 +7,7 @@ This is the whole journey. Come back to this page any time to see where you are.
 | 1 | **Before you start** | You know what you need and have it ready | Yes |
 | 2 | **Install the Admin Panel** | Your control centre is live on your own domain | Yes |
 | 3 | **Connect Firebase** | Notifications, plus sign-in with Google, Apple, email or phone | Yes, for the app |
-| 4 | **Connect Google Maps** | Maps in your app. Optionally, more accurate location search with Google Places. | Yes |
+| 4 | **Choose your map provider** | Maps and locations work by default with OpenStreetMap. Google Maps is an option. | Quick decision. Google keys optional. |
 | 5 | **Set up the Mobile App** | Your app, with your name, logo and colours | Yes, for the app |
 | 6 | **Publish the Mobile App** | Your app on Google Play and the App Store | Yes, for the app |
 | 7 | **Set up the Website** | Your public website | Optional. Needs a VPS server. |

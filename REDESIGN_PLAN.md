@@ -299,3 +299,9 @@ Written in Phase 2 without seeing the product. Confirm before publishing:
 - **Whether the app reads the Map Provider from the Admin Panel** is stated on the new page; confirm.
 - Merged duplicates: old admin, mobile and web Maps pages are now: keys (admin-panel-config/google-maps-setup), Admin Panel (map-settings), app (mobile-app/google-map), website (web-setup/get-place-api-key, short).
 - Old screenshots `mapAPI2-6/9.png` and `set_place_api_key.png` are no longer used (outdated UI). `mapAPI7/8.png` reused.
+
+### Maps are optional (correction from product owner)
+- Default is **OpenStreetMap** for display and eClassify's **built-in location database** for places. Google is an optional Map Provider. Stage 4 is now "Choose your map (Google optional)": decision page first (`map-settings`), keys page only for Google (`google-maps-setup`, now also contains the paste-into-Admin step). App and website Maps pages are marked optional.
+- **Verify:** the exact Map Provider option names ("Google" vs "OpenStreetMap"/default); which location source is used when Google is chosen **without** the Places API (assumed: built-in DB); whether OpenStreetMap needs any tile or usage settings.
+- **Features rebuild must cover:** OSM display, built-in location database (countries/states/cities), adding missing locations in the Admin Panel, switching providers without reinstalling. The old `features.md` lists "Google Place Maps API Key / Free Map Key" and needs replacing.
+- Old "Free API" / "Paid Map API" wording is gone from stage 4; the FAQ and any other page that uses it should be updated when reached.

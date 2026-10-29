@@ -1,31 +1,29 @@
 ---
-sidebar_position: 6
-title: "Get your Google Maps keys"
-sidebar_label: "Get your Google Maps keys"
+sidebar_position: 7
+title: "Get your Google Maps keys (optional)"
+sidebar_label: "Google Maps keys (optional)"
 ---
 
-# Get your Google Maps keys
+# Get your Google Maps keys (optional)
 
-**You will:** create the Google Maps keys that let your Admin Panel, app and website show maps and find places.
+**You will:** create the Google Maps keys for your Admin Panel, app and website.
 
 **You need:** your Google account (the same one you used for Firebase).
 
-## What Google Maps does in eClassify
+:::info Only needed if you chose Google
+Do this page **only** if you set **Map Provider** to **Google** on the last page. With the default (OpenStreetMap and the built-in locations) you need no keys. [Skip to stage 5](../mobile-app/setup-jdk.mdx).
+:::
 
-- **Shows maps** in the Admin Panel, the app and the website.
-- **Finds locations** when someone searches for a city or place.
+## What the keys do
 
 A **key** is a long secret code that tells Google "this request comes from my eClassify". You will create a few keys and give each to the right place.
 
-## First, choose how locations are found
+## What needs billing?
 
-| | **Free map data** | **Google Places** (recommended) |
-|---|---|---|
-| Location results | From the locations that come with eClassify. It may not include every country, state or city, so you add the missing ones yourself in the Admin Panel. | Accurate and up to date, straight from Google |
-| Google billing needed | No | **Yes**, for Google's Places API only |
-| Best for | Trying things out, or a small area | A real marketplace |
-
-Map display needs the keys below in both cases. **Billing is only needed if you choose Google Places.** You can start free and switch later.
+| You want | Needs a Google billing account? |
+|----------|--------------------------------|
+| Google Maps shown in the app, Admin Panel and website | No |
+| Google **Places** for accurate location search (optional, recommended) | **Yes** |
 
 ## Step 1. Open Google Cloud
 
@@ -39,7 +37,7 @@ Map display needs the keys below in both cases. **Billing is only needed if you 
 1. Open the menu, then **APIs and Services**, then **Library**.
 2. Search for each name below, open it and click **Enable**.
 
-**Always enable these:**
+**To show Google Maps, enable these:**
 
 - Maps SDK for Android
 - Maps SDK for iOS
@@ -47,7 +45,7 @@ Map display needs the keys below in both cases. **Billing is only needed if you 
 - Geocoding API
 - Geolocation API
 
-**Only if you chose Google Places, also enable:**
+**For accurate location search with Google Places, also enable:**
 
 - Places API
 
@@ -84,18 +82,35 @@ You can create **one key** with all of the APIs enabled and **no restrictions**,
 2. Link a billing account and add a payment method.
 
 :::danger Google Places will not work without billing
-If you chose Google Places, location search will not work in the app, Admin Panel or website until billing is on. Google sets its own prices and gives a free monthly allowance. Check Google's current prices before you turn it on.
+If you use Google Places, location search will not work in the app, Admin Panel or website until billing is on. Google sets its own prices and gives a free monthly allowance. Check Google's current prices before you turn it on.
+:::
+
+## Step 5. Add the keys to your Admin Panel
+
+1. Log in to your Admin Panel and go to **Settings**, then the **Map settings** section.
+2. Paste your keys:
+
+   | Field | Paste |
+   |-------|-------|
+   | **Google Map Key** | Your **Web key** |
+   | **Places API Key** | Your **Server key** (leave empty if you are not using Google Places) |
+
+   If you used the single quick key, paste the same key in both fields.
+
+3. Make sure **Map Provider** is set to **Google**, then click **Save**.
+
+<Shot id="maps-admin-02-keys" alt="Admin Panel Map settings section with Google Map Key and Places API Key filled in" desc="Current Admin Panel Map settings section with both key fields filled and Map Provider set to Google. Blur key values." size="1200x800" />
+
+:::info Android and iOS keys go in the app
+The Android and iOS keys do not go in the Admin Panel. You add them to the app in stage 5.
 :::
 
 ## Check it worked
 
-You have a note with these keys, and the APIs show as **Enabled** under **APIs and Services**:
-
-- Server key
-- Web key
-- Android key
-- iOS key
+- The APIs show as **Enabled** under **APIs and Services**.
+- Your Admin Panel shows your saved keys after a reload.
+- You have a note with the Android key and iOS key for stage 5.
 
 ## Next
 
-Put the keys into your Admin Panel: [Add the keys to the Admin Panel](./map-settings.md).
+Go to [stage 5: set up the Mobile App](../mobile-app/setup-jdk.mdx).
