@@ -24,13 +24,14 @@ In AdMob, create one **Android app** and one **iOS app**. Note each **App ID**.
 
 ### Android
 
-Open `@@paths.android_manifest@@`. Inside the `<application>` tag, **before** the `<activity>` tag, add this line with your Android App ID:
+1. Open `@@paths.android_strings@@`.
+2. Find the entry named `@@paths.str_admob_app_id@@` and replace the value with your Android App ID.
 
 ```xml
-<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="YOUR_ADMOB_ANDROID_APP_ID" />
+<string name="@@paths.str_admob_app_id@@">YOUR_ADMOB_ANDROID_APP_ID</string>
 ```
 
-<Shot id="app-admob-03-manifest" alt="AndroidManifest.xml with the AdMob App ID" desc="The Android manifest with the AdMob meta-data line inside the application tag." size="1200x700" />
+<Shot id="app-admob-03-strings" alt="strings.xml with the AdMob App ID entry" desc="The Android strings.xml file with the AdMob App ID entry highlighted." size="1200x700" />
 
 ### iPhone
 

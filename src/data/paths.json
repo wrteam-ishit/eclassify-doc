@@ -1,6 +1,22 @@
 {
-  "_comment": "Locations of files inside the app project. Edit here only. In docs write @@paths.app_config@@ (works in prose, inline code and code blocks).",
-  "_verify": ["theme_colors", "app_theme", "splash_screen", "company_logo", "branding_dir", "icons_dir", "fonts_dir", "android_manifest", "app_delegate", "info_plist"],
+  "_comment": "Locations of files inside the app project. Edit here only. In docs write @@paths.app_config@@ (works in prose, inline code and code blocks). Keys starting str_ are entry names inside strings.xml.",
+  "_verify": [
+    "theme_colors",
+    "app_theme",
+    "splash_screen",
+    "company_logo",
+    "branding_dir",
+    "icons_dir",
+    "fonts_dir",
+    "app_delegate",
+    "info_plist",
+    "android_strings",
+    "str_app_name",
+    "str_maps_key",
+    "str_admob_app_id",
+    "str_deeplink_scheme",
+    "str_deeplink_host"
+  ],
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
   "google_service_info_plist": "ios/Runner/GoogleService-Info.plist",
@@ -11,7 +27,12 @@
   "branding_dir": "assets/icons/branding",
   "icons_dir": "assets/icons",
   "fonts_dir": "assets/fonts",
-  "android_manifest": "android/app/src/main/AndroidManifest.xml",
   "app_delegate": "ios/Runner/AppDelegate.swift",
-  "info_plist": "ios/Runner/Info.plist"
+  "info_plist": "ios/Runner/Info.plist",
+  "android_strings": "android/app/src/main/res/values/strings.xml",
+  "str_app_name": "(app name entry: name to be confirmed)",
+  "str_maps_key": "(Google Maps key entry: name to be confirmed)",
+  "str_admob_app_id": "(AdMob App ID entry: name to be confirmed)",
+  "str_deeplink_scheme": "(deep link scheme entry: name to be confirmed)",
+  "str_deeplink_host": "(deep link host entry: name to be confirmed)"
 }

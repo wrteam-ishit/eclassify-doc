@@ -16,14 +16,14 @@ Skip this page if your Map Provider is the default (OpenStreetMap). The app need
 
 ## Android
 
-1. Open the file `@@paths.android_manifest@@`.
-2. Find the `<application ...>` tag. Inside it, **before** the `<activity ...>` tag, paste this line. Replace `YOUR_API_KEY_HERE` with your **Android key**.
+1. Open `@@paths.android_strings@@`.
+2. Find the entry named `@@paths.str_maps_key@@` and replace `YOUR_API_KEY_HERE` with your **Android key**.
 
 ```xml
-<meta-data android:name="com.google.android.geo.API_KEY" android:value="YOUR_API_KEY_HERE" />
+<string name="@@paths.str_maps_key@@">YOUR_API_KEY_HERE</string>
 ```
 
-<Shot id="app-maps-01-manifest" alt="AndroidManifest.xml with the Google Maps key line" desc="The Android manifest with the Google Maps meta-data line inside the application tag, key blurred." size="1200x700" />
+<Shot id="app-maps-01-strings" alt="strings.xml with the Google Maps key entry" desc="The Android strings.xml file with the Google Maps key entry highlighted, key blurred." size="1200x700" />
 
 ## iPhone
 

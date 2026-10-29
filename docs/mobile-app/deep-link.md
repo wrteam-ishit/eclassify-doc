@@ -43,9 +43,12 @@ In Xcode go to **Info**, then **URL Types**, and add a URL Scheme that matches t
 
 ### 3. Android
 
-In `AndroidManifest.xml`, update your scheme and host in the intent filter.
+Open `@@paths.android_strings@@` and set these two entries:
 
-<Shot id="app-deeplink-03-manifest" alt="AndroidManifest.xml intent filter" desc="The Android manifest intent filter with the scheme and host lines highlighted." size="1200x700" />
+- `@@paths.str_deeplink_scheme@@`: your scheme, the same word as in the Admin Panel.
+- `@@paths.str_deeplink_host@@`: your website address, without `https://`.
+
+<Shot id="app-deeplink-03-strings" alt="strings.xml with the deep link scheme and host entries" desc="The Android strings.xml file with the deep link scheme and host entries highlighted." size="1200x700" />
 
 ### 4. Set your website in the app
 

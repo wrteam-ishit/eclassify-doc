@@ -12,10 +12,10 @@ sidebar_label: "App name"
 
 ## Android
 
-1. Open `@@paths.android_manifest@@`.
-2. Find the app label and replace the text `eClassify` with your app name, as in the picture.
+1. Open `@@paths.android_strings@@`.
+2. Find the entry named `@@paths.str_app_name@@` and replace the text `eClassify` with your app name.
 
-<Shot id="app-name-01-android" alt="AndroidManifest.xml with the app name highlighted" desc="The Android manifest file open in the editor with the app label (the app name) highlighted." size="1200x700" />
+<Shot id="app-name-01-android" alt="strings.xml with the app name entry highlighted" desc="The Android strings.xml file open in the editor with the app name entry highlighted." size="1200x700" />
 
 ## iPhone
 
