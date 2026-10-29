@@ -62,12 +62,12 @@ Google Play needs every app to be **signed** with a private key. This one file p
 
 <Shot id="app-release-01-key-properties" alt="key.properties file filled in with keystore details" desc="The key.properties file open in the editor with the four lines filled in using example values. Blur any real password." size="1200x600" />
 
-3. Check that `@@paths.android_build_gradle@@` uses this key for release builds. In the `buildTypes` section, the `release` part should say `signingConfig signingConfigs.release`, **not** `debug`:
+3. Check that `@@paths.android_build_gradle@@` uses this key for release builds. In the `buildTypes` section, the `release` part should use the `release` signing key, **not** `debug`:
 
-   ```gradle
+   ```kotlin
    buildTypes {
        release {
-           signingConfig signingConfigs.release
+           signingConfig = signingConfigs.getByName("release")
        }
    }
    ```
@@ -121,7 +121,7 @@ The command ends with "Built build/app/outputs/…" and the file exists in that 
 
 - **"Keystore file not found":** the `.jks` file must be in `@@paths.android_app_dir@@`, and `storeFile` must match its name exactly.
 - **"Wrong password":** the passwords in `@@paths.android_key_properties@@` must match what you typed when you created the key.
-- **Signing errors:** check that the release build uses `signingConfigs.release`.
+- **Signing errors:** check that the release build uses the `release` signing key, as in Step 2.
 
 ## Next
 
