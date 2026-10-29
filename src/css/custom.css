@@ -92,3 +92,16 @@ div.collapsibleContent_i85q {
 .navbar__link {
   white-space: nowrap;
 }
+
+/* Footer: text only, bottom right, no background */
+.footer {
+  background: transparent;
+  padding: 0.75rem 0;
+  --ifm-footer-color: var(--ifm-color-emphasis-600);
+  --ifm-footer-title-color: var(--ifm-color-emphasis-600);
+}
+
+.footer__bottom {
+  text-align: right;
+  font-size: 0.85rem;
+}

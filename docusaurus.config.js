@@ -96,7 +96,6 @@ const config = {
         ],
       },
       footer: {
-        style: "dark",
         copyright: `Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
       },
       prism: {
