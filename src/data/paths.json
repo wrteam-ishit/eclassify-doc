@@ -7,7 +7,8 @@
     "company_logo",
     "branding_dir",
     "icons_dir",
-    "fonts_dir"
+    "fonts_dir",
+    "web_layout"
   ],
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
@@ -31,5 +32,11 @@
   "android_app_dir": "android/app",
   "android_key_properties": "android/key.properties",
   "android_build_gradle": "android/app/build.gradle.kts",
-  "ios_workspace": "ios/Runner.xcworkspace"
+  "ios_workspace": "ios/Runner.xcworkspace",
+  "web_env": ".env",
+  "web_package_json": "package.json",
+  "web_htaccess": ".htaccess",
+  "web_sw": "public/firebase-messaging-sw.js",
+  "web_layout": "app/layout.js",
+  "web_ads_txt": "public/ads.txt"
 }

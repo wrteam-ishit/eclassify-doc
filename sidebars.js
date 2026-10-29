@@ -94,16 +94,34 @@ const sidebars = {
       items: [
         "web-setup/install-video",
         "web-setup/how-to-setup",
-        "web-setup/set-domain-url",
-        "web-setup/firebase-keys",
-        "web-setup/get-place-api-key",
-        "web-setup/change-app-name",
-        "web-setup/change-fonts",
-        "web-setup/web-settings",
-        "web-setup/setup-sitemap",
-        "web-setup/add-adsense",
-        "web-setup/run-app",
-        "web-setup/deploy-to-server",
+        {
+          type: "category",
+          label: "Configure",
+          items: [
+            "web-setup/set-domain-url",
+            "web-setup/firebase-keys",
+            "web-setup/change-app-name",
+            "web-setup/change-fonts",
+            "web-setup/web-settings",
+            "web-setup/setup-sitemap",
+          ],
+        },
+        {
+          type: "category",
+          label: "Optional features",
+          items: [
+            "web-setup/get-place-api-key",
+            "web-setup/add-adsense",
+          ],
+        },
+        {
+          type: "category",
+          label: "Go live",
+          items: [
+            "web-setup/run-app",
+            "web-setup/deploy-to-server",
+          ],
+        },
       ],
     },
     {

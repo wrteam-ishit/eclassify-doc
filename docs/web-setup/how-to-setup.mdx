@@ -1,33 +1,80 @@
 ---
 sidebar_position: 2
+title: "Prepare your server for the website"
+sidebar_label: "Prepare your server"
 ---
 
-import DocBanner from "@site/src/components/doc-banner/DocBanner";
+<div className="install-banner-top">
+  <DocBanner />
+</div>
 
-# How to Setup Web Version
+# Prepare your server for the website
 
-<DocBanner />
+**You will:** get your server ready, install the tools the website needs, and upload the website files.
 
-## Important Requirements
+**You need:** a **VPS** (your own virtual server) with SSH access, your main domain, and the website download from your eClassify package.
 
-:::danger MANDATORY
-
-- Your Admin panel must be on sub-domain like (example: admin.yourdomain.com)
-- Your Web must be on main-domain like (example: yourdomain.com)
-- The Web domain must be SSL for security reasons
-  :::
-
-:::caution WARNING
-A VPS (Virtual Private Server) is required for web hosting. Please ensure you have a VPS set up before proceeding.
+:::danger A VPS is required
+The website cannot run on normal shared hosting. Make sure you have a VPS before you go on.
 :::
 
-## Setup Process
+## Step 1. Check the rules
 
-### Install Node JS
-
-:::danger MANDATORY
-**NodeJS** version should be **18** or later
+:::danger Mandatory
+- Your **Admin Panel** must be on a sub-domain, for example `admin.yourdomain.com`.
+- Your **website** must be on your **main domain**, for example `yourdomain.com`.
+- The website domain must have **SSL**, so the address starts with `https://`.
 :::
 
-- How to install [NodeJS](https://www.wrteam.in/blog/step-by-step-guide-to-install-nodejs-on-windows-mac/)
-- NodeJS [Download](https://nodejs.org/en/download/package-manager)
+Your server also needs about <Ver k="web_ram" /> of free memory.
+
+## Step 2. Install Node.js (version <Ver k="node" />)
+
+The website runs on **Node.js**. You install it on your **server**, using the terminal (SSH).
+
+1. Connect to your server with SSH.
+2. Install Node with these commands, one by one:
+
+   ```bash
+   sudo apt install curl
+   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+   ```
+
+3. Close the terminal and open a new one, so the change takes effect. Then run:
+
+   ```bash
+   nvm install @@node@@
+   ```
+
+4. Check that it worked:
+
+   ```bash
+   node -v
+   ```
+
+   It should show a version starting with `v@@node@@`.
+
+:::info Not on Ubuntu or Debian?
+These commands are for servers that use `apt`. On another system, replace `apt` with your system's package manager.
+:::
+
+More help: [install Node.js on Windows or Mac](https://www.wrteam.in/blog/step-by-step-guide-to-install-nodejs-on-windows-mac/), or the [Node.js download page](https://nodejs.org/en/download/package-manager).
+
+## Step 3. Upload the website files
+
+1. On your computer, unzip the eClassify package and find the **website** folder.
+2. Upload everything **inside** it to your server, into the folder of your main domain. Use your control panel's File Manager or [FileZilla](https://filezilla-project.org/download.php).
+
+<Shot id="web-prepare-01-upload" alt="File Manager showing the website files uploaded to the main domain folder" desc="File manager with the website files in the main domain folder: public, src, .env, .htaccess, package.json, server.js, next.config.js." size="1200x700" />
+
+:::tip You may not see `.env` and `.htaccess`
+Files starting with a dot are hidden. In File Manager open **Settings** and tick **Show Hidden Files**.
+:::
+
+## Check it worked
+
+You can see `package.json`, `server.js`, and the `.env` and `.htaccess` files in your domain's folder on the server.
+
+## Next
+
+[Connect the website to your Admin Panel](./set-domain-url.md).

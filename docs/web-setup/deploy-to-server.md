@@ -1,143 +1,127 @@
 ---
 sidebar_position: 12
+title: "Put the website on your server"
+sidebar_label: "Deploy to your server"
 ---
 
-# Deploy to the Server
+# Put the website on your server
 
-## Web Automatic Deployment
+**You will:** make your website live on your VPS.
 
-Upload your web code to your server, open the terminal, navigate to your web code directory, and run the **./install.sh** command.
+**You need:** the website files uploaded to your server, your `@@paths.web_env@@` file filled in, Node.js installed on the server, and SSH access.
 
-## Web Manually Deployment
+:::danger VPS only
+Do not do this on shared hosting. It may not support everything the website needs, and we cannot give support if something goes wrong there.
+:::
 
-> **WARNING**
->
-> - Deployment of the Next JS needs a bit of knowledge about `node js` `npm` `pm2` technologies. We have assumed that you are using a `debian` based OS, apt is your package manager. If you are using any other linux distro then apt will be replaced with the respective package manager of the OS
->
-> - We do not recommend deploying on shared hosting as it may not support all Node.js features. If you do not have a VPS server, you can proceed with this method, but we cannot provide support for any issues that arise.
+Choose one way:
 
-Before starting the project deployment, you must upload your project to the server. Project can be upload to the server using [FileZila](https://filezilla-project.org/download.php) or in other ways.
+- **Automatic:** one command. The easiest.
+- **Manual:** step by step. Use it if the automatic way does not work.
 
-### Installing NodeJS
+## Automatic deployment
 
-NodeJS can be installed using NVM by which multi Node version can be controlled easily.
+1. Connect to your server with SSH.
+2. Go to the website folder.
+3. Run:
 
-```bash
-sudo apt install curl
-curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
-nvm install node 20.*
-```
+   ```bash
+   ./install.sh
+   ```
 
-Check if node js is installed correctly using this command:
+## Manual deployment
 
-```bash
-node -v
-```
+These steps use **PM2**, a tool that keeps your website running and restarts it if the server restarts.
 
-> **INFO**
->
-> For more information, use [official documentation](https://nodejs.org/docs/latest/api/)
+### Step 1. Pick a free port
 
-### Installing PM2 Server
-
-By running the following command, PM2 server can be installed globally:
+A **port** is a numbered door on your server. Each website on the server needs its own door. Try 8001. Check whether it is free:
 
 ```bash
-npm install pm2 -g
+sudo lsof -i -P -n | grep 8001
 ```
 
-### Set port
+- **Something is shown:** the port is **taken**. Try another number (8000 to 8004) and check again.
 
-Before set port check available ports with this command:
+  ![Port Occupied](/images/web/port_occupy.png)
 
-```bash
-sudo lsof -i -P -n | grep 8003
-```
+- **Nothing is shown:** the port is **free**. Use it.
 
-![Port Occupied](/images/web/port_occupy.png)
+  ![Available Port](/images/web/available_port.png)
 
-If you get response like this it means this port is occupy with other project so try other port like (8000, 8001, 8002, 8003, 8004 etc)
+### Step 2. Put the port in two files
 
-![Available Port](/images/web/available_port.png)
+Use your free port number in both files.
 
-If you get response like this it means this port is available you can use this port
+1. In `@@paths.web_package_json@@`, find the `start` line and change the number after `NODE_PORT=`:
 
-Now add available port to your `package.json` and `.htaccess` file
+   ```json
+   "start": "NODE_ENV=production NODE_PORT=8001 node server.js"
+   ```
 
-![Package JSON](/images/web/package_json.png)
+   ![Package JSON](/images/web/package_json.png)
 
-![htaccess file](/images/web/htaccess_file.png)
+2. In `@@paths.web_htaccess@@`, change the number in the three lines that contain `127.0.0.1`. Change **only the number** and keep the rest exactly as it is:
 
-### Setup the Project
+   ```text
+   RewriteRule ^index.html http://127.0.0.1:8001/$1 [P]
+   RewriteRule ^index.php http://127.0.0.1:8001/$1 [P]
+   RewriteRule ^/?(.*)$ http://127.0.0.1:8001/$1 [P]
+   ```
 
-> **MANDATORY**
->
-> Make sure you have `node_modules` installed in your directory.
+   ![htaccess file](/images/web/htaccess_file.png)
 
-For installing package run the following command:
+### Step 3. Install and build
+
+In the website folder run these two commands, one after the other. The first installs the pieces the website needs. The second prepares it for the live site and can take several minutes.
 
 ```bash
 npm install
-```
-
-The above command will install all the **node modules** in your directory.
-
-After that, project must be built. For that, run the following command, which will build the production application in the **.next** folder.
-
-```bash
 npm run build
 ```
 
-### Run the PM2 server
-
-Go to the project root and run the following command:
+### Step 4. Install PM2 and start the website
 
 ```bash
+npm install pm2 -g
 pm2 start "npm start" -n "YOUR_PROJECT_NAME"
-```
-
-Check if pm2 process is Running OK:
-
-```bash
 pm2 ls
 ```
 
-When you run pm2 ls you will see, 2 types of output:
+Look at the list `pm2 ls` shows.
 
-1. Error:
-   ![PM2 Error](/images/web/pm2_error.png)
+- **Status shows an error:** run `pm2 logs`, read the last lines, and contact support with a screenshot if you cannot fix it.
 
-   If you are getting errors in the pm2 process, then run pm2 logs and send us the Screenshot of the error, so that we can guide you to resolve your issues.
+  ![PM2 Error](/images/web/pm2_error.png)
 
-2. Success:
-   ![PM2 Success](/images/web/pm2_success.png)
+- **Status shows `online`:** it works.
 
-   If successful, set up a startup script for your operating system to ensure PM2 restarts automatically after a system reboot.
+  ![PM2 Success](/images/web/pm2_success.png)
 
-   ```bash
-   pm2 startup
-   ```
-
-   After setting up PM2 with the startup command, save the current process list:
-
-   ```bash
-   pm2 save
-   ```
-
-   If you want to restart your pm2 process then run:
-
-   ```bash
-   pm2 restart id  # Replace id with your process id
-   ```
-
-   For example here id is 0 in the above screenshot --> `pm2 restart 0`
-
-For deleting the previous project running in the PM2 server, use the following command:
+### Step 5. Keep it running after a restart
 
 ```bash
-pm2 delete "YOUR_PROJECT_NAME"
+pm2 startup
+pm2 save
 ```
 
-> **INFO**
->
-> For more information, use [official documentation](https://pm2.keymetrics.io/docs/usage/quick-start/)
+`pm2 startup` may print a command for you to copy and run. Do that, then run `pm2 save`.
+
+## Useful PM2 commands
+
+| You want to | Run |
+|-------------|-----|
+| See what is running | `pm2 ls` |
+| Restart (use the number from `pm2 ls`) | `pm2 restart 0` |
+| See the website's messages | `pm2 logs` |
+| Stop and remove it | `pm2 delete "YOUR_PROJECT_NAME"` |
+
+More about PM2: [official guide](https://pm2.keymetrics.io/docs/usage/quick-start/).
+
+## Check it worked
+
+Open your website address in a browser. Your marketplace loads.
+
+## Next
+
+Your website is live. Optional extras are in [stage 8](../admin-panel-config/twilio-setup.md). To update the website later, see [Updating later](./update-site.md).

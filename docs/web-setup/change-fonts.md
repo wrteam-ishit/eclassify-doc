@@ -1,68 +1,64 @@
 ---
 sidebar_position: 6
+title: "Change the website font"
+sidebar_label: "Font"
 ---
 
-# How to Change Fonts
+# Change the website font
 
-Follow these steps to change the Google Font in your Next.js web application.
+**You will:** use a different Google Font for all text on your website.
 
-## Step 1: Choose your font
+**You need:** the website files open in a code editor, and the exact name of a font from [Google Fonts](https://fonts.google.com/).
 
-1. Go to [Google Fonts](https://fonts.google.com/) and pick a font
-2. Note the exact font name (e.g., "Inter", "Roboto", "Poppins")
+## Step 1. Choose your font
 
-   :::caution IMPORTANT
-   The font name must match Google Fonts exactly (case-sensitive)
-   :::
+1. Go to [Google Fonts](https://fonts.google.com/) and pick a font.
+2. Note its **exact name**, for example `Inter`, `Roboto` or `Poppins`.
 
-## Step 2: Update the import
-
-In `app/layout.js`, change line 1:
-
-Replace `Manrope` with your font name
-
-```javascript
-import { Inter } from "next/font/google";
-```
-
-## Step 3: Update the font variable name
-
-On line 7, change `const manrope` to match your font:
-
-```javascript
-const inter = Inter({
-```
-
-Use the same name as the import.
-
-## Step 4: Configure font weights
-
-On line 8, update the weight array with the weights you need:
-
-```javascript
-weight: ["300", "400", "500", "600", "700"],
-```
-
-Common options: `["300", "400", "500", "600", "700"]`
-
-:::tip TIP
-Only include weights you'll use. Fewer weights = smaller bundle size.
+:::caution The name must match exactly
+It is case-sensitive. If the font name has spaces, write them with an underscore in the code: **Open Sans** becomes `Open_Sans`.
 :::
 
-## Step 5: Update the className
+## Step 2. Open the layout file
 
-On line 37, change `${manrope.className}` to your new variable:
+Open `@@paths.web_layout@@`. It currently uses the font **Manrope**. You will replace the name **in three places**.
 
-```javascript
-${inter.className}
-```
+## Step 3. Replace the font name
 
-## Step 6: Test your changes
+1. **The import line** at the top. Replace `Manrope` with your font:
 
-1. Save the file
-2. Restart your dev server: `npm run dev`
-3. Check your app to see the new font
+   ```javascript
+   import { Inter } from "next/font/google";
+   ```
 
-:::info NOTE
-Keep `subsets: ["latin"]` and `display: "swap"` as shown in the original configuration.
-:::
+2. **The font setup.** Rename the variable to match your font:
+
+   ```javascript
+   const inter = Inter({
+     subsets: ["latin"],
+     display: "swap",
+     weight: ["300", "400", "500", "600", "700"],
+   });
+   ```
+
+   Keep `subsets` and `display` as they are. In `weight`, list only the weights you will use. Fewer weights make the website load faster.
+
+3. **The class name** further down. Replace `${manrope.className}` with yours:
+
+   ```javascript
+   ${inter.className}
+   ```
+
+## Step 4. Test it
+
+1. Save the file.
+2. Restart the website on your computer or server (see [Test the website on your computer](./run-app.md)).
+3. Open the website and check the new font.
+
+## Check it worked
+
+Text across the website shows your new font.
+
+## Next
+
+[Brand your website in the Admin Panel](./web-settings.md).

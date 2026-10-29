@@ -1,13 +1,43 @@
 ---
-sidebar_position: 8
+sidebar_position: 7
+title: "Brand your website in the Admin Panel"
+sidebar_label: "Brand it in the Admin Panel"
 ---
 
-# How to Set Logo, Theme Color, Footer Logo, Footer Description, Google Place API Key etc
+# Brand your website in the Admin Panel
 
-Go to Admin Panel → Settings → Web Settings.
+**You will:** set your logo, colour and footer text for the website.
 
-![All Web Details](/images/web/all_web_details.png)
+**You need:** your Admin Panel login, and your logo files.
 
-Set the API key by going to Admin Panel → Settings → Settings.
+Most of the website's look is set in the **Admin Panel**, not in files.
 
-![Set place api key](/images/web/set_place_api_key.png)
+## Steps
+
+1. Log in to your Admin Panel.
+2. Go to **Settings**, then **Web Settings**.
+
+![Web settings](/images/web/all_web_details.png)
+
+3. Set what you want:
+
+   | Group | What you can set |
+   |-------|------------------|
+   | **Design and branding** | Primary colour, logo and favicon, footer logo, footer description, Google Map iframe link |
+   | **SEO and analytics** | Page title, description and keywords, Google Analytics ID |
+   | **Ads** | Google AdSense (see [Google AdSense](./add-adsense.md)) |
+   | **App download banners** | Show or hide "get the app" banners, with your Play Store and App Store links |
+
+4. Click **Save**.
+
+:::note Title and description
+The website title, description and keywords can also be set in the `@@paths.web_env@@` file ([Set your website title and description](./change-app-name.md)).
+:::
+
+## Check it worked
+
+Reload your website. Your logo, colour and footer text appear.
+
+## Next
+
+[Set up your sitemap](./setup-sitemap.md).

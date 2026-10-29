@@ -1,11 +1,29 @@
 ---
-sidebar_position: 9
+sidebar_position: 8
+title: "Set up your sitemap"
+sidebar_label: "Sitemap"
 ---
 
-# How to Setup Sitemap
+# Set up your sitemap
 
-1. **Configure Web URL**: Add your web domain or subdomain URL in the `.env` file. This is essential for generating correct links within the sitemap.
+**You will:** make sure search engines can find all your pages.
 
-   ![Web URL](/images/web/web_url.png)
+**You need:** your website address set in `@@paths.web_env@@`.
 
-2. **Automatic Generation**: The sitemap is automatically generated at **build time**. Additionally, it is configured to be automatically updated **weekly** to ensure that new content and listings are reflected.
+A **sitemap** is a list of all your pages that you give to Google, so it can find your ads and listings.
+
+## What to do
+
+1. Make sure `NEXT_PUBLIC_WEB_URL` in `@@paths.web_env@@` is your correct website address. You set it in [Connect the website to your Admin Panel](./set-domain-url.md).
+
+   ![Website URL](/images/web/web_url.png)
+
+2. That is all. The sitemap is made **automatically** when the website is built, and it refreshes **every week**, so new listings are included.
+
+## Check it worked
+
+After the website is live, open `https://yourdomain.com/sitemap.xml` in a browser. You see a list of addresses.
+
+## Next
+
+Optional: [Google Maps on your website](./get-place-api-key.md) and [Google AdSense](./add-adsense.md). Otherwise, [test the website](./run-app.md).

@@ -12,12 +12,12 @@ sidebar_label: "Add Firebase keys"
 
 ## Step 1. Open the `.env` file
 
-The `.env` file is in the main folder of your website. It starts with a dot, which makes computers **hide** it.
+The `@@paths.web_env@@` file is in the main folder of your website. It starts with a dot, which makes computers **hide** it.
 
 - **In File Manager:** open **Settings** and tick **Show Hidden Files**.
 - **In an editor** such as VS Code: it shows normally.
 
-Open `.env` for editing.
+Open `@@paths.web_env@@` for editing.
 
 ## Step 2. Paste the Firebase values
 
@@ -43,7 +43,7 @@ Save the file.
 
 ## Step 3. Paste the same values in the notification file
 
-Open the file `public/firebase-messaging-sw.js` (the `public` folder, then this file). Near the top, find `firebaseConfig` and paste your values:
+Open the file `@@paths.web_sw@@` (the `public` folder, then this file). Near the top, find `firebaseConfig` and paste your values:
 
 ```js
 const firebaseConfig = {

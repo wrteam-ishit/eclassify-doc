@@ -35,4 +35,4 @@ When your website is running, the map and location search load without errors. I
 
 ## Next
 
-Set the website's look and settings: [Website settings](./web-settings.md).
+Optional: [Google AdSense](./add-adsense.md). Otherwise, [test the website](./run-app.md).

@@ -1,10 +1,18 @@
 ---
 sidebar_position: 10
+title: "Show ads with Google AdSense (optional)"
+sidebar_label: "Ads: AdSense (optional)"
 ---
 
-# Google AdSense Setup
+# Show ads with Google AdSense (optional)
 
-Integrating Google AdSense allows you to monetize your web platform. This guide explains how to configure AdSense dynamically using your Admin Panel. Our Next.js frontend fetches AdSense configurations dynamically, meaning changes in the Admin Panel reflect automatically without requiring a site rebuild for configuration changes.
+**You will:** show Google ads on your website and earn from them.
+
+**You need:** a Google AdSense account, your website live, and your Admin Panel login.
+
+:::info Optional
+Skip this if you do not want ads on the website. Changes you make in the Admin Panel later (turning ads on or off, changing IDs) take effect without rebuilding the website.
+:::
 
 ## 1. Google AdSense Account Configuration
 
@@ -14,7 +22,7 @@ Integrating Google AdSense allows you to monetize your web platform. This guide 
     - When adding a site into AdSense, it will show an option to use a script and will provide an `ads.txt` file.
     - Download this `ads.txt` file.
     - To prevent unauthorized ad inventory sales, Google requires this `ads.txt` file on your server.
-    - Navigate to the **web code** directory of your project and place the `ads.txt` file inside the `public` folder.
+    - Navigate to the **web code** directory of your project and place the `ads.txt` file inside the `public` folder (`@@paths.web_ads_txt@@`).
     - *Note: A rebuild of the web app is required when the `ads.txt` file is added to the public folder.* After deploying, verify it is accessible at `yourdomain.com/ads.txt`.
 4.  **Retrieve Publisher ID**: Navigate to **Account** > **Settings** > **Account information** in your AdSense dashboard to find your **Publisher ID**.
 
@@ -69,3 +77,7 @@ A rebuild and redeploy of the web app is **only required** after adding the `ads
 :::tip Verification
 Always check the **Verification** status in your Google AdSense dashboard. It may take a few days for Google to review and approve your site before ads begin to appear.
 :::
+
+## Next
+
+[Test the website](./run-app.md).
