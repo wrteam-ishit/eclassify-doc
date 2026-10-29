@@ -105,3 +105,12 @@ div.collapsibleContent_i85q {
   text-align: right;
   font-size: 0.85rem;
 }
+
+/* Install-service banner placed above a page heading */
+.install-banner-top {
+  margin-bottom: 2.5rem;
+}
+
+.install-banner-top [class*="bannerContainer"] {
+  margin-top: 0;
+}
