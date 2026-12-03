@@ -10,6 +10,7 @@ Welcome to the eClassify ChangeLog! This section documents all the important cha
 
 | Product Version | Flutter Version | Kotlin Version | AGP Version | distributionUrl (Gradle) | JDK Version |
 |----------------|----------------|---------------|-------------|--------------------------|-------------|
+| 3.3.0         | 3.47.5         | 2.3.21        | 8.11.1      | 9.5.1                    | 22          |
 | 3.2.0         | 3.47.5         | 2.3.21        | 8.11.1      | 9.5.1                    | 22          |
 | 3.1.0         | 3.44.5         | 2.3.21        | 8.11.1      | 9.5.1                    | 22          |
 | 3.0.0          | 3.44.5         | 2.3.21        | 8.11.1      | 9.5.1                    | 22          |
@@ -19,6 +20,35 @@ Welcome to the eClassify ChangeLog! This section documents all the important cha
 ## Version History
 
 <details open>
+<summary>Version 3.3.0 (Updated on 02 December 2026)</summary>
+
+#### New Features
+
+- Dependent custom fields: child fields show after a parent pick, in post and edit ad.
+- Smart filters with live counts and dependent filters.
+
+#### Improvements
+
+- UI polish in category chips and ad cards. (Web)
+- Improved iOS in-app purchase (IAP) receipt verification. (Backend)
+
+#### Security
+
+- Stronger protection for user sessions and data. (App)
+- Next.js upgraded to 16.4.6, plus security fixes. (Web)
+
+#### Updates
+
+- Updated Composer packages with the latest security improvements. (Backend)
+- Added support for PHP 8.5. (Backend)
+
+#### Bug Fixes
+
+- Fixed various bugs and made general improvements for better performance and stability.
+
+</details>
+
+<details>
 <summary>Version 3.2.0 (Updated on 28 October 2026)</summary>
 
 #### Add-ons (purchased separately)
