@@ -17,7 +17,7 @@ sidebar_label: "Sign in: Google"
 3. Click **Google**.
 4. Switch **Enable** on, choose a support email, and click **Save**.
 
-![Google Sign In](/images/app/googleSignIn.png)
+<Shot id="firebase-auth-02-google" alt="Firebase Google sign-in switched on" desc="Firebase console, Authentication, Sign-in method, Google with Enable switched on and a support email chosen. Blur the email." size="1200x700" />
 
 ## Android and iPhone extras come later
 

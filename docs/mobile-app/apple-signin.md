@@ -20,7 +20,7 @@ Skip this page if you are not publishing an iPhone app.
 2. Open **Authentication**, then the **Sign-in method** tab.
 3. Click **Apple**, switch **Enable** on and click **Save**.
 
-   ![Apple Sign In](/images/app/apple1.png)
+   <Shot id="firebase-auth-03-apple" alt="Firebase Apple sign-in switched on" desc="Firebase console, Authentication, Sign-in method, Apple with Enable switched on." size="1200x700" />
 
 ## Nothing to add in Xcode
 

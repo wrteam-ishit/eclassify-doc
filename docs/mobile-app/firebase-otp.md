@@ -37,11 +37,11 @@ Firebase's free plan (**Spark**) cannot send phone codes. **Blaze** is pay-as-yo
 1. Open **Authentication**, then the **Sign-in method** tab.
 2. Click **Phone**, switch **Enable** on and click **Save**.
 
-   ![Phone Auth](/images/app/phone1.png)
+   <Shot id="firebase-auth-04-phone" alt="Firebase Phone sign-in switched on" desc="Firebase console, Authentication, Sign-in method, Phone with Enable switched on." size="1200x700" />
 
 3. Open **Settings** in Authentication, then **SMS region policy**. Under **Allow**, add every country your customers are in.
 
-   ![SMS Region Policy](/images/app/phone2.png)
+   <Shot id="firebase-auth-05-sms-region" alt="Firebase SMS region policy with allowed countries" desc="Firebase console, Authentication, Settings, SMS region policy, Allow selected with example countries added." size="1200x700" />
 
 ## Android and iPhone extras come later
 

@@ -19,7 +19,7 @@ Turn on only the sign-in methods you want your customers to use. This page, and 
 3. Click **Email/Password**.
 4. Switch **Enable** on and click **Save**.
 
-![Email Password Auth](/images/app/emailPasswordAuth.png)
+<Shot id="firebase-auth-01-email" alt="Firebase Email/Password sign-in switched on" desc="Firebase console, Authentication, Sign-in method, Email/Password with Enable switched on and Save highlighted." size="1200x700" />
 
 ## Check it worked
 
