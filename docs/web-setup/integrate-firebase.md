@@ -22,11 +22,11 @@ Creating the Firebase project itself is already done. This page covers only what
 2. Click the **gear icon** next to **Project Overview**, then **Project settings**.
 3. On the **General** tab scroll to **Your apps** and click **Add app**, then choose the **web** icon (it looks like `</>`).
 
-   ![Add web app](/images/web/addWeb.png)
+   <Shot id="firebase-web-03-add-app" alt="Firebase project settings with Add app and the web icon" desc="Firebase console, Project settings, General tab, Your apps, with Add app clicked and the web (</>) icon highlighted." size="1200x700" />
 
 4. Type a nickname for the app, for example `eClassify Web`, and click **Register app**.
 
-   ![Register web app](/images/web/addWeb2.png)
+   <Shot id="firebase-web-04-register" alt="Firebase register web app screen with a nickname" desc="Firebase console, register web app screen with the nickname eClassify Web typed and Register app highlighted." size="1200x700" />
 
 5. Click **Continue to console**. You do not need to copy the code Firebase shows on this screen.
 
@@ -57,7 +57,7 @@ Firebase only allows sign-in (Google, phone) from addresses you approve.
 3. Type your website address **without** `http://`, `https://` or `www.`. For example: `yourdomain.com`.
 4. Click **Add**.
 
-![Authorized domains](/images/web/firebase-configuration.png)
+<Shot id="firebase-web-05-authorized-domains" alt="Firebase Authorized domains with Add domain" desc="Firebase console, Authentication, Settings, Authorized domains, with Add domain highlighted and an example domain listed." size="1200x700" />
 
 ## Step 4. Copy the web push key
 
