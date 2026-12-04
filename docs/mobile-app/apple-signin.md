@@ -8,7 +8,7 @@ sidebar_label: "Sign in: Apple"
 
 **You will:** switch on "Sign in with Apple" for your iPhone app.
 
-**You need:** your Firebase project, an **Apple Developer account**, and a **Mac with Xcode**.
+**You need:** your Firebase project. To use it in the app you also need an **Apple Developer account** and a **Mac with Xcode**.
 
 :::info Only for iPhone
 Skip this page if you are not publishing an iPhone app.
@@ -22,9 +22,9 @@ Skip this page if you are not publishing an iPhone app.
 
    ![Apple Sign In](/images/app/apple1.png)
 
-## Xcode settings come later
+## Nothing to add in Xcode
 
-Apple sign-in also needs two settings in **Xcode**. They need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.md). Nothing more to do now.
+Sign In with Apple is already switched on in the iPhone project we ship. In stage 5 you only choose your own Apple team: [Connect your app to Firebase](./add-firebase-files.md). Nothing more to do now.
 
 ## Check it worked
 

@@ -23,7 +23,8 @@ Apple only lets you build iPhone apps on a Mac.
 - [ ] **Notifications** are set up for iPhone ([the Apple key in Firebase](./add-firebase-files.md#for-notifications)).
 - [ ] **AdMob:** your own iOS App ID is in `@@paths.info_plist@@`, not a test one.
 - [ ] **Google Maps:** if you chose Google, your iOS key is set ([Google Maps keys](./google-map.md)).
-- [ ] **Sign in with Apple** is switched on if you offer other social sign-ins ([Apple sign-in](./apple-signin.md)).
+- [ ] **Sign in with Apple** is enabled in Firebase if you offer other social sign-ins ([Apple sign-in](./apple-signin.md)).
+- [ ] **Associated Domains** shows your own website, not our demo address ([Deep links](./deep-link.md)).
 
 ## Step 1. Check signing in Xcode
 

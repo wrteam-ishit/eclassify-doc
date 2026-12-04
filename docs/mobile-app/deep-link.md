@@ -93,9 +93,13 @@ The file must be on the **root** of your domain and open over https. Open the ad
 
 ### iPhone: Universal Links
 
-1. In Xcode go to **Runner**, then **Signing & Capabilities**, then **Associated Domains**. Add `applinks:yourdomain.com`.
+1. **Associated Domains** is already switched on in the iPhone project we ship, but it holds **our demo address**. Open `@@paths.ios_entitlements@@` (or in Xcode: **Runner**, **Signing & Capabilities**, **Associated Domains**) and replace it with yours:
 
-   <Shot id="app-deeplink-05-xcode-associated-domains" alt="Xcode Associated Domains" desc="Xcode, Runner, Signing and Capabilities, Associated Domains with applinks:yourdomain.com added." size="1200x700" />
+   ```text
+   applinks:yourdomain.com
+   ```
+
+   <Shot id="app-deeplink-05-xcode-associated-domains" alt="Xcode Associated Domains with your own domain" desc="Xcode, Runner, Signing and Capabilities, Associated Domains showing applinks:yourdomain.com in place of the demo domain." size="1200x700" />
 
 2. Create a file named `apple-app-site-association` and upload it to **one** of these places:
    - `https://yourdomain.com/.well-known/apple-app-site-association`

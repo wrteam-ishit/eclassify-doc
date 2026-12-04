@@ -127,9 +127,11 @@ Skip this step if you are not publishing an iPhone app.
 
 ### For Apple sign-in
 
-In Xcode open **Signing & Capabilities**, click **+ Capability**, add **Sign In with Apple**, and choose your team.
+:::info Already done for you
+**Sign In with Apple** is already switched on in the iPhone project we ship.
+:::
 
-<Shot id="app-firebase-02-apple-capability" alt="Xcode Signing and Capabilities with Sign In With Apple added" desc="Xcode, Runner target, Signing & Capabilities, with the Sign In With Apple capability added and a team selected." size="1200x700" />
+Just make sure **your own team** is selected: open the project in **Xcode**, select **Runner**, then **Signing & Capabilities**, and choose your team.
 
 ### For notifications
 
