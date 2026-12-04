@@ -133,7 +133,35 @@ In Xcode open **Signing & Capabilities**, click **+ Capability**, add **Sign In 
 
 ### For notifications
 
-If you skipped it in stage 3, do [the iPhone notification settings](./notification-fcm.md) now.
+iPhone notifications need a key from Apple, added to Firebase. You need an **Apple Developer account**.
+
+:::info Already done for you
+**Push Notifications** and **Background Modes** (remote notifications and background fetch) are already switched on in the iPhone project we ship. There is nothing to enable in Xcode.
+:::
+
+**1. Check your App ID**
+
+In the [Apple Developer portal](https://developer.apple.com/account/) open **Certificates, Identifiers & Profiles**, then **Identifiers**. Open the App ID that matches your bundle ID and make sure **Push Notifications** is ticked. If your App ID is not listed yet, first choose your team in Xcode under **Signing & Capabilities**.
+
+**2. Create the key**
+
+1. Open **Keys** and click **+**.
+2. Give the key a name, tick **Apple Push Notifications service (APNs)**, then click **Continue** and **Register**.
+3. **Download** the `.p8` file, and note the **Key ID**. Your **Team ID** is shown in your account's membership details.
+
+:::caution Apple lets you download the key only once
+Save the `.p8` file somewhere safe as soon as you download it.
+:::
+
+<Shot id="app-apns-01-create-key" alt="Apple Developer portal creating a key with Apple Push Notifications service ticked" desc="Apple Developer portal, Keys, new key screen with a name typed and Apple Push Notifications service (APNs) ticked." size="1200x700" />
+
+**3. Add the key to Firebase**
+
+1. In the Firebase console open **Project settings**, then **Cloud Messaging**.
+2. Under **Apple app configuration** choose your iPhone app.
+3. Under **APNs Authentication Key** click **Upload**, choose the `.p8` file, and type the **Key ID** and **Team ID**.
+
+<Shot id="app-apns-02-upload-key" alt="Firebase Cloud Messaging with the APNs authentication key upload" desc="Firebase Project settings, Cloud Messaging, Apple app configuration, APNs Authentication Key upload dialog. Blur Key ID and Team ID." size="1200x700" />
 
 ## Check it worked
 
