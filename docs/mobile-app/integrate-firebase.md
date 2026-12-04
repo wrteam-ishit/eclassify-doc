@@ -20,18 +20,24 @@ Firebase is Google's service that eClassify uses for:
 
 You need a Firebase project even if you send phone codes another way, because notifications and the other sign-in methods depend on it.
 
-## Create the project
+## Step 1. Open the Firebase console
 
-<ExtLink k="firebase">Open the Firebase setup guide</ExtLink> in a new tab and follow **only** the section **Create a Firebase Project**:
+Go to [console.firebase.google.com](https://console.firebase.google.com/) and sign in with your Google account.
 
-1. In the Firebase console click **Create a Project**.
-2. Enter your project name and continue through the screens.
-3. Wait for the setup to finish.
+## Step 2. Create the project
+
+1. Click **Create a project** (it may say **Create a new Firebase project**).
+2. Type a name for your project, for example your marketplace name, and click **Continue**.
+3. Firebase may offer extras such as Google Analytics. You can keep the suggested choices. Click **Continue** until you reach the last screen.
+4. Click **Create project** and wait until it is ready.
+5. Click **Continue** to open your project.
+
+<Shot id="firebase-project-02-create" alt="Firebase console create project screen with a project name typed in" desc="Firebase console, first screen of creating a project, with an example project name typed and the Continue button highlighted." size="1200x700" />
 
 <Shot id="firebase-project-01-overview" alt="Firebase console project overview of a new project" desc="Firebase console, project home page of a newly created project. Show the project name. Blur the project id." size="1200x700" />
 
-:::caution Stop after creating the project
-Do **not** connect your app to Firebase yet. The files that connect it record which features are switched on, so you create them **once**, in stage 5, after everything here is switched on.
+:::caution Do not connect your app yet
+Firebase may invite you to add an app. Skip that for now. The files that connect your app record which features are switched on, so you create them **once**, in stage 5, after everything here is switched on.
 :::
 
 :::note One project for everything

@@ -14,16 +14,50 @@ sidebar_label: "Connect to Firebase"
 The Firebase files record which sign-in methods are on. Because you switched them on first, you create the files once and they are already up to date.
 :::
 
-## Step 1. Connect the app
+## Step 1. Install the Firebase tools
 
-<ExtLink k="firebase">Open the Firebase setup guide</ExtLink> and follow these sections, using the **same Firebase project** you created in stage 3:
+Run these in the **Terminal** tab of Android Studio.
 
-1. Install the **Firebase CLI**.
-2. **Create a Firebase App for Flutter**.
-3. **Log in to Firebase** from the terminal.
-4. Run the **Firebase initialization commands**.
+1. Install the **Firebase CLI** by following [Google's install page](https://firebase.google.com/docs/cli). If you already have Node.js, this one command does it:
 
-## Step 2. Check the two files
+   ```bash
+   npm install -g firebase-tools
+   ```
+
+2. Install the **FlutterFire** tool:
+
+   ```bash
+   dart pub global activate flutterfire_cli
+   ```
+
+:::note "Command not found" later?
+When the FlutterFire install finishes, it may warn that a folder is not on your PATH. Add the folder it names to your PATH, then close and reopen the terminal.
+:::
+
+## Step 2. Sign in to Firebase
+
+```bash
+firebase login
+```
+
+Your browser opens. Sign in with the **same Google account** you used to create the project.
+
+## Step 3. Connect the app
+
+1. Make sure the terminal is in your app project folder, then run:
+
+   ```bash
+   flutterfire configure
+   ```
+
+2. Choose the Firebase project you created in stage 3. Use the arrow keys and press **Enter**.
+3. When asked for platforms, keep **android** and **ios** selected. The website is connected separately, so you do not need **web** here.
+4. Check that the package name and bundle ID it shows are yours.
+5. If it asks to overwrite existing Firebase files, answer **yes**.
+
+<Shot id="app-firebase-03-configure" alt="Terminal running flutterfire configure with the project and platforms chosen" desc="Terminal during flutterfire configure showing the project selected and android and ios ticked. Blur project ids." size="1200x700" />
+
+## Step 4. Check the two files
 
 | File | For | You should find it here |
 |------|-----|-------------------------|
@@ -32,36 +66,80 @@ The Firebase files record which sign-in methods are on. Because you switched the
 
 <Shot id="app-firebase-01-files" alt="Project folder tree with both Firebase files in place" desc="The project folder tree with google-services.json inside android/app and GoogleService-Info.plist inside ios/Runner, both highlighted." size="1200x700" />
 
-## Step 3. Android: add your SHA keys
+## Step 5. Android: add your SHA keys
 
 Google sign-in and phone codes need your app's **SHA1** and **SHA256** fingerprints.
 
-<ExtLink k="firebase-sha-keys">Follow the SHA keys section</ExtLink> for the **Debug build**. You add the release keys later, when you [build the app for the store](./generate-release-version.md).
+1. In the terminal, from your project folder, run:
 
-## Step 4. Refresh the files
+   **Mac or Linux:**
 
-Adding SHA keys changes what is inside the Firebase files. Run the initialization command from Step 1 again, **or** download the files from the Firebase console (**Project settings**, **Your apps**) and replace the ones in your project.
+   ```bash
+   cd android
+   ./gradlew signingReport
+   ```
+
+   **Windows:**
+
+   ```bash
+   cd android
+   gradlew signingReport
+   ```
+
+2. In the output, find the **debug** section and copy the **SHA1** and **SHA-256** lines.
+3. Go back to your project folder:
+
+   ```bash
+   cd ..
+   ```
+
+4. In the Firebase console open **Project settings**, then the **General** tab. Under **Your apps** choose your Android app, click **Add fingerprint**, and add each key.
+
+These are your **test** keys. You add the release keys later, when you [build the app for the store](./generate-release-version.md).
+
+## Step 6. Refresh the files
+
+Adding SHA keys changes what is inside the Firebase files. Run this again and answer the same way:
+
+```bash
+flutterfire configure
+```
 
 :::important The one rule to remember
-Whenever you **change a sign-in method** or **add a SHA key** in Firebase, refresh these two files before you build the app again.
+Whenever you **change a sign-in method** or **add a SHA key** in Firebase, run `flutterfire configure` again before you build the app.
 :::
 
-## Step 5. iPhone settings
+## Step 7. iPhone settings
 
 :::info Only for iPhone
 Skip this step if you are not publishing an iPhone app.
 :::
 
-- **Google or phone sign-in:** add the URL schemes. <ExtLink k="firebase-ios-auth">Follow the iOS authentication section</ExtLink>.
-- **Apple sign-in:** in **Xcode**, open **Signing & Capabilities**, click **+ Capability**, add **Sign In with Apple**, and choose your team.
+### For Google or phone sign-in: URL schemes
 
-  <Shot id="app-firebase-02-apple-capability" alt="Xcode Signing and Capabilities with Sign In With Apple added" desc="Xcode, Runner target, Signing & Capabilities, with the Sign In With Apple capability added and a team selected." size="1200x700" />
+1. Open the project's `ios` folder in **Xcode**, select your target, then the **Info** tab, and open **URL Types**.
+2. Open `@@paths.google_service_info_plist@@` and copy the value of **REVERSED_CLIENT_ID**.
+3. In Xcode click **+** under URL Types and paste it into **URL Schemes**.
+4. In the Firebase console open **Project settings**, choose your **Apple app**, and copy the **Encoded App ID**.
+5. In Xcode click **+** again and paste it into a second **URL Schemes** field.
 
-- **Notifications:** if you skipped it in stage 3, do [the iPhone notification settings](./notification-fcm.md) now.
+<Shot id="app-firebase-04-url-schemes" alt="Xcode Info tab with two URL schemes added" desc="Xcode, target, Info tab, URL Types expanded showing the reversed client id and the encoded app id schemes. Blur the values." size="1200x700" />
+
+### For Apple sign-in
+
+In Xcode open **Signing & Capabilities**, click **+ Capability**, add **Sign In with Apple**, and choose your team.
+
+<Shot id="app-firebase-02-apple-capability" alt="Xcode Signing and Capabilities with Sign In With Apple added" desc="Xcode, Runner target, Signing & Capabilities, with the Sign In With Apple capability added and a team selected." size="1200x700" />
+
+### For notifications
+
+If you skipped it in stage 3, do [the iPhone notification settings](./notification-fcm.md) now.
 
 ## Check it worked
 
 Both files are in the folders above, and the package name in `google-services.json` and the bundle ID in `GoogleService-Info.plist` match what you set in [Set your package name](./change-package-name.md).
+
+More background: <ExtLink k="firebase">our shared Firebase guide</ExtLink>.
 
 ## Next
 

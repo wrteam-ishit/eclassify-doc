@@ -85,7 +85,7 @@ Google sign-in, phone codes and notifications on Android only work if Firebase k
 2. Copy the **SHA1** and **SHA256** lines.
 3. Add them in Firebase: <ExtLink k="firebase-sha-keys">follow the SHA keys steps</ExtLink>.
 
-4. **Refresh `google-services.json`** after adding the keys (see [Connect your app to Firebase](./add-firebase-files.md), Step 4), then build.
+4. **Run `flutterfire configure` again** after adding the keys (see [Connect your app to Firebase](./add-firebase-files.md), Step 6), then build.
 
 :::note If you use Play App Signing
 Google Play can re-sign your app with its own key. After your first upload, open **Play Console, Setup, App signing** and also add the SHA1 and SHA256 shown there to Firebase.
