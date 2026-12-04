@@ -39,9 +39,18 @@ Firebase's free plan (**Spark**) cannot send phone codes. **Blaze** is pay-as-yo
 
    <Shot id="firebase-auth-04-phone" alt="Firebase Phone sign-in switched on" desc="Firebase console, Authentication, Sign-in method, Phone with Enable switched on." size="1200x700" />
 
-3. Open **Settings** in Authentication, then **SMS region policy**. Under **Allow**, add every country your customers are in.
+3. Open **Settings** in Authentication, then **SMS region policy**. Choose one:
 
-   <Shot id="firebase-auth-05-sms-region" alt="Firebase SMS region policy with allowed countries" desc="Firebase console, Authentication, Settings, SMS region policy, Allow selected with example countries added." size="1200x700" />
+   | Option | What to do | Result |
+   |--------|-----------|--------|
+   | **Only some countries** (recommended) | Select **Allow** and add every country your customers are in | Codes are sent only to those countries |
+   | **All countries** | Select **Deny** and add **no** countries | Nothing is blocked, so codes are sent to every country |
+
+   :::caution All countries can cost more
+   On the Blaze plan you pay for SMS messages. Leaving every country open makes it easier for abusers to trigger large numbers of codes. Allow only the countries you serve if you can.
+   :::
+
+   <Shot id="firebase-auth-05-sms-region" alt="Firebase SMS region policy with allowed countries" desc="Firebase console, Authentication, Settings, SMS region policy, showing the Allow and Deny choices, with Allow selected and example countries added." size="1200x700" />
 
 ## Android and iPhone extras come later
 
@@ -49,7 +58,7 @@ Phone sign-in also needs your app's **SHA keys** (Android) and a **URL scheme** 
 
 ## Check it worked
 
-**Phone** shows as **Enabled**, and your countries are listed under SMS region policy. You can test a real code once your app is running (stage 5).
+**Phone** shows as **Enabled**, and your SMS region policy is set the way you chose. You can test a real code once your app is running (stage 5).
 
 ## Next
 
