@@ -6,9 +6,9 @@ sidebar_label: "Turn on notifications"
 
 # Turn on push notifications
 
-**You will:** give your Admin Panel the key it needs to send push notifications to your app.
+**You will:** connect your Admin Panel to Firebase so it can send notifications, and prepare your iPhone app to receive them.
 
-**You need:** your Firebase project from the last page, and your Admin Panel login.
+**You need:** your Firebase project from the last page, and your Admin Panel login. For iPhone you also need a **Mac with Xcode** and an **Apple Developer account**.
 
 Notifications let you message your customers (for example "someone replied to your ad"). The Admin Panel sends them through Firebase.
 
@@ -39,27 +39,34 @@ This file lets anyone send notifications as you. Do not share it, post it online
 
 ![Notification settings in the Admin Panel](/images/app/fcm4.png)
 
-## Step 4. Add your SHA keys (Android)
+## Step 4. Android
 
-Android needs two security fingerprints, called **SHA1** and **SHA256**, added to Firebase for notifications to work on your Android app.
+There is nothing to code. Everything Android needs for notifications is already in the app. You only add your `google-services.json` file, which you do in stage 5: [Add your Firebase files](./add-firebase-files.md).
 
-<ExtLink k="firebase-sha-keys">Follow the SHA keys steps</ExtLink> in the shared Firebase guide, then come back.
-
-:::note You can do this later
-You get your SHA keys when you build the app. If you do not have them yet, finish this page and add them at stage 5 or 6. Do not skip it, or Android notifications will not work.
-:::
-
-## Step 5. Set up iPhone notifications
-
-iPhone needs a few extra settings before it can receive notifications. <ExtLink k="firebase">Follow the iOS notification settings in the shared Firebase guide</ExtLink>, then come back.
+## Step 5. iPhone
 
 :::info Only for iPhone
-Skip this step if you are not publishing an iPhone app.
+Skip this step if you are not publishing an iPhone app. These steps need the app project on your Mac. If you have not opened it yet, finish [Install Flutter and Java](./setup-jdk.mdx) first, or come back here during stage 5.
 :::
+
+iPhone needs a few extra settings, and they are the same for every app we make. <ExtLink k="notifications">Open the notifications guide</ExtLink> and follow its **iOS** section. In short, you will:
+
+1. In **Xcode**, switch on **Push Notifications**, and under **Background Modes** switch on **Remote notifications** and **Background fetch**.
+2. In the **Apple Developer** portal, switch on push notifications for your app and create an **APNs key** (a `.p8` file). A certificate (`.p12`) also works, but the key is recommended.
+3. In **Firebase**, open **Project settings**, then **Cloud Messaging**, and upload the key under **Apple app configuration** with its **Key ID** and your **Team ID**.
+
+:::caution Apple lets you download the key only once
+Save the `.p8` file somewhere safe as soon as you download it.
+:::
+
+Then come back to this page.
 
 ## Check it worked
 
-The Notification Settings page in the Admin Panel shows your saved Project ID. You can send a test notification once your app is running (stage 5). Background reading: <ExtLink k="notifications">the shared notifications guide</ExtLink>.
+- The Notification Settings page in the Admin Panel shows your saved Project ID.
+- For iPhone, Firebase shows your APNs key under **Apple app configuration**.
+
+You can send a test notification once your app is running (stage 5).
 
 ## Next
 
