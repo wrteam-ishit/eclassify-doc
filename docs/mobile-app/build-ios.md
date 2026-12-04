@@ -57,6 +57,7 @@ Your build appears in **App Store Connect**, under your app, after a few minutes
 
 ## If something goes wrong
 
+- **Error mentions iCloud or an iCloud container:** eClassify does not use iCloud. In Xcode open **Runner**, **Signing & Capabilities**, and delete the **iCloud** capability with its trash icon.
 - Check your certificates and profiles are valid in your Apple Developer account.
 - Check the **Bundle Identifier** in Xcode matches your app in App Store Connect.
 - If signing fails, in Xcode tick **Automatically manage signing** and choose your team again.
