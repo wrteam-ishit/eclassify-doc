@@ -46,7 +46,6 @@ The steps to create a Firebase project and add an Android and an iPhone app are 
 2. Add an **Android app** using your package name.
 3. Add an **iOS app** using your bundle ID.
 4. Download the two configuration files Firebase gives you.
-5. Do the extra iOS notification settings.
 
 :::note Building the website too?
 The website is added to the same project on the last page of this stage. Do not add it now.

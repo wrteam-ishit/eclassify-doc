@@ -49,6 +49,14 @@ Android needs two security fingerprints, called **SHA1** and **SHA256**, added t
 You get your SHA keys when you build the app. If you do not have them yet, finish this page and add them at stage 5 or 6. Do not skip it, or Android notifications will not work.
 :::
 
+## Step 5. Set up iPhone notifications
+
+iPhone needs a few extra settings before it can receive notifications. <ExtLink k="firebase">Follow the iOS notification settings in the shared Firebase guide</ExtLink>, then come back.
+
+:::info Only for iPhone
+Skip this step if you are not publishing an iPhone app.
+:::
+
 ## Check it worked
 
 The Notification Settings page in the Admin Panel shows your saved Project ID. You can send a test notification once your app is running (stage 5). Background reading: <ExtLink k="notifications">the shared notifications guide</ExtLink>.
