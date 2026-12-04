@@ -22,21 +22,13 @@ Skip this page if you are not publishing an iPhone app.
 
    ![Apple Sign In](/images/app/apple1.png)
 
-4. In **Xcode**, open your project's **Signing & Capabilities** tab. Click **+ Capability**, add **Sign In with Apple**, and choose your team under **Signing**.
+## Xcode settings come later
 
-   ![Apple Sign In Xcode](/images/app/apple2.png)
-
-5. Xcode now creates and sets up your App ID in the **Certificates, Identifiers & Profiles** section of the Apple Developer website. You do not need to do anything there.
-
-## iPhone: URL scheme
-
-:::important Do not skip this
-<ExtLink k="firebase-ios-auth">Follow the iOS authentication steps</ExtLink> to set up the URL scheme.
-:::
+Apple sign-in also needs two settings in **Xcode**. They need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.md). Nothing more to do now.
 
 ## Check it worked
 
-**Apple** shows as **Enabled** in the Sign-in method list, and Xcode shows **Sign In with Apple** under Capabilities.
+**Apple** shows as **Enabled** in the Sign-in method list.
 
 ## Next
 

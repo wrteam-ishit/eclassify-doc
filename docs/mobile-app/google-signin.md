@@ -19,17 +19,9 @@ sidebar_label: "Sign in: Google"
 
 ![Google Sign In](/images/app/googleSignIn.png)
 
-## Android: add your SHA keys
+## Android and iPhone extras come later
 
-:::important Do not skip this
-Google sign-in will not work on Android until your **SHA1** and **SHA256** keys are added in Firebase. <ExtLink k="firebase-sha-keys">Follow the SHA keys steps</ExtLink>. If you already did this for notifications, you are done.
-:::
-
-## iPhone: URL scheme
-
-:::important Do not skip this
-Google sign-in on iPhone needs a **URL scheme** set up. <ExtLink k="firebase-ios-auth">Follow the iOS authentication steps</ExtLink>.
-:::
+Google sign-in also needs your app's **SHA keys** (Android) and a **URL scheme** (iPhone). Both need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.md). Nothing to do now.
 
 ## Check it worked
 

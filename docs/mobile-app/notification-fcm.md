@@ -41,7 +41,7 @@ This file lets anyone send notifications as you. Do not share it, post it online
 
 ## Step 4. Android
 
-There is nothing to code. Everything Android needs for notifications is already in the app. You only add your `google-services.json` file, which you do in stage 5: [Add your Firebase files](./add-firebase-files.md).
+There is nothing to code, and no file to add yet. Everything Android needs for notifications is already in the app. Your Firebase file is created in stage 5: [Connect your app to Firebase](./add-firebase-files.md).
 
 ## Step 5. iPhone
 
@@ -59,7 +59,7 @@ iPhone needs a few extra settings, and they are the same for every app we make. 
 Save the `.p8` file somewhere safe as soon as you download it.
 :::
 
-Then come back to this page.
+Then come back to this page. If the guide asks you to download or replace `GoogleService-Info.plist`, skip that: you create it in [stage 5](./add-firebase-files.md).
 
 ## Check it worked
 

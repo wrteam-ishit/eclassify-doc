@@ -73,4 +73,4 @@ Translations are not supported for the default location yet.
 
 ## Next
 
-Add the Firebase files: [Add your Firebase files](./add-firebase-files.md).
+Connect the app to Firebase: [Connect your app to Firebase](./add-firebase-files.md).

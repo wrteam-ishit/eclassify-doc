@@ -19,7 +19,7 @@ Go through this list first. Fixing these after you publish is much harder.
 - [ ] **Admin Panel address** in `@@paths.app_config@@` is your live `https://` address, not a test one.
 - [ ] **AdMob:** if you use ads, you replaced Google's test App ID with your own ([AdMob](./admob-settings.md)).
 - [ ] **Google Maps:** if you chose Google, your Android key is set ([Google Maps keys](./google-map.md)).
-- [ ] **Firebase files** are in place ([Add your Firebase files](./add-firebase-files.md)).
+- [ ] **Firebase files** are in place ([Connect your app to Firebase](./add-firebase-files.md)).
 
 ## Step 1. Create your signing key (keystore)
 
@@ -84,6 +84,8 @@ Google sign-in, phone codes and notifications on Android only work if Firebase k
 
 2. Copy the **SHA1** and **SHA256** lines.
 3. Add them in Firebase: <ExtLink k="firebase-sha-keys">follow the SHA keys steps</ExtLink>.
+
+4. **Refresh `google-services.json`** after adding the keys (see [Connect your app to Firebase](./add-firebase-files.md), Step 4), then build.
 
 :::note If you use Play App Signing
 Google Play can re-sign your app with its own key. After your first upload, open **Play Console, Setup, App signing** and also add the SHA1 and SHA256 shown there to Firebase.

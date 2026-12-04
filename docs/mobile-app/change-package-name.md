@@ -8,10 +8,10 @@ sidebar_label: "Set your package name"
 
 **You will:** give your app its own unique name, so Android and iPhone treat it as yours.
 
-**You need:** the app project open in Android Studio, and the package name you chose in [Create your Firebase project](./integrate-firebase.md).
+**You need:** the app project open in Android Studio.
 
-:::caution Use the same name as in Firebase
-The package name here must be **exactly** the name you gave Firebase. If they differ, Firebase will not work with your app.
+:::caution Decide once
+Choose your final name now. In the next pages you connect the app to Firebase with it, and the stores use it for good.
 :::
 
 A package name looks like `com.yourcompany.yourmarketplace`: lowercase, words separated by dots, no spaces. More about naming: <ExtLink k="package-name">package name guide</ExtLink>.

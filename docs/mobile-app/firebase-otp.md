@@ -43,15 +43,9 @@ Firebase's free plan (**Spark**) cannot send phone codes. **Blaze** is pay-as-yo
 
    ![SMS Region Policy](/images/app/phone2.png)
 
-## Step 3. Android and iPhone extras
+## Android and iPhone extras come later
 
-:::important Android
-Add your **SHA1** and **SHA256** keys in Firebase. <ExtLink k="firebase-sha-keys">Follow the SHA keys steps</ExtLink>. Phone sign-in will not work on Android without them.
-:::
-
-:::important iPhone
-Set up the **URL scheme**. <ExtLink k="firebase-ios-auth">Follow the iOS authentication steps</ExtLink>.
-:::
+Phone sign-in also needs your app's **SHA keys** (Android) and a **URL scheme** (iPhone). Both need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.md). Nothing to do now.
 
 ## Check it worked
 
