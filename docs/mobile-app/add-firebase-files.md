@@ -55,7 +55,7 @@ Skip this step if you are not publishing an iPhone app.
 - **Google or phone sign-in:** add the URL schemes. <ExtLink k="firebase-ios-auth">Follow the iOS authentication section</ExtLink>.
 - **Apple sign-in:** in **Xcode**, open **Signing & Capabilities**, click **+ Capability**, add **Sign In with Apple**, and choose your team.
 
-  ![Apple Sign In Xcode](/images/app/apple2.png)
+  <Shot id="app-firebase-02-apple-capability" alt="Xcode Signing and Capabilities with Sign In With Apple added" desc="Xcode, Runner target, Signing & Capabilities, with the Sign In With Apple capability added and a team selected." size="1200x700" />
 
 - **Notifications:** if you skipped it in stage 3, do [the iPhone notification settings](./notification-fcm.md) now.
 
