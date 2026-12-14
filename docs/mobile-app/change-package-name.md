@@ -34,7 +34,13 @@ cd ..
 
 ## Step 2. Change the Android package name
 
-Run this, replacing `com.yourcompany.yourmarketplace` with your name:
+First, make sure the tool that renames the package is installed. This is safe to run even if it is already there:
+
+```bash
+dart pub add --dev change_app_package_name
+```
+
+Then run this, replacing `com.yourcompany.yourmarketplace` with your name:
 
 ```bash
 dart run change_app_package_name:main com.yourcompany.yourmarketplace
