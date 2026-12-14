@@ -17,7 +17,7 @@ sidebar_label: "Install Flutter and Java"
 Everything on this page happens on **your own computer**, not on your server.
 
 :::info Detailed install guide
-These tools are the same for every Flutter app we make, so there is also a longer shared guide: <ExtLink k="flutter-basic-setup">Flutter and Java setup guide</ExtLink>. This page tells you which **versions** eClassify needs.
+These tools are the same for every Flutter app we make. Follow our <ExtLink k="flutter-basic-setup">Flutter and Java setup guide</ExtLink> for the full install, including the PATH and environment variable settings. This page tells you which **versions** eClassify needs.
 :::
 
 ## Step 1. Install Java (JDK <Ver k="jdk" />)
@@ -25,21 +25,11 @@ These tools are the same for every Flutter app we make, so there is also a longe
 1. Go to the [Java JDK download page](https://www.oracle.com/java/technologies/downloads/).
 2. Download **JDK @@jdk@@** for your computer (choose the 64-bit version on a modern computer).
 3. Install it by opening the downloaded file and following the screens.
-4. On **Windows**, you also need to tell the computer where Java is, by setting an "environment variable". These videos show how:
-   - [Windows 10](https://www.youtube.com/watch?v=zzfHPGyjoWw)
-   - [Windows 11](https://www.youtube.com/watch?v=zAyIqbBAUxQ)
 
 ## Step 2. Install Flutter (version <Ver k="flutter" />)
 
 1. Go to the [Flutter download page](https://docs.flutter.dev/get-started/install) and download Flutter **@@flutter@@** from the **stable** channel.
 2. Unzip it to a folder you will remember, for example `C:\flutter` or `~/flutter`. Avoid folders with spaces.
-3. Add Flutter to your computer's PATH so it can be found from anywhere:
-   - **Windows:** add the Flutter `bin` folder to your system PATH.
-   - **Mac or Linux:** add this line to your shell's start-up file, using your own folder:
-
-     ```bash
-     export PATH="$PATH:[PATH_TO_FLUTTER_SDK]/bin"
-     ```
 
 ## Step 3. Install Android Studio
 
