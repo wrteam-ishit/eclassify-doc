@@ -45,8 +45,8 @@ class AppConfig {
 | `shareDomain` | Your **website address** (never your Admin Panel address), used for links people share. A website is required for shared links to work. **No slash at the end.** | `"https://yourdomain.com"` |
 | `defaultLocation` | Fallback location when the phone's location is not available. `LeafLocation.global()` means the whole world. | see below |
 | `defaultLatitude`, `defaultLongitude` | Where the map opens if the user has not chosen a location. Set both to `0.0` to use the defaults from your Admin Panel instead. | `25.07`, `55.22` |
-| `defaultCountryCode` | Two-letter country code. Find yours on [countrycode.org](https://countrycode.org/). | `'US'` |
-| `defaultPhoneCode` | Country calling code **without** the `+`. Used for phone numbers. | `'1'` |
+| `defaultCountryCode` | Two-letter country code. Find yours on [countrycode.org](https://countrycode.org/). | `'IN'` |
+| `defaultPhoneCode` | Country calling code **without** the `+`. Used for phone numbers. | `'91'` |
 | `showCompanyLogo` | `true` shows your company logo at the bottom of the splash screen. If `true`, replace `@@paths.company_logo@@` with your logo. | `true` |
 
 A custom default location:
