@@ -138,3 +138,18 @@ div.collapsibleContent_i85q {
 .tabs-container [role="tabpanel"] > p:empty {
   display: none;
 }
+
+/* Give tabs a visible container so they do not blend into the page */
+.tabs-container {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--ifm-color-emphasis-100);
+  padding: 0.4rem 0.6rem 0.6rem;
+}
+.tabs-container .tabs {
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+.tabs-container .tabs__item--active {
+  background: var(--ifm-background-color);
+  border-bottom-color: var(--ifm-color-primary);
+}
