@@ -10,11 +10,11 @@ sidebar_label: "Add-ons (optional)"
 
 **You need:** the add-on's purchase code and zip file, and your Admin Panel login.
 
-eClassify supports optional Add On Plugins, sold separately on [WRTeam Marketplace](https://marketplace.wrteam.in/), that extend the app with extra features. Plugins are installed and managed from the admin panel's **Plugin Manager**.
+eClassify supports optional Add On Plugins, sold separately on the <ExtLink k="addons">WRTeam Marketplace add-ons page</ExtLink>, that extend the app with extra features. Plugins are installed and managed from the admin panel's **Plugin Manager**.
 
 ## Purchase (WRTeam Marketplace)
 
-- Buy the desired plugin on [WRTeam Marketplace](https://marketplace.wrteam.in/).
+- Buy the desired plugin on the <ExtLink k="addons">WRTeam Marketplace add-ons page</ExtLink>.
 - You will receive a **purchase code**, the plugin **zip file**, and documentation.
 
 ## Browse Catalog
