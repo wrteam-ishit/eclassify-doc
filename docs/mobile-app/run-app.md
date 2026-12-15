@@ -32,8 +32,6 @@ flutter run
 
 The first run takes several minutes. Then your app opens on the phone or emulator.
 
-<Shot id="app-run-01-first-launch" alt="App splash screen on an emulator" desc="eClassify splash screen on an Android emulator or phone, showing the app name and logo." size="800x1600" />
-
 ## Check it worked
 
 The app opens and shows ads or categories from your Admin Panel. If it shows an error about loading data, check `hostUrl` in [Connect to your Admin Panel](./app-config.md).
