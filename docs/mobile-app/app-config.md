@@ -42,7 +42,7 @@ class AppConfig {
 |---------|-------------|---------|
 | `applicationName` | Your marketplace name. Shown under the logo on the splash screen. | `'My Marketplace'` |
 | `hostUrl` | Your **Admin Panel address**. The app gets all its data from here. **No slash at the end.** | `"https://admin.yourdomain.com"` |
-| `shareDomain` | Your **website address** (never your Admin Panel address), used for links people share. A website is required for shared links to work. **No slash at the end.** | `"https://yourdomain.com"` |
+| `shareDomain` | Your **website address** (never your Admin Panel address), used for links people share. A website is required for shared links to work. **No website? Leave it empty (`""`).** **No slash at the end.** | `"https://yourdomain.com"` |
 | `defaultLocation` | Fallback location when the phone's location is not available. `LeafLocation.global()` means the whole world. | see below |
 | `defaultLatitude`, `defaultLongitude` | Where the map opens if the user has not chosen a location. Set both to `0.0` to use the defaults from your Admin Panel instead. | `25.07`, `55.22` |
 | `defaultCountryCode` | Two-letter country code. Find yours on [countrycode.org](https://countrycode.org/). | `'IN'` |

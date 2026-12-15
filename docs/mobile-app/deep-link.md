@@ -16,6 +16,8 @@ Skip this if you do not need shared links to open the app. Your marketplace work
 
 :::danger You need a website for this
 Deep links **do not work without your website**. Both methods build the shared link on your **website address**, and Method B needs two files hosted on it. If you are not building the website (stage 7), skip this page.
+
+Without a website, **leave `shareDomain` empty** in `@@paths.app_config@@` (`shareDomain = ""`).
 :::
 
 :::caution Never use your Admin Panel address for shared links
