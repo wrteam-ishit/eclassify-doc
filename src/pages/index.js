@@ -5,7 +5,6 @@ import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 import styles from "./index.module.css";
 import logo from "../../static/images/logo/favicon.png";
-import versions from "../data/versions.json";
 
 function HomepageHeader() {
   const { siteConfig } = useDocusaurusContext();
@@ -22,9 +21,6 @@ function HomepageHeader() {
         <div className={styles.heroText}>
           <h1 className="hero__title">{siteConfig.title}</h1>
           <p className="hero__subtitle">{siteConfig.tagline}</p>
-          <span className={styles.version}>
-            v{versions.product} &middot; updated {versions.updated}
-          </span>
         </div>
       </div>
     </header>

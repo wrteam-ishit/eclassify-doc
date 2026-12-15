@@ -101,7 +101,7 @@ const config = {
         ],
       },
       footer: {
-        copyright: `Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
+        copyright: `Latest version v${versions.product} &middot; updated ${versions.updated}<br />Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
       },
       prism: {
         theme: prismThemes.github,
