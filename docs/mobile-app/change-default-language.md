@@ -18,7 +18,7 @@ By default the marketplace starts in **English**. This is an **Admin Panel** set
 2. Find **Default Language** and choose your language.
 3. Save.
 
-![Default Language](/images/app/defaultLanguage.png)
+<Shot id="app-lang-03-default" alt="Setting the default language" desc="The place where the default language is chosen, with the chosen language highlighted." size="1200x700" />
 
 ## Check it worked
 
