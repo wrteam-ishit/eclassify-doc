@@ -114,3 +114,27 @@ div.collapsibleContent_i85q {
 .install-banner-top [class*="bannerContainer"] {
   margin-top: 0;
 }
+
+/* Compact tabs (OS command switchers) */
+.tabs-container {
+  margin-bottom: 1rem;
+}
+.tabs-container .tabs {
+  margin-bottom: 0;
+  font-size: 0.85rem;
+}
+.tabs-container .tabs__item {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px 6px 0 0;
+}
+.tabs-container .tabs + div > [role="tabpanel"] > div,
+.tabs-container [role="tabpanel"] > div[class*="codeBlockContainer"] {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+.tabs-container [role="tabpanel"] {
+  margin-top: 0 !important;
+}
+.tabs-container [role="tabpanel"] > p:empty {
+  display: none;
+}
