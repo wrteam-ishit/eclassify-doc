@@ -111,18 +111,29 @@ The file must be on the **root** of your domain and open over https. Open the ad
 The file must be named exactly `apple-app-site-association`, with **no** `.json` or other ending.
 :::
 
-Put this in the file. Replace `TEAMID` with your Apple **Team ID** (in your Apple Developer account) and `com.yourcompany.eclassify` with your **bundle ID** (in Xcode: Runner, General, Identity). Keep the rest as it is.
+Put this in the file. Replace `YOUR APP ID` with your Apple **Team ID** and your **bundle ID** joined by a dot, like `TEAMID.com.yourcompany.eclassify`. You find the Team ID in your Apple Developer account, and the bundle ID in Xcode (Runner, General, Identity). Keep the rest as it is.
 
 ```json
 {
   "applinks": {
-    "apps": [],
     "details": [
       {
-        "appIDs": ["TEAMID.com.yourcompany.eclassify"],
+        "appIDs": [
+          "YOUR APP ID"
+        ],
         "components": [
-          { "/": "/ad-details/*" },
-          { "/": "/seller/*" }
+          {
+            "/": "/*/ad-details/*"
+          },
+          {
+            "/": "/*/seller/*"
+          },
+          {
+            "/": "/*/reel/*"
+          },
+          {
+            "/": "/*/blogs/*"
+          }
         ]
       }
     ]
