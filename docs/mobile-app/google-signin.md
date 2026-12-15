@@ -21,7 +21,7 @@ sidebar_label: "Sign in: Google"
 
 ## Android and iPhone extras come later
 
-Google sign-in also needs your app's **SHA keys** (Android) and a **URL scheme** (iPhone). Both need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.md). Nothing to do now.
+Google sign-in also needs your app's **SHA keys** (Android) and a **URL scheme** (iPhone). Both need the app project, so you do them in stage 5: [Connect your app to Firebase](./add-firebase-files.mdx). Nothing to do now.
 
 ## Check it worked
 

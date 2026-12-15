@@ -72,19 +72,24 @@ Google sign-in and phone codes need your app's **SHA1** and **SHA256** fingerpri
 
 1. In the terminal, from your project folder, run:
 
-   **Mac or Linux:**
+   <Tabs groupId="os" queryString>
+     <TabItem value="mac" label="Mac / Linux" default>
 
-   ```bash
-   cd android
-   ./gradlew signingReport
-   ```
+       ```bash
+       cd android
+       ./gradlew signingReport
+       ```
 
-   **Windows:**
+     </TabItem>
+     <TabItem value="windows" label="Windows">
 
-   ```bash
-   cd android
-   gradlew signingReport
-   ```
+       ```bash
+       cd android
+       gradlew signingReport
+       ```
+
+     </TabItem>
+   </Tabs>
 
 2. In the output, find the **debug** section and copy the **SHA1** and **SHA-256** lines.
 3. Go back to your project folder:

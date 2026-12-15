@@ -24,7 +24,7 @@ Skip this page if you are not publishing an iPhone app.
 
 ## Nothing to add in Xcode
 
-Sign In with Apple is already switched on in the iPhone project we ship. In stage 5 you only choose your own Apple team: [Connect your app to Firebase](./add-firebase-files.md). Nothing more to do now.
+Sign In with Apple is already switched on in the iPhone project we ship. In stage 5 you only choose your own Apple team: [Connect your app to Firebase](./add-firebase-files.mdx). Nothing more to do now.
 
 ## Check it worked
 

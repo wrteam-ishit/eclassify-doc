@@ -42,7 +42,7 @@ This file lets anyone send notifications as you. Do not share it, post it online
 ## What about the apps?
 
 - **Android:** nothing to do. Everything notifications need is already in the app.
-- **iPhone:** one more step, adding an Apple key to Firebase. It can only be done after your app is connected, so it is part of stage 5: [Connect your app to Firebase](./add-firebase-files.md#for-notifications).
+- **iPhone:** one more step, adding an Apple key to Firebase. It can only be done after your app is connected, so it is part of stage 5: [Connect your app to Firebase](./add-firebase-files.mdx#for-notifications).
 
 ## Check it worked
 
