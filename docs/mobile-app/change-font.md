@@ -36,4 +36,4 @@ Run the app. The text uses your font.
 
 ## Next
 
-Your app now looks like yours. Next come the optional features, starting with [Google Maps keys](./google-map.md). Or, when you are ready to publish, go to [stage 6](./generate-release-version.md).
+Your app now looks like yours. Next come the optional features, starting with [Google Maps keys](./google-map.md). Or, when you are ready to publish, go to [stage 6](./generate-release-version.mdx).

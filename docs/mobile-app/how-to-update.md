@@ -78,4 +78,4 @@ The app runs, and the new features from the release notes work.
 
 ## Next
 
-To put the new version on the stores, build it again: [Build your Android app](./generate-release-version.md). Remember to **raise the version number** first ([App version](./change-app-version.md)).
+To put the new version on the stores, build it again: [Build your Android app](./generate-release-version.mdx). Remember to **raise the version number** first ([App version](./change-app-version.md)).

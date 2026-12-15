@@ -55,7 +55,7 @@ Your app shows as **Live** on Google Play and **Ready for Sale** in App Store Co
 
 ## After you publish
 
-- **Phone sign-in or Google sign-in not working on Android?** Add the Play App Signing SHA keys to Firebase (see [Build your Android app](./generate-release-version.md), Step 3).
+- **Phone sign-in or Google sign-in not working on Android?** Add the Play App Signing SHA keys to Firebase (see [Build your Android app](./generate-release-version.mdx), Step 3).
 - **iPhone plans** need [in-app purchase](./in-app-purchase-setup.md) set up before they work.
 - To release new versions later, see [Updating later](../admin-panel-config/admin-system-update.md).
 

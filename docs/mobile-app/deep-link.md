@@ -142,4 +142,4 @@ Put this in the file. Replace `TEAMID` with your Apple **Team ID** (in your Appl
 
 ## Next
 
-Other optional features: [Google Maps keys](./google-map.md), [ads](./admob-settings.md), [iPhone in-app purchase](./in-app-purchase-setup.md). When you are ready to publish, go to [stage 6](./generate-release-version.md).
+Other optional features: [Google Maps keys](./google-map.md), [ads](./admob-settings.md), [iPhone in-app purchase](./in-app-purchase-setup.md). When you are ready to publish, go to [stage 6](./generate-release-version.mdx).

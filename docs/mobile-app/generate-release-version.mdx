@@ -28,17 +28,22 @@ Google Play needs every app to be **signed** with a private key. This one file p
 1. Open a terminal in the folder `@@paths.android_app_dir@@` of your project.
 2. Run the command for your computer. Replace `YOUR-KEYSTORE-FILE` and `YOUR-ALIAS` with names you choose.
 
-   **Mac or Linux:**
+   <Tabs groupId="os" queryString>
+     <TabItem value="mac" label="Mac / Linux" default>
 
-   ```bash
-   keytool -genkey -v -keystore YOUR-KEYSTORE-FILE.jks -keyalg RSA -keysize 2048 -validity 10000 -alias YOUR-ALIAS
-   ```
+       ```bash
+       keytool -genkey -v -keystore YOUR-KEYSTORE-FILE.jks -keyalg RSA -keysize 2048 -validity 10000 -alias YOUR-ALIAS
+       ```
 
-   **Windows:**
+     </TabItem>
+     <TabItem value="windows" label="Windows">
 
-   ```bash
-   keytool -genkey -v -keystore YOUR-KEYSTORE-FILE.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias YOUR-ALIAS
-   ```
+       ```bash
+       keytool -genkey -v -keystore YOUR-KEYSTORE-FILE.jks -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias YOUR-ALIAS
+       ```
+
+     </TabItem>
+   </Tabs>
 
 3. Answer the questions. When it asks for a **password**, choose a strong one and **write it down**. Note your alias too.
 
