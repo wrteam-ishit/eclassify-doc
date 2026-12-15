@@ -54,8 +54,6 @@ The app has a **light mode** and a **dark mode**. Each has its own set of colour
 | `darkCardBackgroundColor` | The background of **cards and panels** in dark mode. | <Swatch hex="#1C1C1C" /> |
 | `darkBorderColor` | Thin **lines and outlines** in dark mode. | <Swatch hex="#444444" /> |
 
-<Shot id="app-theme-01-annotated" alt="App screens with each colour numbered" desc="Annotated screenshots of the app in light and dark mode (home, ad details, profile) with every colour above numbered, so readers can see exactly where each one is used." size="1200x900" />
-
 ## Choosing colours that work
 
 - **Readable text:** a text colour must stand out clearly from the colour behind it. Colours whose name starts with `on` go on top of the colour they are named after, so pick one that contrasts with it. For a dark main colour, use white. For a light main colour, use black.
