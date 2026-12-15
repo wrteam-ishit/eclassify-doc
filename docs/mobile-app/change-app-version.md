@@ -33,8 +33,6 @@ A version is written `A.B.C+X`, for example `1.0.0+1`.
 
 The same line sets the iPhone version. On an iPhone, `A.B.C` is the *short version* and `X` is the *build number*.
 
-<Shot id="app-version-02-pubspec-ios" alt="pubspec.yaml version line labelled for iPhone" desc="Same pubspec.yaml version line, labelled to show which part is the iPhone short version and which is the build number." size="1200x700" />
-
 ### Extra step for iPhone (Mac only)
 
 1. Open the iOS project in **Xcode**.
