@@ -42,8 +42,6 @@ flutter clean
 flutter run
 ```
 
-<Shot id="app-logo-02-result" alt="Phone home screen showing the new app icon" desc="Phone home screen with the app's new custom icon visible among other apps." size="800x800" />
-
 ## Check it worked
 
 Your logo shows on the phone's home screen, in place of the eClassify icon.
