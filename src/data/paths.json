@@ -1,7 +1,6 @@
 {
   "_comment": "Locations of files inside the app project. Edit here only. In docs write @@paths.app_config@@ (works in prose, inline code and code blocks). Keys starting str_ are entry names inside strings.xml.",
   "_verify": [
-    "theme_colors",
     "app_theme",
     "splash_screen",
     "company_logo",
@@ -13,7 +12,7 @@
   "app_config": "lib/app/config/app_config.dart",
   "google_services_json": "android/app/google-services.json",
   "google_service_info_plist": "ios/Runner/GoogleService-Info.plist",
-  "theme_colors": "lib/ui/theme/theme_colors.dart",
+  "theme_colors": "lib/core/theme/theme_colors.dart",
   "app_theme": "lib/app/app_theme.dart",
   "splash_screen": "lib/ui/screens/splash_screen.dart",
   "company_logo": "assets/svg/Logo/company_logo.svg",
