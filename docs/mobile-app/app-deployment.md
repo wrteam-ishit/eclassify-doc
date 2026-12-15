@@ -2,6 +2,7 @@
 sidebar_position: 22
 title: "Publish your app on the stores"
 sidebar_label: "Publish on the stores"
+pagination_next: web-setup/how-to-setup
 ---
 
 # Publish your app on the stores
@@ -70,4 +71,12 @@ If you have trouble:
 
 ## Next
 
-Your app is live. Next is the optional website: [stage 7](../web-setup/how-to-setup.mdx), or [optional extras](../admin-panel-config/twilio-setup.md).
+:::tip Your app is done
+The **Mobile App** is complete. You have set up the Admin Panel, Firebase and the app, and published it.
+
+**Next: set up your website.** This is optional, but it is needed for shared links and for a public marketplace site.
+
+**[Start the website setup (stage 7)](../web-setup/how-to-setup.mdx)**
+
+Not building the website? Skip to the [optional extras](../admin-panel-config/twilio-setup.md).
+:::
