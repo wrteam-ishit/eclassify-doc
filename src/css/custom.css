@@ -153,3 +153,22 @@ div.collapsibleContent_i85q {
   background: var(--ifm-background-color);
   border-bottom-color: var(--ifm-color-primary);
 }
+
+/* Home page: navbar and hero share one primary-colour header block */
+html.plugin-pages .navbar {
+  background-color: var(--ifm-color-primary);
+  box-shadow: none;
+  --ifm-navbar-link-color: #fff;
+  --ifm-navbar-link-hover-color: #fff;
+  color: #fff;
+}
+html.plugin-pages .navbar__title,
+html.plugin-pages .navbar__link,
+html.plugin-pages .navbar .clean-btn {
+  color: #fff;
+}
+html.plugin-pages .navbar [class*="searchBox"] button,
+html.plugin-pages .navbar .DocSearch-Button {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
