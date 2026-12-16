@@ -14,9 +14,9 @@ function HomepageHeader() {
         <img
           src={logo}
           alt="eClassify Logo"
-          width="64"
-          height="64"
-          className={styles.logo}
+          width="72"
+          height="72"
+          className={clsx(styles.logo, "squircle")}
         />
         <div className={styles.heroText}>
           <h1 className="hero__title">{siteConfig.title}</h1>
