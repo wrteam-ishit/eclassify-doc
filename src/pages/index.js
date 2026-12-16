@@ -76,10 +76,10 @@ const CARDS = [
     to: "/docs/admin-panel-config/admin-system-update",
   },
   {
-    icon: "fa-circle-question",
-    title: "FAQs",
-    text: "Quick answers to the questions we hear most often.",
-    to: "/docs/faqs",
+    icon: "fa-life-ring",
+    title: "Troubleshooting",
+    text: "Something not working? Find your problem by what you see and fix it.",
+    to: "/docs/reference/troubleshooting",
   },
   {
     icon: "fa-headset",
