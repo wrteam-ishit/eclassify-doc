@@ -4,15 +4,6 @@ sidebar_position: 1
 
 # FAQs
 
-## Database Configuration
-
-<details>
-<summary><strong>Why am I getting unknown host issue while configuring the Database?</strong></summary>
-
-Possible reason may be **nd_pdo_mysql** extension is not installed. Install that and try again. If you are still having the same issue, please [contact our support team](../support/index.mdx).
-
-</details>
-
 ## Admin Panel Updates
 
 <details>
@@ -98,14 +89,7 @@ The product requires:
 
 </details>
 
-## Customization & Languages
-
-<details>
-<summary><strong>Does the product support multiple languages?</strong></summary>
-
-Yes, the product supports multiple languages.
-
-</details>
+## Customization
 
 <details>
 <summary><strong>Is customization support provided?</strong></summary>
