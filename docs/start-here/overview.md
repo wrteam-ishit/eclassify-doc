@@ -28,7 +28,7 @@ You do not need to write code. You will copy and paste, click through screens an
 
 - Read the pages **in order**, using the **Next** button at the bottom of each page.
 - Each page starts with what you will do and what you need, and ends with a quick check that it worked.
-- If a word is new to you, look it up in the [Glossary](./glossary.md).
-- Stuck? See the [FAQs](../faqs/index.md) or [contact support](../support/index.md).
+- If a word is new to you, look it up in the [Glossary](./glossary.mdx).
+- Stuck? See the [FAQs](../faqs/index.md) or [contact support](../support/index.mdx).
 
 Ready? The next page shows the whole journey on one page.

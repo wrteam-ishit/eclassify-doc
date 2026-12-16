@@ -9,7 +9,7 @@ sidebar_position: 1
 <details>
 <summary><strong>Why am I getting unknown host issue while configuring the Database?</strong></summary>
 
-Possible reason may be **nd_pdo_mysql** extension is not installed. Install that and try again. If you are still having the same issue, please [contact our support team](../support/index.md).
+Possible reason may be **nd_pdo_mysql** extension is not installed. Install that and try again. If you are still having the same issue, please [contact our support team](../support/index.mdx).
 
 </details>
 
@@ -81,7 +81,7 @@ Updates are released every 1.5 to 2 months and are included in the purchase pric
 <details>
 <summary><strong>Is technical support available, and for how long?</strong></summary>
 
-Yes, technical support is available via Microsoft Teams for 6 months after purchase. See our [support page](../support/index.md) for how to reach us.
+Yes, technical support is available via Microsoft Teams for 6 months after purchase. See our [support page](../support/index.mdx) for how to reach us.
 
 </details>
 
