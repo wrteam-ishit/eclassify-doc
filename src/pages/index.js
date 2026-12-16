@@ -70,6 +70,12 @@ const CARDS = [
     to: "/docs/web-setup/how-to-setup",
   },
   {
+    icon: "fa-rotate",
+    title: "Updating Later",
+    text: "Already running eClassify? Update the Admin Panel, app and website safely.",
+    to: "/docs/admin-panel-config/admin-system-update",
+  },
+  {
     icon: "fa-circle-question",
     title: "FAQs",
     text: "Quick answers to the questions we hear most often.",

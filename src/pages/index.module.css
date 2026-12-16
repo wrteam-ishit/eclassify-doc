@@ -131,6 +131,11 @@
   color: var(--ifm-color-primary);
 }
 
+/* A lone last card fills the row */
+.cardGrid > .card:last-child:nth-child(3n + 1) {
+  grid-column: 1 / -1;
+}
+
 @media screen and (max-width: 996px) {
   .cardGrid {
     grid-template-columns: repeat(2, 1fr);
