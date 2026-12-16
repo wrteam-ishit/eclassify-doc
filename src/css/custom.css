@@ -167,9 +167,24 @@ html.plugin-pages .navbar__link,
 html.plugin-pages .navbar .clean-btn {
   color: #fff;
 }
-html.plugin-pages .navbar [class*="searchBox"] button,
-html.plugin-pages .navbar .DocSearch-Button {
-  background: rgba(255, 255, 255, 0.18);
+/* Search on the blue home header: same white text in light and dark mode */
+html.plugin-pages .navbar .navbar__search-input {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+html.plugin-pages .navbar .navbar__search-input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+html.plugin-pages .navbar .navbar__search kbd {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Primary buttons always have white text, also in dark mode */
+.button--primary,
+.button--primary:hover {
+  --ifm-button-color: #fff;
   color: #fff;
 }
 

@@ -45,7 +45,13 @@ const config = {
   },
 
   // Add local search plugin with a unique ID to avoid conflicts
-  plugins: [require.resolve("@easyops-cn/docusaurus-search-local")],
+  plugins: [
+    [
+      require.resolve("@easyops-cn/docusaurus-search-local"),
+      // Keep pages searchable even when NO_INDEX=true hides them from search engines (preview builds).
+      { forceIgnoreNoIndex: true },
+    ],
+  ],
 
   presets: [
     [
