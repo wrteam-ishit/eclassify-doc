@@ -155,7 +155,6 @@ const sidebars = {
         "start-here/glossary",
         "reference/versions",
         "change-log",
-        "features",
         "support/index",
       ],
     },

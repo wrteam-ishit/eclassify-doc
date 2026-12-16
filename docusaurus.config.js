@@ -95,6 +95,7 @@ const config = {
           src: "images/logo/favicon.png",
         },
         items: [
+          { to: "/docs/features", label: "Features", position: "left" },
           { type: "docSidebar", sidebarId: "guide", position: "left", label: "Guide" },
           {
             type: "dropdown",
