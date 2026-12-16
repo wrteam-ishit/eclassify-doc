@@ -172,3 +172,11 @@ html.plugin-pages .navbar .DocSearch-Button {
   background: rgba(255, 255, 255, 0.18);
   color: #fff;
 }
+
+/* FAQ expanded answers: even spacing, no extra space at the bottom */
+.markdown details > div[class*="collapsibleContent"] {
+  padding: 0.75rem 0 0.75rem;
+}
+.markdown details > div[class*="collapsibleContent"] > *:last-child {
+  margin-bottom: 0;
+}

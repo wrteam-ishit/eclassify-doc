@@ -9,7 +9,7 @@ sidebar_position: 1
 <details>
 <summary><strong>Why am I getting unknown host issue while configuring the Database?</strong></summary>
 
-Possible reason may be **nd_pdo_mysql** extension is not installed. Install that and try again. If you are still having the same issue, please contact our support team.
+Possible reason may be **nd_pdo_mysql** extension is not installed. Install that and try again. If you are still having the same issue, please [contact our support team](../support/index.md).
 
 </details>
 
@@ -18,27 +18,15 @@ Possible reason may be **nd_pdo_mysql** extension is not installed. Install that
 <details>
 <summary><strong>Do I have to install admin from scratch to get the Latest features?</strong></summary>
 
-No, fresh installation is required only for the first time. You need to use System Update menu to update your system.
+No, fresh installation is required only for the first time. Use the **System Update** menu to update your system. See [Update the Admin Panel](../admin-panel-config/admin-system-update.md) for the steps.
 
 </details>
 
 <details>
 <summary><strong>How do I update my Admin Panel to get the benefits of the latest features?</strong></summary>
 
-This can be done by following the system update process in your admin panel. Navigate to the System Update section and follow the on-screen instructions.
+Follow the system update process in your Admin Panel: go to **System Update** and follow the on-screen instructions. The full steps are in [Update the Admin Panel](../admin-panel-config/admin-system-update.md).
 
-</details>
-
-## Image Loading Issues
-
-<details>
-<summary><strong>Why are images not loading in the application?</strong></summary>
-
-This issue will be fixed from the Admin Panel code. Follow these steps:
-
-1. Open your public folder and rename storage folder to storage-old (Skip this step if storage folder does not exist)
-2. Open your_domain.com/storage-link (you will see a blank page)
-3. After this, check if the images are loading correctly
 </details>
 
 ## License & Usage
@@ -56,7 +44,7 @@ Yes, you are allowed to modify the source code after purchasing the product.
 For detailed license information, please refer to:
 
 - [Envato License FAQ](https://codecanyon.net/licenses/faq#main-differences-licenses-a)
-- [Regular vs. Extended License](https://help.market.envato.com/hc/en-us/articles/115005593363-Do-I-need-a-Regular-License-or-an-Extended-License)
+- [Regular vs. Extended License](https://marketplace.wrteam.in/license)
 
 Key license details:
 
@@ -93,7 +81,7 @@ Updates are released every 1.5 to 2 months and are included in the purchase pric
 <details>
 <summary><strong>Is technical support available, and for how long?</strong></summary>
 
-Yes, technical support is available via Microsoft Teams for 6 months after purchase.
+Yes, technical support is available via Microsoft Teams for 6 months after purchase. See our [support page](../support/index.md) for how to reach us.
 
 </details>
 
@@ -122,7 +110,7 @@ Yes, the product supports multiple languages.
 <details>
 <summary><strong>Is customization support provided?</strong></summary>
 
-Yes, in-house customization services are available at $17/hour.
+Yes, in-house customization services are available. Contact our sales team for a quotation.
 
 </details>
 
@@ -131,6 +119,6 @@ Yes, in-house customization services are available at $17/hour.
 <details>
 <summary><strong>Is there a refund policy?</strong></summary>
 
-Yes, refunds are provided as per [Codecanyon's refund policy](https://codecanyon.net/licenses/faq#refunds).
+Yes. Read our [refund policy](https://marketplace.wrteam.in/refund-policy) for the details.
 
 </details>
