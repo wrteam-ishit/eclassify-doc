@@ -29,8 +29,8 @@ So you can skip Google completely and go straight to the app.
 | Finding locations | Uses eClassify's built-in database. If your country, state or city is missing, you add it in the Admin Panel. | Google's Places API gives accurate, up-to-date results |
 | Best for | Getting started fast, most marketplaces | If you want Google Maps and Google's location data |
 
-:::tip Not sure?
-Start with the default. You can switch to Google later in the same place, without reinstalling anything.
+:::caution Choose once, before you go live
+Each option has its own location data, and ads saved with one may not line up with the other. Settle on your map now, before your first users post ads.
 :::
 
 :::note The two choices do not mix
