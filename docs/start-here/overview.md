@@ -14,8 +14,6 @@ eClassify comes as three parts that work together:
 
 The Mobile App and the Web App both get their information from the Admin Panel. That is why **the Admin Panel always comes first**.
 
-<Shot id="overview-architecture-01" alt="Diagram showing the Admin Panel in the middle, connected to the Mobile App and the Web App, with Firebase and Google Maps on the side" desc="Simple diagram: Admin Panel (centre) feeds Mobile App and Web App. Firebase (notifications and sign-in) shown, with Google Maps as an optional extra, shown as outside services. Brand colours, no more than 5 boxes." size="1200x600" />
-
 ## What you will do
 
 1. Check that your hosting and computer are ready.
