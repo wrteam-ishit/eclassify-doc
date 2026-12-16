@@ -132,6 +132,8 @@ const config = {
       },
     }),
 
+  clientModules: [require.resolve("./src/clientModules/hashScroll.js")],
+
   customFields: {
     // true on production builds to hide screenshot placeholders
     hideShotPlaceholders: process.env.HIDE_SHOT_PLACEHOLDERS === 'true',
