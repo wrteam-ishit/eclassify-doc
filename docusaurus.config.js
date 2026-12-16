@@ -119,7 +119,7 @@ const config = {
         ],
       },
       footer: {
-        copyright: `Enjoying eClassify? <a href="${siteBaseUrl}docs/support/#rate-us">Rate us</a><br />Latest version v${versions.product} &middot; updated ${versions.updated}<br />Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
+        copyright: `<a href="${siteBaseUrl}docs/support/#rate-us">Rate us</a> &middot; Version ${versions.product} (updated ${versions.updated}) &middot; &copy; ${new Date().getFullYear()} WRTeam`,
       },
       prism: {
         theme: prismThemes.github,
