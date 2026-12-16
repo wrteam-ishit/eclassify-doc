@@ -26,7 +26,7 @@ Read the welcome message and click the button to continue.
 
 The installer checks your server. Every line should have a green tick.
 
-![Server Requirements](/images/admin/2.png)
+<Shot id="admin-install-02-requirements" alt="Installer checking the server requirements, with a green tick on every line" desc="" size="1017x675" />
 
 - **All green?** Click to continue.
 - **Something red?** Your server is missing something, usually PHP below <Ver k="php" /> or a missing extension. Send the red items to your hosting company and ask them to fix it. Then reload the page.
