@@ -52,4 +52,4 @@ The Map Provider field shows your choice after you reload the page.
 ## Next
 
 - **Staying with the default?** You are done with this stage. Go to [stage 5: set up the Mobile App](../mobile-app/setup-jdk.mdx).
-- **Choosing Google?** Continue to [get your Google Maps keys](./google-maps-setup.md).
+- **Choosing Google?** Continue to [get your Google Maps keys](./google-maps-setup.mdx).

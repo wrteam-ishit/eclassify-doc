@@ -1,6 +1,7 @@
 {
   "_comment": "Single source of truth for every version shown in the docs. Edit here only. In prose use <Ver k=\"php\" />; in code blocks and inline code use @@php@@.",
   "_verify": ["jdk", "node", "web_ram"],
+  "places_new_from": "3.3.1",
   "product": "3.2.0",
   "updated": "28 October 2026",
   "php": "8.3",

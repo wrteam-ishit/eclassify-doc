@@ -8,7 +8,7 @@ sidebar_label: "Google Maps (optional)"
 
 **You will:** make sure your website can use the Google Maps keys you already created.
 
-**You need:** your keys from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.md), already added to the Admin Panel.
+**You need:** your keys from [Get your Google Maps keys](../admin-panel-config/google-maps-setup.mdx), already added to the Admin Panel.
 
 :::info Only if you chose Google
 Skip this page if your Map Provider is the default (OpenStreetMap). Your website then needs nothing extra.
