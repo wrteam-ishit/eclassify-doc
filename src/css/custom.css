@@ -200,7 +200,11 @@ html.plugin-pages .navbar .DocSearch-Button {
   color: #e8590c;
   margin-bottom: 0.1rem;
 }
-[class*="docs-doc-id-reference/troubleshooting"] .markdown h3 ~ *:not(h2):not(h3) {
-  padding-left: 0.9rem;
+.ts-fix {
   border-left: 4px solid var(--ifm-color-primary);
+  padding: 0.25rem 0 0.25rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.ts-fix > *:last-child {
+  margin-bottom: 0;
 }
