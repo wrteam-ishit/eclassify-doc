@@ -251,3 +251,10 @@ html.plugin-pages .navbar .navbar__search kbd {
     box-shadow: 0 0 0 8px transparent;
   }
 }
+
+/* Glide to sections instead of jumping */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
