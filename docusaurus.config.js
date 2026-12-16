@@ -96,6 +96,18 @@ const config = {
         items: [
           { type: "docSidebar", sidebarId: "guide", position: "left", label: "Guide" },
           {
+            type: "dropdown",
+            label: "Help",
+            position: "left",
+            items: [
+              { to: "/docs/reference/troubleshooting", label: "Troubleshooting" },
+              { to: "/docs/faqs", label: "FAQs" },
+              { to: "/docs/support", label: "Support and feedback" },
+              { to: "/docs/change-log", label: "Change log" },
+              { to: "/docs/start-here/glossary", label: "Glossary" },
+            ],
+          },
+          {
             type: "search",
             position: "right",
           },
@@ -107,7 +119,7 @@ const config = {
         ],
       },
       footer: {
-        copyright: `Latest version v${versions.product} &middot; updated ${versions.updated}<br />Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
+        copyright: `Enjoying eClassify? <a href="${siteBaseUrl}docs/support/#rate-us">Rate us</a><br />Latest version v${versions.product} &middot; updated ${versions.updated}<br />Copyright © ${new Date().getFullYear()} WRTeam. All rights reserved.`,
       },
       prism: {
         theme: prismThemes.github,
