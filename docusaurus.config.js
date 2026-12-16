@@ -11,6 +11,7 @@ import { themes as prismThemes } from "prism-react-renderer";
 /** @type {import('@docusaurus/types').Config} */
 const siteBaseUrl = process.env.BASE_URL || '/eclassify-doc/';
 const versions = require("./src/data/versions.json");
+const links = require("./src/data/links.json");
 if (versions._verify && versions._verify.length) {
   console.warn(`[versions] still to verify: ${versions._verify.join(", ")}`);
 }
@@ -109,6 +110,11 @@ const config = {
           },
           {
             type: "search",
+            position: "right",
+          },
+          {
+            href: links["support-teams"],
+            label: "Support",
             position: "right",
           },
           {
