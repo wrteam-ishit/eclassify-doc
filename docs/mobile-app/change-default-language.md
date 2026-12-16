@@ -14,8 +14,8 @@ By default the marketplace starts in **English**. This is an **Admin Panel** set
 
 ## Steps
 
-1. In the Admin Panel go to **Settings**, then **Settings**.
-2. Find **Default Language** and choose your language.
+1. In the Admin Panel go to **Settings**, then open the **Settings** card (General platform configuration).
+2. In the **More Setting** section, find **Default Language** and choose your language.
 3. Save.
 
 <Shot id="app-lang-03-default" alt="Setting the default language" desc="The place where the default language is chosen, with the chosen language highlighted." size="1200x700" />

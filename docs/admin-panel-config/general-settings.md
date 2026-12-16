@@ -17,9 +17,11 @@ You do not have to do everything today. Start with the **basics**. Come back for
 You can skip this page for now and come back after your app is running. Do it now if you want your own name and logo in the Admin Panel straight away.
 :::
 
-1. **General settings.** Company name, email, contact number, address, currency, logos and links. These show in your app and website.
+1. **General settings.** In the left menu click **Settings**, then open the **Settings** card (General platform configuration). Fill in company name, email, contact number, address and more. These show in your app and website.
 
-   <Shot id="admin-settings-02-general" alt="General Settings screen of the Admin Panel" desc="Admin Panel, Settings, General Settings screen as it looks in the current version. Fresh screenshot needed; the old one is out of date." size="1200x800" />
+   <Shot id="admin-settings-01-menu" alt="Admin Panel Settings page listing every settings card" desc="" size="1200x700" />
+
+   <Shot id="admin-settings-02-general" alt="System Settings screen with company details and more settings" desc="" size="1200x800" />
 
 2. **Languages.** Add the languages your app and website will support. See [add a language](../mobile-app/add-language.md) and [default language](../mobile-app/change-default-language.md).
 3. **Categories and subcategories.** Create your main categories, for example Cars, Property, Jobs.
@@ -43,8 +45,6 @@ You can skip this page for now and come back after your app is running. Do it no
 :::info Two things that come next in this guide
 **Notifications** need Firebase (stage 3) and **location search** needs Google Maps (stage 4). You will set both up there, so skip them for now.
 :::
-
-<Shot id="admin-settings-01-menu" alt="Admin Panel left menu with the Settings section expanded" desc="Admin Panel with Settings menu open, showing General Settings, Notification Settings, Map Settings and other items. Highlight General Settings." size="1200x700" />
 
 ## Check it worked
 
