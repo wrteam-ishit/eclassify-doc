@@ -173,10 +173,10 @@ html.plugin-pages .navbar .DocSearch-Button {
   color: #fff;
 }
 
-/* FAQ expanded answers: even spacing, no extra space at the bottom */
-.markdown details > div[class*="collapsibleContent"] {
-  padding: 0.75rem 0 0.75rem;
+/* FAQ expanded answers: even spacing, comfortable bottom padding */
+.markdown details div.collapsibleContent_i85q {
+  padding: 1rem 0 1.25rem !important;
 }
-.markdown details > div[class*="collapsibleContent"] > *:last-child {
+.markdown details div.collapsibleContent_i85q > *:last-child {
   margin-bottom: 0;
 }
