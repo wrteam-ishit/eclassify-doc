@@ -1,0 +1,38 @@
+[
+  {"term":"VPS (virtual private server)","group":"Hosting and servers","meaning":"A server you rent that is all yours. Your website needs one, because it cannot run on normal shared hosting.","to":"/docs/start-here/requirements","label":"Requirements"},
+  {"term":"Shared hosting","group":"Hosting and servers","meaning":"A cheaper hosting where many websites share one server. The Admin Panel can run on it. The website cannot.","to":"/docs/start-here/requirements","label":"Requirements"},
+  {"term":"Domain","group":"Hosting and servers","meaning":"Your website name, such as yourdomain.com.","to":"/docs/admin-panel/prerequisite","label":"Prepare your server"},
+  {"term":"Sub-domain","group":"Hosting and servers","meaning":"A name in front of your domain, such as admin.yourdomain.com. We suggest one for your Admin Panel.","to":"/docs/admin-panel/prerequisite","label":"Prepare your server"},
+  {"term":"SSL","group":"Hosting and servers","meaning":"The padlock in the browser. It keeps traffic private. Your addresses should start with https://.","to":"/docs/admin-panel/prerequisite","label":"Prepare your server"},
+  {"term":"SSH","group":"Hosting and servers","meaning":"A way to type commands on your server from your own computer.","to":"/docs/web-setup/how-to-setup","label":"Prepare your server (website)"},
+  {"term":"Terminal","group":"Hosting and servers","meaning":"A window where you type commands. On Windows it is Command Prompt or PowerShell. On Mac it is Terminal.","to":"/docs/mobile-app/setup-jdk","label":"Install Flutter and Java"},
+  {"term":"Cron job","group":"Hosting and servers","meaning":"A task your server runs by itself on a schedule. The Admin Panel needs one for background work.","to":"/docs/admin-panel-config/cron-job-setup","label":"Set up the cron job"},
+  {"term":"File Manager and FTP","group":"Hosting and servers","meaning":"Two ways to upload files to your server. File Manager is a page in your hosting control panel. FTP uses a program such as FileZilla.","to":"/docs/admin-panel/prerequisite","label":"Upload the files"},
+  {"term":"PM2","group":"Hosting and servers","meaning":"A tool that keeps your website running and restarts it if the server restarts.","to":"/docs/web-setup/deploy-to-server","label":"Put the website on your server"},
+
+  {"term":"Admin Panel","group":"eClassify parts","meaning":"The website you use to manage categories, users, ads, plans, payments and settings.","to":"/docs/admin-panel/prerequisite","label":"Install the Admin Panel"},
+  {"term":"Mobile App","group":"eClassify parts","meaning":"The Android and iPhone app your customers use.","to":"/docs/mobile-app/setup-jdk","label":"Set up the Mobile App"},
+  {"term":"Web App","group":"eClassify parts","meaning":"The public website your customers use in a browser. It is optional.","to":"/docs/web-setup/how-to-setup","label":"Set up the website"},
+  {"term":"Purchase code","group":"eClassify parts","meaning":"The code you get when you buy eClassify, from CodeCanyon or the WRTeam marketplace. The installer asks for it.","to":"/docs/start-here/accounts-checklist","label":"Accounts checklist"},
+  {"term":"Plugin (add-on)","group":"eClassify parts","meaning":"An extra feature you buy separately and install from the Admin Panel.","to":"/docs/admin-panel-config/addon-plugins","label":"Add-ons"},
+
+  {"term":"Firebase","group":"Firebase and sign-in","meaning":"A free Google service eClassify uses for sign-in and notifications.","to":"/docs/mobile-app/integrate-firebase","label":"Create your Firebase project"},
+  {"term":"Blaze plan","group":"Firebase and sign-in","meaning":"The pay-as-you-go Firebase plan. You need it for phone-code sign-in through Firebase.","to":"/docs/mobile-app/firebase-otp","label":"Phone sign-in"},
+  {"term":"FCM (Firebase Cloud Messaging)","group":"Firebase and sign-in","meaning":"The part of Firebase that sends notifications.","to":"/docs/mobile-app/notification-fcm","label":"Notifications"},
+  {"term":"OTP (phone code)","group":"Firebase and sign-in","meaning":"The code sent by SMS when someone signs in with their phone number. You can send it with Firebase, Twilio or 2Factor.in.","to":"/docs/mobile-app/firebase-otp","label":"Phone sign-in"},
+  {"term":"SHA1 and SHA256 keys","group":"Firebase and sign-in","meaning":"Fingerprints of your Android app. Firebase needs them so Google sign-in and phone sign-in work.","to":"/docs/mobile-app/add-firebase-files","label":"Connect your app to Firebase"},
+  {"term":"APNs key","group":"Firebase and sign-in","meaning":"A key from Apple that lets Firebase send notifications to iPhones.","to":"/docs/mobile-app/add-firebase-files","label":"Connect your app to Firebase"},
+
+  {"term":"OpenStreetMap","group":"Maps","meaning":"The free map eClassify uses by default.","to":"/docs/admin-panel-config/map-settings","label":"Choose your map"},
+  {"term":"Google Maps","group":"Maps","meaning":"An optional map. It needs Google API keys and a billing account.","to":"/docs/admin-panel-config/google-maps-setup","label":"Google Maps keys"},
+  {"term":"API key","group":"Maps","meaning":"A secret code that lets your app or server use another company's service, such as Google Maps.","to":"/docs/admin-panel-config/google-maps-setup","label":"Google Maps keys"},
+
+  {"term":"Flutter","group":"Building and publishing","meaning":"The tool the Mobile App is built with.","to":"/docs/mobile-app/setup-jdk","label":"Install Flutter and Java"},
+  {"term":"JDK (Java)","group":"Building and publishing","meaning":"A tool Android builds need.","to":"/docs/mobile-app/setup-jdk","label":"Install Flutter and Java"},
+  {"term":"Package name / bundle ID","group":"Building and publishing","meaning":"The unique name of your app, such as com.yourcompany.yourmarketplace. Android calls it a package name. iPhone calls it a bundle ID.","to":"/docs/mobile-app/change-package-name","label":"Set your package name"},
+  {"term":"APK and AAB","group":"Building and publishing","meaning":"The files you build for Android. An AAB is what Google Play asks for. An APK installs directly on a phone.","to":"/docs/mobile-app/generate-release-version","label":"Build your Android app"},
+  {"term":"Keystore","group":"Building and publishing","meaning":"The private key file that signs your Android app. You need it for every update, so keep a safe copy.","to":"/docs/mobile-app/generate-release-version","label":"Build your Android app"},
+  {"term":"Deep link","group":"Building and publishing","meaning":"A shared link that opens your app if it is installed, and your website if it is not.","to":"/docs/mobile-app/deep-link","label":"Shared links"},
+  {"term":"Store","group":"Building and publishing","meaning":"Google Play for Android, the App Store for iPhone.","to":"/docs/mobile-app/app-deployment","label":"Publish on the stores"},
+  {"term":"Xcode","group":"Building and publishing","meaning":"The Apple tool used to build iPhone apps. It runs only on a Mac.","to":"/docs/mobile-app/build-ios","label":"Build the iPhone app"}
+]
