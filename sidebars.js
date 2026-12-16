@@ -157,8 +157,6 @@ const sidebars = {
         "change-log",
         "features",
         "support/index",
-        "contact/index",
-        "rating/index",
       ],
     },
   ],

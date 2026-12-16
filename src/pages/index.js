@@ -84,14 +84,8 @@ const CARDS = [
   {
     icon: "fa-headset",
     title: "Support",
-    text: "See what our support covers and how to reach us.",
+    text: "Get help, contact our team and share your feedback.",
     to: "/docs/support",
-  },
-  {
-    icon: "fa-star",
-    title: "Rate Us",
-    text: "Enjoying eClassify? Your honest feedback helps us improve.",
-    to: "/docs/rating",
   },
 ];
 

@@ -1,37 +1,56 @@
 ---
 sidebar_position: 1
+title: "Support and feedback"
+sidebar_label: "Support and feedback"
 ---
 
-# Support
+# Support and feedback
 
-If you have any questions or need assistance with eClassify, please don't hesitate to reach out to our support team.
+Stuck, or have a question? We are here to help. Please try the quick checks first, because most problems are already answered.
 
-## Support Resources
+## Before you write to us
 
-- [Frequently Asked Questions](/docs/faqs)
-- [Rate Our Product](/docs/rating)
-- [Contact Information](/docs/contact)
+Most questions are solved in a few minutes with these pages:
 
-## Contact Information
+1. [Troubleshooting](../reference/troubleshooting.mdx): find the problem by what you see.
+2. [FAQs](../faqs/index.md): quick answers about licenses, updates and hosting.
+3. [Change log](../change-log.md): check that you have the latest version, because a newer one may already fix your problem.
 
-- **Email:** [support@wrteam.in](mailto:support@wrteam.in)
-- **Support Hours:** Monday to Friday, 9:00 AM to 6:00 PM (IST)
-- **Customer Support Head for eClassify:** [Ishit Tanna](https://teams.live.com/l/invite/FEAHKrGHpchHDMkXgE)
+## Contact us
 
-## Support Policy
+| Way to reach us | Details |
+|---|---|
+| **Email** | [support@wrteam.in](mailto:support@wrteam.in) |
+| **Chat (Microsoft Teams)** | Contact the eClassify support head, [Ishit Tanna](https://teams.live.com/l/invite/FEAHKrGHpchHDMkXgE). We then create a support group for you and the team members who can help. |
+| **Support hours** | Monday to Friday, 9:00 AM to 6:00 PM IST (GMT +5:30). We are a team in India. |
+| **Reply time** | Usually within **24 to 48 business hours**. |
+| **Website** | [wrteam.in](https://wrteam.in) |
 
-Our support includes:
+Technical support is included for **6 months after purchase**.
 
-- Installation assistance
-- Bug fixes
-- Usage guidance
+### Help us help you faster
 
-Our support does not include:
+Include these in your first message:
 
-- Customization of code
-- Third-party integrations not included in the original package
-- Server configuration issues
+- What you were doing, and **what you saw** (a screenshot or the exact error text).
+- **Which part** it is about: Admin Panel, Mobile App or website.
+- Your **eClassify version** (see the footer of this guide for the latest) and your **purchase code**.
+- What you have already tried.
 
-## Response Time
+## What our support covers
 
-We strive to respond to all support inquiries within 24-48 business hours. To help our customers, we constantly be in touch with every customer if they need any assistance regarding our product.
+| Included | Not included |
+|----------|--------------|
+| Installation help | Customizing the code |
+| Bug fixes | Third-party integrations that are not part of the package |
+| Guidance on using the product | Server configuration issues |
+
+### Need something custom?
+
+In-house customization is available as a separate service. Contact our sales team for a quotation. You can also reach us at [wrteam.in](https://wrteam.in) for freelance work.
+
+## Rate us
+
+Thank you for choosing eClassify. Your honest feedback helps us build a stronger, more reliable product.
+
+[Rate eClassify](https://codecanyon.net/downloads) from your downloads page.
