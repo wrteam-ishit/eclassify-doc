@@ -5,6 +5,12 @@ const path = require("path");
 
 const root = path.join(__dirname, "..");
 const docsDir = path.join(root, "docs");
+const shotsDir = path.join(root, "src", "assets", "shots");
+const have = new Set(
+  fs.existsSync(shotsDir)
+    ? fs.readdirSync(shotsDir).map((f) => f.replace(/\.[^.]+$/, ""))
+    : []
+);
 const rows = [["id", "page", "size", "description"]];
 
 function walk(dir) {
@@ -24,7 +30,7 @@ function scan(file) {
   const text = fs.readFileSync(file, "utf8");
   for (const m of text.matchAll(/<Shot\b[\s\S]*?\/>/g)) {
     const tag = m[0];
-    if (attr(tag, "src")) continue;
+    if (attr(tag, "src") || have.has(attr(tag, "id"))) continue;
     rows.push([
       attr(tag, "id"),
       path.relative(docsDir, file),
