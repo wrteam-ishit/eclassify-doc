@@ -7,16 +7,9 @@ sidebar_position: 1
 ## Admin Panel Updates
 
 <details>
-<summary><strong>Do I have to install admin from scratch to get the Latest features?</strong></summary>
+<summary><strong>How do I update my Admin Panel? Do I have to install it again?</strong></summary>
 
-No, fresh installation is required only for the first time. Use the **System Update** menu to update your system. See [Update the Admin Panel](../admin-panel-config/admin-system-update.md) for the steps.
-
-</details>
-
-<details>
-<summary><strong>How do I update my Admin Panel to get the benefits of the latest features?</strong></summary>
-
-Follow the system update process in your Admin Panel: go to **System Update** and follow the on-screen instructions. The full steps are in [Update the Admin Panel](../admin-panel-config/admin-system-update.md).
+You do not need to install it again. A fresh installation is only needed the first time. To get the latest features, use the **System Update** menu in your Admin Panel. The full steps are in [Update the Admin Panel](../admin-panel-config/admin-system-update.md).
 
 </details>
 
@@ -40,7 +33,7 @@ For detailed license information, please refer to:
 Key license details:
 
 - Source Code Modification: Allowed after purchase
-- Commercial Use: Allowed for a single business with one domain per license
+- Commercial Use: Depends on your license (see below)
 - Multiple Domains: Not permitted under a single purchase code
 - Project Continuity: Full rights to modify and continue using the product if the developer discontinues support
 
@@ -56,7 +49,29 @@ No, using the product on multiple domains is not permitted under a single purcha
 <details>
 <summary><strong>Is commercial use allowed?</strong></summary>
 
-Yes, commercial use is allowed for a single business with one domain per license.
+Yes. Which license you need depends on how your application earns money and serves users. Each license is for one domain.
+
+| Regular License is recommended for | Extended License is recommended for |
+|---|---|
+| Freelancers building a single client project | SaaS platforms and subscription-based products |
+| Small businesses using the software internally | Membership websites and paid communities |
+| Startup MVPs with free user access | Businesses earning commissions or transaction fees |
+| Personal, educational, or hobby projects | Apps with paid features, premium plans, or subscriptions |
+| Businesses that do not charge users to access the application | Companies planning to monetize their software long term |
+
+</details>
+
+<details>
+<summary><strong>Is a Regular License suitable for client work?</strong></summary>
+
+Yes. You may build one end product for a single client, provided users are not charged to access or use the final application.
+
+</details>
+
+<details>
+<summary><strong>When is an Extended License required?</strong></summary>
+
+An Extended License is required when your app generates revenue from users through subscriptions, memberships, paid access, commissions, or similar monetization methods.
 
 </details>
 
