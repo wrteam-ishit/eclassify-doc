@@ -16,5 +16,8 @@
   "wrteam-marketplace": "https://marketplace.wrteam.in/",
   "installation-service-page": "https://marketplace.wrteam.in/installation",
   "support-teams": "https://teams.live.com/l/invite/FEAHKrGHpchHDMkXgE",
+  "addon-cashfree": "https://marketplace.wrteam.in/products/cashfree-add-ons",
+  "addon-payu": "https://marketplace.wrteam.in/products/payu-add-ons",
+  "addon-cars": "https://marketplace.wrteam.in/products/eclassify-cars-and-motors-modules-only-for-vehicles",
   "addons": "https://marketplace.wrteam.in/products?cat=plugins-and-addons"
 }

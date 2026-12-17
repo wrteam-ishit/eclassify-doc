@@ -1,23 +1,3 @@
-.flow {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.75rem;
-  list-style: none;
-  padding: 0;
-  margin-bottom: 2rem;
-}
-.step {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
-  text-align: center;
-  font-size: 0.85rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-top: 3px solid var(--ifm-color-primary);
-  border-radius: 10px;
-  padding: 0.9rem 0.6rem;
-}
 .icon {
   color: var(--ifm-color-primary);
   font-size: 1.25rem;
@@ -29,7 +9,7 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 0.75rem;
-  align-items: start;
+  align-items: stretch;
 }
 .card {
   border: 1px solid var(--ifm-color-emphasis-300);
@@ -71,15 +51,6 @@
   padding: 0 1rem 0 3.5rem;
   margin-bottom: 0.6rem;
 }
-@media (max-width: 996px) {
-  .flow {
-    grid-template-columns: 1fr;
-  }
-  .step {
-    flex-direction: row;
-    text-align: left;
-  }
-}
 @media (max-width: 600px) {
   .grid {
     grid-template-columns: 1fr;
@@ -110,13 +81,7 @@
 :global(.markdown) details.card[open] > summary.summary::after {
   content: "\2212";
 }
-.area {
-  font-weight: 700;
-  margin: 1.25rem 0 0.6rem;
-}
 .badge {
-  display: inline-block;
-  margin-left: 0.4rem;
   padding: 0 0.45rem;
   border: 1px solid var(--ifm-color-warning);
   border-radius: 999px;
@@ -130,4 +95,59 @@
   color: var(--ifm-color-emphasis-700);
   padding: 0 1rem 0 3.5rem;
   margin: 0 0 0.9rem;
+}
+.meta span {
+  display: block;
+}
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+.highlight {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 10px;
+  background: rgba(0, 178, 202, 0.08);
+  padding: 1rem;
+  font-size: 0.85rem;
+}
+.highlight strong {
+  font-size: 1rem;
+  line-height: 1.3;
+}
+@media (max-width: 996px) {
+  .highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+}
+/* Cards in a row are as tall as the longer one, so there is little empty space */
+/* ...except beside an opened card, which should not stretch its neighbour */
+.grid > .card:nth-child(odd):has(+ .card[open]),
+.grid > .card:nth-child(odd)[open] + .card {
+  align-self: start;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+.chip {
+  padding: 0 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  color: var(--ifm-color-emphasis-700);
+}
+:global(.markdown) .grid > details.card {
+  margin: 0;
 }

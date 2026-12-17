@@ -1,45 +1,4 @@
 {
-  "flow": [
-    {
-      "icon": "fa-sliders",
-      "who": "You",
-      "text": "Set your categories and plans"
-    },
-    {
-      "icon": "fa-square-plus",
-      "who": "Your seller",
-      "text": "Posts an ad"
-    },
-    {
-      "icon": "fa-circle-check",
-      "who": "You",
-      "text": "Approve it, by hand or automatically"
-    },
-    {
-      "icon": "fa-magnifying-glass",
-      "who": "Your buyer",
-      "text": "Finds it"
-    },
-    {
-      "icon": "fa-comments",
-      "who": "Both",
-      "text": "Chat and make the deal"
-    }
-  ],
-  "tabs": [
-    {
-      "id": "owner",
-      "label": "What you control"
-    },
-    {
-      "id": "buyers",
-      "label": "What buyers get"
-    },
-    {
-      "id": "sellers",
-      "label": "What sellers get"
-    }
-  ],
   "areas": [
     "Browsing and buying",
     "Chat, trust and accounts",
@@ -56,9 +15,6 @@
         "You switch each section on or off.",
         "Ads follow the visitor's chosen location."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "Admin",
@@ -73,9 +29,6 @@
       "points": [
         "You add slides and pick where each one leads.",
         "Show a slide on the app, the website or both."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -92,9 +45,6 @@
         "Placed above or below home sections, on ad pages and on listings.",
         "Each banner opens an ad, a category or an outside link."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "Admin",
@@ -110,9 +60,6 @@
         "The app offers four row styles.",
         "Each row has its own \"view all\" page on the website."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "Admin",
@@ -127,9 +74,6 @@
       "points": [
         "An all-categories page and a category bar.",
         "Popular categories chosen by you."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -147,9 +91,6 @@
         "Sort by newest, oldest, price or popularity.",
         "Grid or list view on the website."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "App",
@@ -163,9 +104,6 @@
       "points": [
         "The app shows recent searches and popular categories.",
         "Ctrl or Cmd plus K opens it on the website."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -182,17 +120,14 @@
         "A radius slider, with limits you set.",
         "Can use the phone's or browser's current location."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "Google Maps keys, only if you choose Google maps"
+      "needs": "Google Maps keys, only if you choose Google maps",
+      "chip": "Google Maps optional"
     },
     {
       "icon": "fa-file-image",
@@ -202,9 +137,6 @@
         "Zoomable gallery with an uploaded, YouTube or Vimeo video.",
         "Category details, description and a location map.",
         "Similar ads and share buttons."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -220,9 +152,6 @@
         "The seller decides whether their phone and email are shown.",
         "The app asks buyers to log in first."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "App",
@@ -235,9 +164,6 @@
       "line": "Heart an ad or a video to find it again later.",
       "points": [
         "Separate tabs for saved ads and liked videos."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -252,9 +178,6 @@
       "points": [
         "You set the reasons and review reports.",
         "Hidden on your own ads and after one report."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -271,9 +194,6 @@
         "Member-since date and rating summary, plus a verified mark on the website.",
         "Lists the seller's live ads."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "App",
@@ -286,10 +206,8 @@
       "line": "Follow sellers you like and see who follows whom.",
       "points": [
         "Followers and following lists.",
-        "The video feed has a Following tab."
-      ],
-      "for": [
-        "buyers"
+        "The video feed has a Following tab.",
+        "Get a notification when a followed seller posts an ad."
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -305,9 +223,6 @@
         "For you and Following tabs, with like, chat and share.",
         "Opens the ad or the seller from the video."
       ],
-      "for": [
-        "buyers"
-      ],
       "area": "Browsing and buying",
       "platforms": [
         "App",
@@ -321,10 +236,6 @@
       "points": [
         "Share to WhatsApp, Facebook or X, or copy the link.",
         "On phones, the website offers to open an ad in the installed app."
-      ],
-      "for": [
-        "buyers",
-        "sellers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -340,10 +251,6 @@
         "Only on negotiable or price-range ads, never on jobs.",
         "Your safety tips show before the offer.",
         "In the app, sellers see all offers for each ad."
-      ],
-      "for": [
-        "buyers",
-        "sellers"
       ],
       "area": "Browsing and buying",
       "platforms": [
@@ -361,16 +268,12 @@
         "Buying and Selling tabs, search and delete.",
         "Block and unblock users."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "App",
         "Web"
       ],
-      "needs": "Firebase"
+      "chip": "Needs Firebase"
     },
     {
       "icon": "fa-comment-dots",
@@ -378,10 +281,6 @@
       "line": "Ready-made questions people can tap to send in a chat.",
       "points": [
         "You write question sets per category, for buyers or sellers."
-      ],
-      "for": [
-        "buyers",
-        "sellers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -399,10 +298,6 @@
         "Sellers can report an unfair review.",
         "You moderate reviews and review reports."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
@@ -417,9 +312,6 @@
       "points": [
         "You design the form and choose the documents.",
         "You approve, or reject with a reason, and the seller can apply again."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -437,10 +329,6 @@
         "Employers accept or reject applicants, who can track their applications.",
         "Salary replaces price, and \"position filled\" replaces sold."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
@@ -457,17 +345,13 @@
         "Users can switch notifications off.",
         "You can message all users or chosen ones."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "Firebase Cloud Messaging"
+      "chip": "Needs Firebase"
     },
     {
       "icon": "fa-newspaper",
@@ -476,9 +360,6 @@
       "points": [
         "You write the posts and blog categories.",
         "Related and popular posts on each article."
-      ],
-      "for": [
-        "buyers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -494,10 +375,6 @@
       "points": [
         "You write each page and the FAQ.",
         "Contact form messages arrive in your Admin Panel."
-      ],
-      "for": [
-        "buyers",
-        "sellers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -515,17 +392,14 @@
         "Phone codes through Firebase, Twilio or, on the website, 2Factor.",
         "Guests can browse, and are asked to log in to act."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "Firebase, and Google, Apple, Twilio or 2Factor accounts for those options"
+      "needs": "Firebase, and Google, Apple, Twilio or 2Factor accounts for those options",
+      "chip": "Needs Firebase"
     },
     {
       "icon": "fa-user",
@@ -536,10 +410,6 @@
         "Choose whether contact details show on your ads.",
         "Delete your account."
       ],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "App",
@@ -548,17 +418,12 @@
     },
     {
       "icon": "fa-language",
-      "name": "Languages and right-to-left",
+      "name": "Multi Language & RTL support",
       "line": "Run the marketplace in several languages, including right-to-left ones.",
       "points": [
         "You add languages and translations.",
         "Sellers can write their ad in each language.",
         "The language menu appears once more than one is active."
-      ],
-      "for": [
-        "owner",
-        "buyers",
-        "sellers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -575,10 +440,6 @@
         "You manage currencies and pick a default.",
         "A currency picker appears when there is more than one."
       ],
-      "for": [
-        "owner",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
@@ -591,10 +452,6 @@
       "name": "Light and dark theme",
       "line": "App users choose a light, dark or follow-the-phone theme.",
       "points": [],
-      "for": [
-        "buyers",
-        "sellers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "App"
@@ -606,10 +463,6 @@
       "line": "Intro slides with a language picker on the app's first launch.",
       "points": [
         "Shown once, with a Skip button."
-      ],
-      "for": [
-        "buyers",
-        "sellers"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -624,10 +477,6 @@
         "How-it-works steps, blog posts and an FAQ.",
         "You switch it on or off."
       ],
-      "for": [
-        "owner",
-        "buyers"
-      ],
       "area": "Chat, trust and accounts",
       "platforms": [
         "Admin",
@@ -641,9 +490,6 @@
       "points": [
         "Separate switches for Android, iPhone and the website.",
         "Ask users to update when their app is out of date."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Chat, trust and accounts",
       "platforms": [
@@ -660,9 +506,6 @@
         "Ad type, category, details, extra fields, photos and location.",
         "You set the photo limit and allowed price types."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "App",
@@ -677,10 +520,6 @@
         "You pick which types are allowed.",
         "The range type gives job ads a salary range."
       ],
-      "for": [
-        "owner",
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
@@ -694,9 +533,6 @@
       "line": "Add a YouTube, Vimeo or uploaded video to a regular ad.",
       "points": [
         "You set the upload size limit and can switch videos off."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -714,9 +550,6 @@
         "The website trims the video in the browser.",
         "You set length and size limits, and plans can allow video ads."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
@@ -732,11 +565,6 @@
         "Text, number, dropdown, single choice, checkbox and file upload.",
         "Answers show on the ad and work as search filters."
       ],
-      "for": [
-        "owner",
-        "buyers",
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
@@ -749,11 +577,7 @@
       "name": "AI ad writing",
       "line": "One tap writes the ad description with Google Gemini.",
       "points": [
-        "The app can also write the search title, description and keywords.",
         "You add the key and set usage limits."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -761,22 +585,7 @@
         "App",
         "Web"
       ],
-      "needs": "A Google Gemini API key"
-    },
-    {
-      "icon": "fa-hashtag",
-      "name": "Search details on ads",
-      "line": "Sellers add a search title, description and keywords to an ad.",
-      "points": [
-        "Added while posting an ad in the app."
-      ],
-      "for": [
-        "sellers"
-      ],
-      "area": "Selling and paying",
-      "platforms": [
-        "App"
-      ]
+      "chip": "Needs Gemini key"
     },
     {
       "icon": "fa-list-check",
@@ -786,9 +595,6 @@
         "Edit, remove, deactivate or switch back on.",
         "View and like counts, rejection reasons and notes when the admin edited the ad.",
         "Delete several ads at once."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -802,9 +608,6 @@
       "line": "Close an ad and choose which buyer bought it.",
       "points": [
         "The chosen buyer can then leave a review."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -820,9 +623,6 @@
         "A featured badge and a place in featured rows.",
         "You can switch featured plans off."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "App",
@@ -835,9 +635,6 @@
       "line": "Bring an expired ad back with a plan, or free when listing is free.",
       "points": [
         "Sends the seller to buy a plan when they have none left."
-      ],
-      "for": [
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -854,10 +651,6 @@
         "Offer free plans and plans with video ads.",
         "Assign or cancel a seller's plan yourself."
       ],
-      "for": [
-        "owner",
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
@@ -872,9 +665,6 @@
       "points": [
         "Switching listing plans off makes posting free.",
         "You set how long free ads stay up, or no limit."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -891,16 +681,14 @@
         "Stripe, Razorpay, Paystack, Flutterwave, PayPal, PhonePe, PayTabs and DPO.",
         "You switch each one on and enter its keys."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "A merchant account with each gateway you use"
+      "needs": "A merchant account with each gateway you use",
+      "chip": "Needs gateway account"
     },
     {
       "icon": "fa-building-columns",
@@ -908,10 +696,6 @@
       "line": "Pay by bank transfer and upload the receipt for approval.",
       "points": [
         "You show your bank details and approve the receipts."
-      ],
-      "for": [
-        "owner",
-        "sellers"
       ],
       "area": "Selling and paying",
       "platforms": [
@@ -927,10 +711,6 @@
       "points": [
         "You see every payment in the Admin Panel."
       ],
-      "for": [
-        "owner",
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
@@ -945,15 +725,13 @@
       "points": [
         "Each plan needs an App Store product ID."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
         "App"
       ],
-      "needs": "Products set up in App Store Connect"
+      "needs": "Products set up in App Store Connect",
+      "chip": "Needs App Store setup"
     },
     {
       "icon": "fa-gauge",
@@ -961,9 +739,6 @@
       "line": "One screen with counts of ads, users, payments and recent activity.",
       "points": [
         "Charts and quick totals for the marketplace."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -978,9 +753,6 @@
         "Approve, reject, soft reject with a reason, or approve many at once.",
         "Post ads yourself and edit sellers' ads with a note."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -993,9 +765,6 @@
       "points": [
         "Bulk upload and bulk update for categories and fields.",
         "Order, icons and on/off per category."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1010,9 +779,6 @@
         "View a user's details and active plans.",
         "Assign a plan by hand or cancel one."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1025,9 +791,6 @@
       "points": [
         "Permission-based roles control the admin menu."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1036,18 +799,16 @@
     {
       "icon": "fa-inbox",
       "name": "Admin chat inbox",
-      "line": "Chat with your users from the Admin Panel.",
+      "line": "Reply to buyers about the ads you post yourself.",
       "points": [
+        "Only for ads posted by the admin, not for your sellers' chats.",
         "Block and unblock users from chat."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
       ],
-      "needs": "Firebase"
+      "chip": "Needs Firebase"
     },
     {
       "icon": "fa-earth-asia",
@@ -1055,9 +816,6 @@
       "line": "Manage countries, states, cities and areas used across the marketplace.",
       "points": [
         "Import countries and their places from a bundled world list."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1072,9 +830,6 @@
         "Search settings for each page.",
         "The website builds a sitemap and robots file."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin",
@@ -1088,15 +843,12 @@
       "points": [
         "Enter your AdSense details in the Admin Panel."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin",
         "Web"
       ],
-      "needs": "A Google AdSense account"
+      "chip": "Needs AdSense"
     },
     {
       "icon": "fa-sack-dollar",
@@ -1105,15 +857,12 @@
       "points": [
         "Enter your ad unit IDs in the Admin Panel."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin",
         "App"
       ],
-      "needs": "A Google AdMob account"
+      "chip": "Needs AdMob"
     },
     {
       "icon": "fa-stamp",
@@ -1121,9 +870,6 @@
       "line": "Stamp your logo on ad photos automatically.",
       "points": [
         "Set the image, opacity, size and style."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1137,9 +883,6 @@
       "points": [
         "Switched on or off in the admin."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1152,14 +895,11 @@
       "points": [
         "Chosen in the file manager settings."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
       ],
-      "needs": "An Amazon S3 account"
+      "chip": "Needs Amazon S3"
     },
     {
       "icon": "fa-envelope",
@@ -1167,9 +907,6 @@
       "line": "Edit the wording of the emails the marketplace sends.",
       "points": [
         "One template per email type."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1182,9 +919,6 @@
       "line": "Fill a new marketplace with sample categories, fields and ads.",
       "points": [
         "Works per marketplace, and the sample data can be removed."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1199,9 +933,6 @@
         "Checks the purchase code online first.",
         "Only the main admin can use it."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1213,9 +944,6 @@
       "line": "Shows whether the server is set up correctly, with quick fixes.",
       "points": [
         "Checks the storage link and fixes it in one click."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1230,9 +958,6 @@
         "Each add-on needs a valid purchase code.",
         "Browse the add-on catalog from WRTeam."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1246,9 +971,6 @@
         "The standard Classified marketplace is included.",
         "Set your own limits and price types."
       ],
-      "for": [
-        "owner"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Admin"
@@ -1261,15 +983,12 @@
       "points": [
         "Google Analytics through Firebase, and Microsoft Clarity if added."
       ],
-      "for": [
-        "owner",
-        "buyers"
-      ],
       "area": "Running your marketplace",
       "platforms": [
         "Web"
       ],
-      "needs": "Firebase Analytics; Microsoft Clarity is optional"
+      "needs": "Firebase Analytics; Microsoft Clarity is optional",
+      "chip": "Needs Firebase"
     },
     {
       "icon": "fa-palette",
@@ -1277,9 +996,6 @@
       "line": "Set the website's main colour, logos and footer from the admin.",
       "points": [
         "Changes show on the website without a rebuild."
-      ],
-      "for": [
-        "owner"
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1289,16 +1005,12 @@
     },
     {
       "icon": "fa-store",
-      "name": "Extra marketplaces",
-      "line": "Run more than one kind of marketplace, such as cars, in one install.",
+      "name": "Modules",
+      "line": "Run a dedicated marketplace, such as vehicles, not only classifieds.",
       "points": [
-        "Each has its own categories, fields, plans and settings.",
-        "Buyers switch between them in the app and website."
-      ],
-      "for": [
-        "owner",
-        "buyers",
-        "sellers"
+        "Each module has its own categories, fields, plans and settings.",
+        "Buyers switch between modules in the app and website.",
+        "The switcher appears once a module is installed."
       ],
       "area": "Running your marketplace",
       "platforms": [
@@ -1306,7 +1018,8 @@
         "App",
         "Web"
       ],
-      "addon": "Cars & Motors and other marketplace modules"
+      "addon": "Cars & Motors module",
+      "addonLink": "addon-cars"
     },
     {
       "icon": "fa-diagram-project",
@@ -1316,18 +1029,14 @@
         "Build option trees, and export or import them as a spreadsheet.",
         "Filter your ad list by brand."
       ],
-      "for": [
-        "owner",
-        "buyers",
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "addon": "Cars & Motors"
+      "addon": "Cars & Motors",
+      "addonLink": "addon-cars"
     },
     {
       "icon": "fa-wallet",
@@ -1336,17 +1045,15 @@
       "points": [
         "Appears once the Cashfree plugin is installed."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "A Cashfree merchant account",
-      "addon": "Cashfree plugin"
+      "addon": "Cashfree plugin",
+      "addonLink": "addon-cashfree",
+      "chip": "Needs Cashfree account"
     },
     {
       "icon": "fa-wallet",
@@ -1355,17 +1062,25 @@
       "points": [
         "Appears once the PayU India plugin is installed."
       ],
-      "for": [
-        "sellers"
-      ],
       "area": "Selling and paying",
       "platforms": [
         "Admin",
         "App",
         "Web"
       ],
-      "needs": "A PayU India merchant account",
-      "addon": "PayU India plugin"
+      "addon": "PayU India plugin",
+      "addonLink": "addon-payu",
+      "chip": "Needs PayU account"
     }
+  ],
+  "highlights": [
+    "Post an ad",
+    "Video ads feed",
+    "In-app chat",
+    "Search filters and sorting",
+    "Category extra fields",
+    "Listing and featured plans",
+    "Online payments",
+    "Multi Language & RTL support"
   ]
 }
